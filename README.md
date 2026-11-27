@@ -10,23 +10,19 @@ Cada propuesta recoge:
 - **Cuánto costaría** (gasto, menor ingreso o ahorro anual, con fuente y nota explicativa).
 - **Calorímetro** (escala 0–100 de **credibilidad** y **facilidad de ejecución**, desglosado en 8 criterios).
 
-## Resumen del calorímetro (13 partidos · 100 medidas)
+## Resumen del calorímetro (7 partidos estatales · 64 medidas)
 
-| Partido | Ámbito | Medidas | Credibilidad | Facilidad | Global |
+Solo se incluyen las candidaturas de ámbito estatal que optan a la Presidencia del Gobierno.
+
+| Partido | Candidato/a | Medidas | Credibilidad | Facilidad | Global |
 |---|---|---:|---:|---:|---:|
-| Coalición Canaria (CC) | Autonómico | 6 | 90.0 | 71.7 | **80.8** |
-| Democracia 21 | Estatal | 8 | 78.1 | 66.9 | **72.5** |
-| PNV | Autonómico | 6 | 75.8 | 65.8 | **70.8** |
-| PSOE | Estatal | 10 | 71.0 | 55.5 | **63.2** |
-| PP | Estatal | 10 | 62.5 | 61.0 | **61.8** |
-| Sumar (Frente Amplio) | Estatal | 10 | 70.5 | 51.5 | **61.0** |
-| EH Bildu | Autonómico | 6 | 67.5 | 46.7 | **57.1** |
-| ERC | Autonómico | 6 | 68.3 | 43.3 | **55.8** |
-| BNG | Autonómico | 6 | 66.7 | 43.3 | **55.0** |
-| Junts | Autonómico | 6 | 67.5 | 41.7 | **54.6** |
-| Vox | Estatal | 10 | 57.0 | 50.5 | **53.8** |
-| Podemos | Estatal | 8 | 51.9 | 40.0 | **45.9** |
-| Se Acabó La Fiesta (SALF) | Estatal | 8 | 43.8 | 38.8 | **41.2** |
+| Democracia 21 | Miriam González | 8 | 78.1 | 66.9 | **72.5** |
+| PSOE | Pedro Sánchez | 10 | 71.0 | 55.5 | **63.2** |
+| PP | Alberto Núñez Feijóo | 10 | 62.5 | 61.0 | **61.8** |
+| Sumar (Frente Amplio) | Ada Colau | 10 | 70.5 | 51.5 | **61.0** |
+| Vox | Santiago Abascal | 10 | 57.0 | 50.5 | **53.8** |
+| Podemos | Irene Montero | 8 | 51.9 | 40.0 | **45.9** |
+| Se Acabó La Fiesta (SALF) | Alvise Pérez | 8 | 43.8 | 38.8 | **41.2** |
 
 > El calorímetro **no valora la ideología ni si una propuesta es deseable**: solo mide concreción, financiación, historial, respaldo técnico, marco legal, apoyo parlamentario, impacto fiscal y complejidad operativa. Consulta todos los criterios en [METODOLOGIA.md](METODOLOGIA.md).
 

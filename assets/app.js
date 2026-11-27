@@ -247,13 +247,11 @@
     }
 
     $app.innerHTML = `
-      <div class="strip-label">Ámbito estatal</div>
+      <div class="strip-label">Candidaturas a la Presidencia del Gobierno</div>
       <div class="party-strip">
         <button type="button" class="party-chip" data-party="todos" aria-current="${state.selectedParty === "todos"}">Todos (${state.parties.reduce((a, p) => a + p.medidas.length, 0)})</button>
         ${nacionales.map(chip).join("")}
       </div>
-      <div class="strip-label">Partidos autonómicos en el Congreso</div>
-      <div class="party-strip">${autonomicos.map(chip).join("")}</div>
       ${partyPanelHtml}
       <div class="toolbar">
         <input id="q" type="search" placeholder="Buscar medida, colectivo (ej. alquiler, IRPF, jóvenes, nuclear, pensiones)…" value="${esc(state.search)}">
@@ -361,7 +359,6 @@
       <tr data-party="${esc(p.id)}">
         <td><span class="m-party"><span class="dot" style="--c:${esc(p.color)}"></span>${esc(p.siglas)}</span></td>
         <td>${esc(p.candidato)}</td>
-        <td>${p.ambito === "nacional" ? "Estatal" : "Autonómico"}</td>
         <td>${p.medidas.length}</td>
         <td><div class="cell-bar"><div class="mini-track"><div class="mini-fill" data-width="${st.cred}"></div></div><b>${st.cred}</b></div></td>
         <td><div class="cell-bar"><div class="mini-track"><div class="mini-fill" data-width="${st.fac}"></div></div><b>${st.fac}</b></div></td>
@@ -372,14 +369,13 @@
 
     $app.innerHTML = `
       <h2 class="section-title">Calorímetro comparado por partido</h2>
-      <p class="section-lead">Media de las medidas analizadas de cada candidatura. Pulsa en cualquier cabecera para ordenar o en un partido para abrir su programa completo.</p>
+      <p class="section-lead">Media de las medidas analizadas de cada candidatura a la Presidencia. Pulsa en cualquier cabecera para ordenar o en un partido para abrir su programa completo.</p>
       <div class="table-wrap">
         <table class="compare">
           <thead>
             <tr>
               ${th("siglas", "Partido")}
               <th>Candidato/a</th>
-              <th>Ámbito</th>
               ${th("medidas", "Medidas")}
               ${th("cred", "Credibilidad")}
               ${th("fac", "Facilidad")}

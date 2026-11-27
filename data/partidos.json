@@ -1,5 +1,5 @@
 {
-  "elecciones": "Elecciones Generales de España — 29 de noviembre de 2026",
+  "elecciones": "Elecciones Generales de España — 29 de noviembre de 2026 (candidaturas a la Presidencia)",
   "actualizado": "2026-11-27",
   "partidos": [
     "pp",
@@ -8,12 +8,6 @@
     "sumar",
     "podemos",
     "salf",
-    "d21",
-    "erc",
-    "junts",
-    "pnv",
-    "bildu",
-    "bng",
-    "cc"
+    "d21"
   ]
 }
