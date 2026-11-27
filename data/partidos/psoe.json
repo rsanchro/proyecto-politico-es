@@ -1,0 +1,370 @@
+{
+  "id": "psoe",
+  "siglas": "PSOE",
+  "nombre": "Partido Socialista Obrero Español",
+  "candidato": "Pedro Sánchez",
+  "ambito": "nacional",
+  "ideologia": "Centroizquierda socialdemócrata",
+  "color": "#D62828",
+  "programa": {
+    "titulo": "La fuerza de seguir avanzando",
+    "fecha": "2026-11-15",
+    "url": "https://www.psoe.es/media-content/2026/11/PROGRAMAPSOE29N26.pdf"
+  },
+  "resumen": "Propone elevar la vivienda a derecho constitucional e invertir el 1 % del PIB anual con 100.000 viviendas públicas, completar la jornada de 37,5 horas, subir impuestos al gran capital y a bienes de lujo, incorporar dentista y psicólogo a la sanidad pública, blindar pensiones y aborto en la Constitución y aprobar el nuevo modelo de financiación autonómica.",
+  "actualizado": "2026-11-27",
+  "medidas": [
+    {
+      "id": "psoe-01",
+      "area": "Vivienda",
+      "titulo": "Vivienda como derecho fundamental, 1 % del PIB al año y 100.000 pisos en Casa 47",
+      "descripcion": "Reforma el art. 47 de la Constitución para hacer la vivienda derecho exigible, moviliza el 1 % del PIB al año entre administraciones e ICO, crea 100.000 viviendas públicas estatales, congela rentas abusivas en zonas tensionadas y grava viviendas vacías o especulativas de grandes tenedores.",
+      "como": "Reforma constitucional (3/5 de Congreso y Senado para el art. 47), dotaciones presupuestarias a Casa 47, ley fiscal para grandes propietarios y desarrollo de la Ley de Vivienda.",
+      "instrumento": "reforma-constitucional",
+      "afecta_a": ["Inquilinos", "Jóvenes", "Grandes propietarios y fondos", "Presupuestos públicos"],
+      "impacto": {
+        "beneficiados": "Inquilinos y demandantes de vivienda asequible, especialmente jóvenes y familias vulnerables.",
+        "perjudicados": "Grandes propietarios, fondos y socimis sometidos a nuevos impuestos y límites de renta."
+      },
+      "plazo": { "texto": "Medidas fiscales en 1 año; parque público en 4–8 años", "meses_min": 12, "meses_max": 96 },
+      "coste": {
+        "texto": "≈ 15.000–17.000 M€/año movilizados (1 % del PIB, incluye ICO y CCAA)",
+        "millones_anuales_min": 6000,
+        "millones_anuales_max": 16000,
+        "tipo": "gasto",
+        "fuente": "partido",
+        "nota": "El 1 % del PIB español equivale a ≈16.000 M€/año en recursos movilizados entre Estado, CCAA, ayuntamientos y préstamos ICO; el gasto presupuestario directo estatal sería una parte de esa cifra."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 2, "historial": 3, "respaldo_tecnico": 3,
+          "justificacion": "Objetivos y vehículos (Casa 47, TuCasa) muy detallados, pero la ejecución histórica de vivienda pública estatal ha sido muy inferior al ritmo prometido."
+        },
+        "facilidad": {
+          "marco_legal": 1, "apoyo_parlamentario": 1, "coste_fiscal": 1, "complejidad_ejecucion": 2,
+          "justificacion": "Reformar la Constitución exige acuerdo con el PP (3/5), y construir o comprar 100.000 pisos requiere años y suelo autonómico/municipal."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Programa electoral PSOE 29-N 2026", "url": "https://www.psoe.es/media-content/2026/11/PROGRAMAPSOE29N26.pdf" },
+        { "titulo": "Resumen del programa del PSOE 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/psoe" }
+      ]
+    },
+    {
+      "id": "psoe-02",
+      "area": "Empleo",
+      "titulo": "Jornada laboral de 37,5 horas semanales camino de las 35 y SMI en el 60 %",
+      "descripcion": "Completa la reducción legal de la jornada a 37,5 horas sin pérdida salarial con registro horario digital, avanza hacia 35 horas vía negociación colectiva y fija por ley el SMI por encima del 60 % del salario medio, exento de IRPF.",
+      "como": "Reforma del Estatuto de los Trabajadores mediante proyecto de ley ordinaria en el Congreso, tras negociación (o sin acuerdo) en el diálogo social.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Asalariados del sector privado", "Pymes y empresas", "Sindicatos"],
+      "impacto": {
+        "beneficiados": "Más de 12 millones de trabajadores con jornadas por encima de 37,5 horas y perceptores del SMI.",
+        "perjudicados": "Pymes de sectores intensivos en mano de obra (hostelería, comercio, campo) que asumen mayor coste laboral por hora."
+      },
+      "plazo": { "texto": "6–12 meses", "meses_min": 6, "meses_max": 12 },
+      "coste": {
+        "texto": "Coste directo bajo para el Estado (coste asumido por empresas)",
+        "millones_anuales_min": 0,
+        "millones_anuales_max": 300,
+        "tipo": "neutro",
+        "fuente": "estimacion-independiente",
+        "nota": "No supone gasto directo relevante al erario (salvo inspección y exención IRPF del SMI), pero Cepyme y Banco de España señalan impacto en costes laborales privados."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 4, "historial": 4, "respaldo_tecnico": 3,
+          "justificacion": "El Gobierno ya aprobó el proyecto y subió el SMI hasta 1.221 € en 2026; el debate económico se centra en su efecto sobre pymes."
+        },
+        "facilidad": {
+          "marco_legal": 4, "apoyo_parlamentario": 2, "coste_fiscal": 5, "complejidad_ejecucion": 4,
+          "justificacion": "Solo requiere ley ordinaria, pero ya cayó en el Congreso en septiembre de 2025 por el voto en contra de Junts, PP y Vox."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del PSOE 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/psoe" }
+      ]
+    },
+    {
+      "id": "psoe-03",
+      "area": "Fiscalidad",
+      "titulo": "Subida fiscal al gran capital, lujo y tasa Tobin, y crédito reembolsable por hijo",
+      "descripcion": "Eleva al 35 % el tipo máximo del ahorro (>300.000 €), duplica la tasa Tobin al 0,4 %, grava megayates, jets privados y billetes business, sube Sociedades a cotizadas con brecha salarial >100x y convierte el mínimo por hijo en crédito reembolsable para 2 millones de familias.",
+      "como": "Reforma de las leyes del IRPF, Impuesto sobre Sociedades, Transacciones Financieras y creación de nuevos tributos especiales en las Cortes.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Rentas del capital >300.000 €", "Grandes cotizadas", "2 millones de familias con hijos"],
+      "impacto": {
+        "beneficiados": "Familias con hijos de rentas bajas y medias que ahora no aprovechaban el mínimo familiar en el IRPF.",
+        "perjudicados": "Grandes inversores financieros, consumidores de aviación privada y cotizadas con alta remuneración directiva."
+      },
+      "plazo": { "texto": "Primer año de legislatura", "meses_min": 6, "meses_max": 12 },
+      "coste": {
+        "texto": "Balance aprox. neutro o ligero déficit (≈ 0 a 1.000 M€/año netos)",
+        "millones_anuales_min": -500,
+        "millones_anuales_max": 1500,
+        "tipo": "neutro",
+        "fuente": "estimacion-propia",
+        "nota": "Los nuevos impuestos al capital, lujo y tasa Tobin recaudarían entre 1.000 y 2.000 M€/año, compensando en parte el crédito reembolsable familiar."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 4, "historial": 4, "respaldo_tecnico": 3,
+          "justificacion": "Tipos y figuras bien concretados y coherentes con su política fiscal de 2023-2026, aunque la tasa Tobin ha recaudado menos de lo previsto."
+        },
+        "facilidad": {
+          "marco_legal": 4, "apoyo_parlamentario": 2, "coste_fiscal": 4, "complejidad_ejecucion": 4,
+          "justificacion": "Se aprueba por ley ordinaria, pero requiere mayoría parlamentaria en un Congreso donde Junts y PNV recelan de subidas al capital."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Programa electoral PSOE 29-N 2026", "url": "https://www.psoe.es/media-content/2026/11/PROGRAMAPSOE29N26.pdf" },
+        { "titulo": "Resumen del programa del PSOE 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/psoe" }
+      ]
+    },
+    {
+      "id": "psoe-04",
+      "area": "Sanidad",
+      "titulo": "Plan Sonríe (dentista público y ayuda de 200 €) y psicólogo en 30 días",
+      "descripcion": "Incorpora progresivamente tratamientos dentales básicos de adultos a la sanidad pública (con ayuda puente de hasta 200 €/año), garantiza atención psicológica gratuita en máximo 30 días y eleva el gasto sanitario público al 7 % del PIB.",
+      "como": "Ampliación de la cartera común del SNS mediante real decreto, transferencias finalistas a las CCAA en Presupuestos y refuerzo de plazas PIR y odontólogos públicos.",
+      "instrumento": "acuerdo-ccaa",
+      "afecta_a": ["Población adulta (rentas bajas y medias)", "Pacientes de salud mental", "CCAA", "Clínicas dentales privadas"],
+      "impacto": {
+        "beneficiados": "Hogares que hoy costean el dentista y la psicoterapia de su bolsillo.",
+        "perjudicados": "Requiere financiación adicional a las CCAA y reordena la demanda de clínicas privadas."
+      },
+      "plazo": { "texto": "Ayuda de 200 € en 6–12 meses; cartera pública en 3–4 años", "meses_min": 6, "meses_max": 48 },
+      "coste": {
+        "texto": "≈ 2.500–5.000 M€/año (Plan Sonríe + salud mental; 7 % PIB sería más)",
+        "millones_anuales_min": 2500,
+        "millones_anuales_max": 5000,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Una ayuda de 200 € para 10–15 millones de adultos cuesta 2.000–3.000 M€/año; sumar psicólogos para cumplir el plazo de 30 días añade varios cientos de millones."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 2, "historial": 3, "respaldo_tecnico": 3,
+          "justificacion": "Cifras claras (200 €, 30 días, 7 % PIB) y precedente del Plan Veo de gafas, pero falta detallar la financiación estable a las CCAA."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 4, "coste_fiscal": 2, "complejidad_ejecucion": 2,
+          "justificacion": "La ayuda directa es fácil de lanzar, pero integrar dentistas y garantizar citas psicológicas en 30 días depende de plantillas autonómicas hoy insuficientes."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del PSOE 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/psoe" }
+      ]
+    },
+    {
+      "id": "psoe-05",
+      "area": "Educación",
+      "titulo": "Primer curso universitario gratuito, 0–3 universal y comedor gratis en pobreza",
+      "descripcion": "Establece la gratuidad de la matrícula del primer curso de grado en universidades públicas, universaliza las escuelas infantiles públicas de 0 a 3 años, garantiza comedor gratuito al alumnado pobre y exige más requisitos a las universidades privadas.",
+      "como": "Modificación de precios públicos universitarios con compensación estatal a CCAA, convenios para plazas 0–3 y real decreto de creación y calidad de universidades.",
+      "instrumento": "acuerdo-ccaa",
+      "afecta_a": ["Estudiantes universitarios", "Familias con niños de 0–3 años", "Universidades públicas y privadas"],
+      "impacto": {
+        "beneficiados": "Estudiantes que acceden a la universidad pública y familias con hijos pequeños o en situación vulnerable.",
+        "perjudicados": "Universidades privadas sometidas a mayores exigencias de calidad e investigación."
+      },
+      "plazo": { "texto": "1–4 años", "meses_min": 12, "meses_max": 48 },
+      "coste": {
+        "texto": "≈ 2.500–4.000 M€/año (0–3 universal + 1.er curso + comedores)",
+        "millones_anuales_min": 2500,
+        "millones_anuales_max": 4000,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "El primer curso universitario público gratuito cuesta ≈250–350 M€/año; el grueso del coste corresponde a universalizar las escuelas infantiles 0–3."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 2, "historial": 4, "respaldo_tecnico": 4,
+          "justificacion": "Coherente con la trayectoria de becas récord (2.559 M€ en 2026-27), aunque la promesa de 0–3 universal se repite desde 2019 sin completarse."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 4, "coste_fiscal": 2, "complejidad_ejecucion": 3,
+          "justificacion": "La matrícula gratuita se compensa vía convenios con CCAA; crear red pública 0–3 requiere años y colaboración autonómica y municipal."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del PSOE 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/psoe" }
+      ]
+    },
+    {
+      "id": "psoe-06",
+      "area": "Pensiones",
+      "titulo": "Blindar las pensiones con el IPC en la Constitución y 20.000 M€ en la hucha",
+      "descripcion": "Reforma la Constitución para blindar el sistema público y su revalorización con el IPC, eleva el Fondo de Reserva a 20.000 millones, sube la pensión de orfandad al 30 % y paga al 100 % cuatro semanas del permiso parental.",
+      "como": "Reforma constitucional ordinaria (art. 167 CE, requiere 3/5 del Congreso y Senado) para el blindaje; ley ordinaria y Presupuestos para orfandad y permiso parental.",
+      "instrumento": "reforma-constitucional",
+      "afecta_a": ["10 millones de pensionistas", "Padres con hijos menores de 8 años", "Seguridad Social"],
+      "impacto": {
+        "beneficiados": "Pensionistas (garantía de poder adquisitivo) y familias que disfrutan el permiso parental retribuido.",
+        "perjudicados": "Mayor presión de gasto sobre la Seguridad Social y el Presupuesto a medio plazo (advertida por la AIReF)."
+      },
+      "plazo": { "texto": "Prestaciones en 6–12 meses; blindaje constitucional incierto", "meses_min": 6, "meses_max": 48 },
+      "coste": {
+        "texto": "≈ 1.500–2.500 M€/año adicionales (permiso parental + orfandad)",
+        "millones_anuales_min": 1500,
+        "millones_anuales_max": 2500,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "La subida con el IPC ya está en vigor por ley; el coste adicional corresponde al permiso parental retribuido (4 semanas al 100 %) y mejoras en orfandad y complemento por hijo."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 3, "historial": 5, "respaldo_tecnico": 3,
+          "justificacion": "Ha cumplido la revalorización con el IPC y el llenado de la hucha mediante el MEI; el permiso retribuido responde a una directiva europea."
+        },
+        "facilidad": {
+          "marco_legal": 2, "apoyo_parlamentario": 1, "coste_fiscal": 3, "complejidad_ejecucion": 4,
+          "justificacion": "El permiso parental y la orfandad son viables por decreto/ley, pero el blindaje constitucional requiere el voto favorable del PP (3/5)."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del PSOE 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/psoe" }
+      ]
+    },
+    {
+      "id": "psoe-07",
+      "area": "Modelo territorial",
+      "titulo": "Nuevo modelo de financiación (+21.000 M€) y condonación de 83.000 M€ de deuda",
+      "descripcion": "Impulsa la reforma de la financiación autonómica presentada en 2026 (21.000 M€ adicionales y cesión del 55 % del IRPF y 56,5 % del IVA) y retoma la asunción por el Estado de 83.000 millones de deuda autonómica.",
+      "como": "Reforma de la LOFCA (ley orgánica) y proyecto de ley de asunción de deuda autonómica en el Congreso, tras su paso por el Consejo de Política Fiscal y Financiera.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Todas las CCAA de régimen común", "Tesoro público", "Servicios públicos autonómicos"],
+      "impacto": {
+        "beneficiados": "Haciendas autonómicas, que ganan recursos corrientes y ahorran intereses de deuda.",
+        "perjudicados": "El Estado central asume más deuda y cede mayor proporción de recaudación; las CCAA del PP se oponen al diseño."
+      },
+      "plazo": { "texto": "12–24 meses", "meses_min": 12, "meses_max": 24 },
+      "coste": {
+        "texto": "21.000 M€/año para el Estado (transferencia a CCAA) + 83.000 M€ de deuda asumida",
+        "millones_anuales_min": 21000,
+        "millones_anuales_max": 23500,
+        "tipo": "gasto",
+        "fuente": "partido",
+        "nota": "Para el conjunto de las administraciones públicas la condonación es neutra (cambia de bolsillo autonómico a estatal), pero al Estado central le cuesta 21.000 M€/año en recursos cedidos y ≈2.500 M€/año en intereses."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 3, "historial": 4, "respaldo_tecnico": 2,
+          "justificacion": "El texto ya fue presentado en el CPFF y tramitado en 2026; la AIReF y Fedea cuestionan el riesgo moral de condonar deuda sin condicionalidad."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 2, "coste_fiscal": 1, "complejidad_ejecucion": 3,
+          "justificacion": "Requiere ley orgánica (mayoría absoluta) y el rechazo frontal de las CCAA gobernadas por el PP y de Junts complica su aplicación."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del PSOE 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/psoe" }
+      ]
+    },
+    {
+      "id": "psoe-08",
+      "area": "Energía y medio ambiente",
+      "titulo": "81 % de electricidad renovable en 2030, cierre nuclear en 2035 y 19.000 M€ en ferrocarril",
+      "descripcion": "Mantiene el objetivo del 81 % renovable en 2030 y el calendario de cierre nuclear hasta 2035, aprueba una Ley de Adaptación Climática y destina 19.000 millones entre 2026 y 2030 a la red ferroviaria (Adif y Renfe).",
+      "como": "Ejecución del PNIEC 2023-2030, presupuestos de Adif/Renfe y ley ordinaria de adaptación climática y agencia de emergencias.",
+      "instrumento": "presupuestos",
+      "afecta_a": ["Usuarios de tren y Cercanías", "Sector eléctrico y renovable", "Comarcas nucleares"],
+      "impacto": {
+        "beneficiados": "Sector renovable, almacenamiento, viajeros de tren y prevención de emergencias climáticas.",
+        "perjudicados": "Comarcas dependientes del empleo nuclear (requieren planes de transición justa)."
+      },
+      "plazo": { "texto": "2026–2030 (ferrocarril y renovables); 2035 (nuclear)", "meses_min": 12, "meses_max": 108 },
+      "coste": {
+        "texto": "≈ 3.800–4.500 M€/año (inversión ferroviaria y resiliencia climática)",
+        "millones_anuales_min": 3800,
+        "millones_anuales_max": 4500,
+        "tipo": "gasto",
+        "fuente": "partido",
+        "nota": "19.000 M€ en 5 años (2026–2030) equivalen a 3.800 M€/año en red ferroviaria, más la dotación de la agencia de emergencias y fondo climático."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 3, "historial": 3, "respaldo_tecnico": 4,
+          "justificacion": "Metas alineadas con el PNIEC aprobado por Bruselas, aunque en agosto de 2026 el propio Gobierno prorrogó Almaraz hasta 2030."
+        },
+        "facilidad": {
+          "marco_legal": 4, "apoyo_parlamentario": 3, "coste_fiscal": 2, "complejidad_ejecucion": 3,
+          "justificacion": "Instrumentos ya en marcha, pero sujeta a ejecución presupuestaria, permisos de red eléctrica y licitaciones ferroviarias."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del PSOE 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/psoe" }
+      ]
+    },
+    {
+      "id": "psoe-09",
+      "area": "Seguridad y justicia",
+      "titulo": "Nueva LECrim con instrucción fiscal, Agencia Anticorrupción y fin de aforamientos ajenos",
+      "descripcion": "Sustituye la Ley de Enjuiciamiento Criminal de 1882 dando la instrucción penal a los fiscales con juez de garantías, fija mandato de 5 años para el fiscal general, crea una Agencia Independiente de Integridad Pública y suprime aforamientos ajenos al cargo.",
+      "como": "Proyecto de ley orgánica y ordinaria de reforma procesal y de integridad pública en las Cortes Generales.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Jueces y fiscales", "Ciudadanía y acusados", "Cargos públicos"],
+      "impacto": {
+        "beneficiados": "Modernización procesal alineada con el resto de Europa y control independiente de integridad pública.",
+        "perjudicados": "Rechazada por sectores de la judicatura que temen falta de independencia real de la Fiscalía."
+      },
+      "plazo": { "texto": "18–36 meses", "meses_min": 18, "meses_max": 36 },
+      "coste": {
+        "texto": "≈ 150–400 M€/año (nuevas plazas de jueces/fiscales y agencia)",
+        "millones_anuales_min": 150,
+        "millones_anuales_max": 400,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Incluye ampliación de plantillas de Fiscalía y judicatura y puesta en marcha de la Agencia de Integridad Pública."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 3, "historial": 3, "respaldo_tecnico": 4,
+          "justificacion": "Proyectos ya redactados en 2025-2026 por el Ministerio de Justicia, aunque lleva dos legislaturas prometiéndose sin aprobarse."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 2, "coste_fiscal": 4, "complejidad_ejecucion": 2,
+          "justificacion": "Una nueva LECrim es una reforma monumental que requiere mayoría absoluta y fuerte resistencia corporativa de jueces y fiscales."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del PSOE 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/psoe" }
+      ]
+    },
+    {
+      "id": "psoe-10",
+      "area": "Igualdad y sociedad",
+      "titulo": "Blindar el aborto en la Constitución, ley abolicionista de prostitución y violencia vicaria",
+      "descripcion": "Reforma el art. 43 de la Constitución para blindar el aborto, aprueba la Ley Orgánica contra la Violencia Vicaria, una Ley Abolicionista del Sistema Prostitucional y tipifica como delito los deepfakes sexuales.",
+      "como": "Reforma constitucional por art. 167 CE (3/5) para el aborto; leyes orgánicas por mayoría absoluta para violencia vicaria, prostitución y reforma del Código Penal.",
+      "instrumento": "reforma-constitucional",
+      "afecta_a": ["Mujeres", "Víctimas de violencia vicaria y digital", "Entorno de la prostitución"],
+      "impacto": {
+        "beneficiados": "Mujeres y menores protegidos frente a violencia vicaria, proxenetismo y abusos digitales.",
+        "perjudicados": "División incluso en la izquierda respecto a la eficacia y efectos de la ley abolicionista de la prostitución."
+      },
+      "plazo": { "texto": "Leyes orgánicas en 6–18 meses; reforma CE incierto", "meses_min": 6, "meses_max": 48 },
+      "coste": {
+        "texto": "≈ 100–250 M€/año (valoración forense, ayudas y medios)",
+        "millones_anuales_min": 100,
+        "millones_anuales_max": 250,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Ampliación de valoración forense en juzgados de violencia y ayudas a huérfanos hasta los 26 años."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 4, "historial": 4, "respaldo_tecnico": 3,
+          "justificacion": "Proyectos ya registrados en 2026; sin embargo, la ley de prostitución ya fracasó en el Congreso por falta de consenso entre socios."
+        },
+        "facilidad": {
+          "marco_legal": 2, "apoyo_parlamentario": 1, "coste_fiscal": 5, "complejidad_ejecucion": 4,
+          "justificacion": "Blindar el aborto en la Constitución requiere el apoyo del PP (3/5), muy improbable; violencia vicaria y deepfakes sí tienen vía más fácil."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del PSOE 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/psoe" }
+      ]
+    }
+  ]
+}

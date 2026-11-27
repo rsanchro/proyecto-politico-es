@@ -1,0 +1,228 @@
+{
+  "id": "erc",
+  "siglas": "ERC",
+  "nombre": "Esquerra Republicana de Catalunya",
+  "candidato": "Gabriel Rufián",
+  "ambito": "autonomico",
+  "ideologia": "Independentismo catalán de izquierdas",
+  "color": "#FFB232",
+  "programa": {
+    "titulo": "Pel país. Per la gent. Pel futur.",
+    "fecha": "2026-11-05",
+    "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/erc"
+  },
+  "resumen": "Reclama aplicar la financiación singular acordada en enero de 2026 (+4.700 M€/año) y condonar 17.100 M€ del FLA, negociar un referéndum de autodeterminación con acompañamiento internacional, culminar el traspaso de Rodalies y nuevas competencias (migración, puertos/aeropuertos), una ley de alquiler catalana, salario mínimo catalán de 1.460 € y blindar la inmersión lingüística.",
+  "actualizado": "2026-11-27",
+  "medidas": [
+    {
+      "id": "erc-01",
+      "area": "Modelo territorial",
+      "titulo": "Financiación singular (+4.700 M€/año), Agencia Tributaria catalana y condonar 17.100 M€ del FLA",
+      "descripcion": "Aplica el modelo pactado en enero de 2026 con 4.700 M€ adicionales anuales para Cataluña, que la Agència Tributària de Catalunya recaude todos los impuestos y condona más de 17.100 millones de deuda del FLA (ahorro de ≈1.500 M€/año en intereses).",
+      "como": "Reforma orgánica de la LOFCA y ley estatal de condonación de deuda autonómica en el Congreso, más despliegue técnico de la hacienda catalana.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Cataluña (Generalitat y contribuyentes)", "Hacienda estatal", "Resto de CCAA"],
+      "impacto": {
+        "beneficiados": "Presupuesto de la Generalitat y servicios públicos en Cataluña.",
+        "perjudicados": "Hacienda estatal y tensiones con otras CCAA de régimen común si reduce los recursos de solidaridad interterritorial."
+      },
+      "plazo": { "texto": "12–36 meses", "meses_min": 12, "meses_max": 36 },
+      "coste": {
+        "texto": "4.700 M€/año adicionales para Cataluña + 17.100 M€ de deuda asumida por el Estado",
+        "millones_anuales_min": 4700,
+        "millones_anuales_max": 6200,
+        "tipo": "gasto",
+        "fuente": "partido",
+        "nota": "Cifras pactadas entre ERC y el Gobierno en enero de 2026; incluye ≈4.700 M€/año de financiación corriente y el ahorro de intereses asumido por el Estado."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 4, "historial": 5, "respaldo_tecnico": 2,
+          "justificacion": "Acuerdo concreto ya negociado con el PSOE en 2026, pero cuestionado por Fedea y la mayoría de CCAA."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 2, "coste_fiscal": 1, "complejidad_ejecucion": 2,
+          "justificacion": "Exige mayoría absoluta para reformar la LOFCA (sin el apoyo de Junts, PP ni Vox) y ampliar la capacidad de la ATC."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de ERC 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/erc" }
+      ]
+    },
+    {
+      "id": "erc-02",
+      "area": "Modelo territorial",
+      "titulo": "Referéndum de autodeterminación pactado con acompañamiento internacional",
+      "descripcion": "Propone negociar con el Estado un referéndum de autodeterminación en Cataluña con facilitación de la UE y el Consejo de Europa, además de derogar el art. 145 CE y lograr selecciones deportivas catalanas oficiales.",
+      "como": "Acuerdo político con el Gobierno central y reforma constitucional (art. 2 y 92 CE por procedimiento agravado, 2/3 y referéndum nacional).",
+      "instrumento": "reforma-constitucional",
+      "afecta_a": ["Cataluña", "Conjunto de España"],
+      "impacto": {
+        "beneficiados": "Electorado independentista y partidarios del derecho a decidir.",
+        "perjudicados": "Choca frontalmente con el art. 2 de la Constitución y el rechazo de PSOE, PP y Vox."
+      },
+      "plazo": { "texto": "Indeterminado (> 4 años)", "meses_min": 48, "meses_max": 120 },
+      "coste": {
+        "texto": "Coste administrativo bajo (≈ 20–40 M€ organizar consulta)",
+        "millones_anuales_min": 0,
+        "millones_anuales_max": 50,
+        "tipo": "neutro",
+        "fuente": "estimacion-propia",
+        "nota": "El obstáculo no es económico sino constitucional y político."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 3, "financiacion": 5, "historial": 4, "respaldo_tecnico": 1,
+          "justificacion": "Reivindicación histórica de ERC, pero sin avances tras siete años de mesa de diálogo."
+        },
+        "facilidad": {
+          "marco_legal": 0, "apoyo_parlamentario": 0, "coste_fiscal": 5, "complejidad_ejecucion": 1,
+          "justificacion": "Un referéndum de autodeterminación requiere reforma constitucional agravada (2/3, disolución de Cortes y referéndum en toda España)."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de ERC 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/erc" }
+      ]
+    },
+    {
+      "id": "erc-03",
+      "area": "Vivienda",
+      "titulo": "Ley de alquiler catalana delegada, 1,5 % PIB estatal y traspaso de Sareb y Casa 47",
+      "descripcion": "Pide delegar en la Generalitat (art. 150.1 CE) la ley de arrendamientos urbanos, dedicar el 1,5 % del PIB estatal a vivienda, ceder gratis los inmuebles de Sareb y Casa 47 en Cataluña y subir al 21 % el IVA de pisos turísticos.",
+      "como": "Ley marco o ley orgánica de delegación (art. 150 CE), convenios de cesión con Sareb/Casa 47 y reforma estatal del IVA.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Inquilinos y propietarios en Cataluña", "Sareb / Casa 47", "Turismo urbano"],
+      "impacto": {
+        "beneficiados": "Inquilinos catalanes y parque público de la Generalitat.",
+        "perjudicados": "Propietarios turísticos y estatales; elevar el gasto estatal a 1,5 % del PIB implica ≈24.000 M€/año."
+      },
+      "plazo": { "texto": "12–36 meses", "meses_min": 12, "meses_max": 36 },
+      "coste": {
+        "texto": "≈ 24.000 M€/año en toda España (1,5 % PIB estatal) + cesión de activos Sareb",
+        "millones_anuales_min": 18000,
+        "millones_anuales_max": 25000,
+        "tipo": "gasto",
+        "fuente": "partido",
+        "nota": "El 1,5 % del PIB español equivale a ≈24.000 M€/año en presupuesto de vivienda; la cesión de pisos de Sareb tiene impacto patrimonial."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 2, "historial": 4, "respaldo_tecnico": 2,
+          "justificacion": "Medidas muy detalladas y coherentes con su acción en el Congreso, aunque el 1,5 % del PIB es presupuestariamente extremo."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 2, "coste_fiscal": 0, "complejidad_ejecucion": 2,
+          "justificacion": "El TC ya anuló parte de la regulación catalana de alquileres por invasión competencial, por lo que requiere ley orgánica de delegación."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de ERC 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/erc" }
+      ]
+    },
+    {
+      "id": "erc-04",
+      "area": "Empleo",
+      "titulo": "Salario mínimo catalán de 1.460 €, jornada de 37,5 h y despido de 45 días",
+      "descripcion": "Reclama permitir a la Generalitat fijar un salario mínimo propio de 1.460 euros adaptado al coste de la vida catalán, aprobar la jornada de 37,5 horas, recuperar los 45 días por despido improcedente y traspasar la Inspección de Trabajo.",
+      "como": "Reforma del Estatuto de los Trabajadores en las Cortes y traspaso de la Inspección mediante Comisión Mixta.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Asalariados en Cataluña", "Empresas y pymes catalanas"],
+      "impacto": {
+        "beneficiados": "Trabajadores con salarios más bajos en Cataluña y trabajadores despedidos.",
+        "perjudicados": "Pymes catalanas que asumen un salario mínimo un 20 % superior al estatal."
+      },
+      "plazo": { "texto": "12–24 meses", "meses_min": 12, "meses_max": 24 },
+      "coste": {
+        "texto": "Coste asumido por empresas privadas (impacto estatal bajo)",
+        "millones_anuales_min": 0,
+        "millones_anuales_max": 200,
+        "tipo": "neutro",
+        "fuente": "estimacion-propia",
+        "nota": "Sin gasto presupuestario estatal relevante salvo contratas públicas."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 4, "historial": 4, "respaldo_tecnico": 3,
+          "justificacion": "Cifra clara (1.460 €) y debate técnico abierto sobre diferenciar el SMI según el coste de la vida territorial."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 2, "coste_fiscal": 5, "complejidad_ejecucion": 3,
+          "justificacion": "La legislación laboral es competencia exclusiva del Estado (art. 149.1.7 CE); PSOE y sindicatos estatales recelan de trocear el SMI."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de ERC 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/erc" }
+      ]
+    },
+    {
+      "id": "erc-05",
+      "area": "Seguridad y justicia",
+      "titulo": "Mossos como policía integral en puertos y aeropuertos y Consejo de Justicia catalán",
+      "descripcion": "Exige que los Mossos d'Esquadra asuman toda la seguridad en puertos, aeropuertos y tráfico, se integren en Europol/Interpol, se cree un Consejo de Justicia de Cataluña y se exija el catalán al personal judicial.",
+      "como": "Reforma de la LOPJ, acuerdos de la Junta de Seguridad y ley orgánica de delegación para competencias de tráfico y puertos.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Cataluña", "Mossos d'Esquadra", "Policía Nacional, Guardia Civil y jueces"],
+      "impacto": {
+        "beneficiados": "Autogobierno policial y judicial catalán y atención judicial en catalán.",
+        "perjudicados": "Sindicatos de Policía Nacional y Guardia Civil y opositores judiciales sin conocimiento de catalán."
+      },
+      "plazo": { "texto": "12–36 meses", "meses_min": 12, "meses_max": 36 },
+      "coste": {
+        "texto": "≈ 200–500 M€/año en transferencias estatales para ampliar plantilla de Mossos",
+        "millones_anuales_min": 200,
+        "millones_anuales_max": 500,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Ampliar la plantilla y asumir puertos/aeropuertos requiere financiación estatal adicional en la Junta de Seguridad."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 3, "historial": 4, "respaldo_tecnico": 3,
+          "justificacion": "Coherente con los acuerdos previos en la Junta de Seguridad (como ocurrió con la Ertzaintza en puertos en 2025)."
+        },
+        "facilidad": {
+          "marco_legal": 2, "apoyo_parlamentario": 2, "coste_fiscal": 4, "complejidad_ejecucion": 3,
+          "justificacion": "La parte policial puede negociarse en Junta de Seguridad (salvo fronteras Schengen), pero el Consejo de Justicia chocó antes con el TC (STC 31/2010)."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de ERC 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/erc" }
+      ]
+    },
+    {
+      "id": "erc-06",
+      "area": "Educación",
+      "titulo": "Blindar la inmersión en catalán y elevar educación al 6 % del PIB",
+      "descripcion": "Modifica la legislación estatal para impedir porcentajes obligatorios de castellano en las aulas catalanas, reclama competencias exclusivas en currículo y pide elevar el gasto educativo al 6 % del PIB y el universitario al 1 %.",
+      "como": "Reforma orgánica de la ley educativa estatal y aumento de transferencias finalistas en los Presupuestos Generales.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Sistema educativo en Cataluña", "Familias y alumnado", "Universidades"],
+      "impacto": {
+        "beneficiados": "Modelo de escuela catalana y financiación de centros y universidades.",
+        "perjudicados": "Familias que reclaman al menos un 25 % de enseñanza en castellano según jurisprudencia del TSJC y Supremo."
+      },
+      "plazo": { "texto": "12–36 meses", "meses_min": 12, "meses_max": 36 },
+      "coste": {
+        "texto": "≈ 15.000–20.000 M€/año en toda España (subir educación del 4,5 % al 6 % del PIB)",
+        "millones_anuales_min": 15000,
+        "millones_anuales_max": 20000,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "1,5 puntos del PIB estatal equivalen a más de 22.000 M€/año de gasto adicional en el conjunto del Estado."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 1, "historial": 4, "respaldo_tecnico": 2,
+          "justificacion": "Muy coherente con su acción en Cataluña, pero no detalla cómo financiar el salto al 6 % del PIB ni sortear la jurisprudencia constitucional."
+        },
+        "facilidad": {
+          "marco_legal": 2, "apoyo_parlamentario": 2, "coste_fiscal": 0, "complejidad_ejecucion": 3,
+          "justificacion": "El TC ha establecido la conjunción lingüística como límite constitucional; requiere ley orgánica y gran esfuerzo presupuestario."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de ERC 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/erc" }
+      ]
+    }
+  ]
+}

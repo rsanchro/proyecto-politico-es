@@ -1,0 +1,368 @@
+{
+  "id": "sumar",
+  "siglas": "Sumar (Frente Amplio)",
+  "nombre": "Sumar — Frente Amplio",
+  "candidato": "Ada Colau",
+  "ambito": "nacional",
+  "ideologia": "Izquierda progresista y ecologista",
+  "color": "#E51C55",
+  "programa": {
+    "titulo": "Programa 100+15 del Frente Amplio",
+    "fecha": "2026-11-12",
+    "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/sumar"
+  },
+  "resumen": "Concurre como Frente Amplio (Movimiento Sumar, IU, Más Madrid y Comuns) con Ada Colau al frente. Prioriza intervenir el mercado de la vivienda (prohibir compras de fondos, renovar alquileres y crear dos millones de pisos públicos), la jornada de 37,5 horas, una prestación universal de 200 €/mes por hijo, blindar la gestión pública sanitaria, bajar ratios a 20 alumnos y cerrar las nucleares en 2035.",
+  "actualizado": "2026-11-27",
+  "medidas": [
+    {
+      "id": "sumar-01",
+      "area": "Vivienda",
+      "titulo": "Prohibir compras especulativas de fondos, renovación automática y 2 millones de pisos",
+      "descripcion": "Prohíbe que empresas y fondos compren vivienda para especular, deroga el régimen fiscal de las socimis, impone la renovación automática de alquileres, frena desahucios y propone invertir el 1 % del PIB durante 10 años para crear 2 millones de viviendas asequibles.",
+      "como": "Reforma de la Ley de Arrendamientos Urbanos, derogación de la Ley de SOCIMIs, modificación de la Ley de Vivienda y plan plurianual de construcción/compra pública.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Inquilinos", "Fondos y grandes tenedores", "Pequeños propietarios", "Presupuestos públicos"],
+      "impacto": {
+        "beneficiados": "Inquilinos con contratos en vigor y familias con dificultades de acceso a la vivienda.",
+        "perjudicados": "Fondos de inversión, socimis y propietarios que pierden margen para revisar rentas o disponer del inmueble."
+      },
+      "plazo": { "texto": "Regulación en 3–6 meses; parque público en 10 años", "meses_min": 3, "meses_max": 120 },
+      "coste": {
+        "texto": "≈ 15.000–16.000 M€/año (1 % del PIB durante 10 años)",
+        "millones_anuales_min": 14000,
+        "millones_anuales_max": 16500,
+        "tipo": "gasto",
+        "fuente": "partido",
+        "nota": "El programa fija invertir el 1 % del PIB al año durante una década para alcanzar 2 millones de viviendas asequibles en alquiler."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 2, "historial": 4, "respaldo_tecnico": 2,
+          "justificacion": "Coherente con los decretos que impulsó en 2026 y la gestión de Colau en Barcelona, pero construir/movilizar 200.000 pisos públicos/año multiplica por diez el ritmo actual."
+        },
+        "facilidad": {
+          "marco_legal": 2, "apoyo_parlamentario": 1, "coste_fiscal": 0, "complejidad_ejecucion": 1,
+          "justificacion": "El Congreso ya tumbó la renovación automática en octubre de 2026 (con votos en contra incluso del PNV), y vetar compras a empresas puede chocar con la libre circulación de capitales de la UE."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Sumar (Frente Amplio) 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/sumar" }
+      ]
+    },
+    {
+      "id": "sumar-02",
+      "area": "Igualdad y sociedad",
+      "titulo": "Prestación universal por crianza de 200 €/mes por hijo hasta los 18 años",
+      "descripcion": "Crea una prestación universal de 200 euros mensuales (2.400 €/año) por cada menor a cargo hasta los 18 años, sin requisito de renta, para reducir la pobreza infantil.",
+      "como": "Aprobación en los Presupuestos Generales del Estado y gestión como deducción reembolsable o transferencia directa desde Hacienda / Seguridad Social.",
+      "instrumento": "presupuestos",
+      "afecta_a": ["Todas las familias con menores de 18 años", "Hacienda pública"],
+      "impacto": {
+        "beneficiados": "Más de 7,5 millones de menores y sus familias, con impacto directo en la reducción de la pobreza infantil.",
+        "perjudicados": "Exige una recaudación adicional muy elevada o reasignación presupuestaria."
+      },
+      "plazo": { "texto": "6–12 meses (en los primeros Presupuestos)", "meses_min": 6, "meses_max": 12 },
+      "coste": {
+        "texto": "≈ 18.000–19.000 M€/año brutos (≈ 10.000–12.000 M€ netos sustituyendo deducciones)",
+        "millones_anuales_min": 10000,
+        "millones_anuales_max": 19000,
+        "tipo": "gasto",
+        "fuente": "estimacion-independiente",
+        "nota": "En España hay ≈7,8 millones de menores de 18 años × 2.400 €/año = 18.700 M€ brutos. Estudios de Save the Children y EsadeEcPol sitúan el coste neto en ≈10.000–12.000 M€ si absorbe el mínimo familiar del IRPF."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 2, "historial": 4, "respaldo_tecnico": 4,
+          "justificacion": "Muy concreta y avalada por organismos de infancia (UNICEF, Save the Children), pero su coste impidió incluirla en los presupuestos durante toda la legislatura."
+        },
+        "facilidad": {
+          "marco_legal": 5, "apoyo_parlamentario": 2, "coste_fiscal": 0, "complejidad_ejecucion": 5,
+          "justificacion": "Técnicamente sencillísima de abonar vía AEAT, pero su enorme coste fiscal complica cuadrar las reglas europeas y lograr mayoría."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Sumar (Frente Amplio) 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/sumar" }
+      ]
+    },
+    {
+      "id": "sumar-03",
+      "area": "Empleo",
+      "titulo": "Jornada de 37,5 horas sin rebaja salarial y registro horario digital",
+      "descripcion": "Reduce la jornada máxima legal de 40 a 37,5 horas semanales sin pérdida de salario, implanta registro horario digital interoperable con la Inspección y mantiene el SMI al menos en el 60 % del salario medio.",
+      "como": "Proyecto de ley de reforma del Estatuto de los Trabajadores en el Congreso y real decreto anual para el SMI.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Trabajadores por cuenta ajena", "Empresas y pymes"],
+      "impacto": {
+        "beneficiados": "Millones de asalariados con convenios por encima de 37,5 horas y trabajadores en el SMI.",
+        "perjudicados": "Pymes de servicios y comercio que enfrentan aumento de costes salariales por hora."
+      },
+      "plazo": { "texto": "6–12 meses", "meses_min": 6, "meses_max": 12 },
+      "coste": {
+        "texto": "Coste directo nulo para el Estado (asumido por empresas)",
+        "millones_anuales_min": 0,
+        "millones_anuales_max": 100,
+        "tipo": "neutro",
+        "fuente": "estimacion-independiente",
+        "nota": "Gasto público residual (inspección y adaptación del registro); el coste económico recae en el sector privado."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 5, "historial": 5, "respaldo_tecnico": 3,
+          "justificacion": "Medida estrella ya llevada al Congreso por el Ministerio de Trabajo de Sumar en 2025."
+        },
+        "facilidad": {
+          "marco_legal": 4, "apoyo_parlamentario": 2, "coste_fiscal": 5, "complejidad_ejecucion": 4,
+          "justificacion": "Vía legal directa, pero ya fue derrotada en el Congreso en septiembre de 2025 por PP, Vox y Junts."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Sumar (Frente Amplio) 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/sumar" }
+      ]
+    },
+    {
+      "id": "sumar-04",
+      "area": "Fiscalidad",
+      "titulo": "Impuesto estatal a herencias >1 M€, grandes fortunas permanente y herencia universal",
+      "descripcion": "Crea un impuesto estatal sobre herencias y donaciones superiores a 1 millón de euros contra el dumping fiscal autonómico, hace permanentes los impuestos a grandes fortunas, banca y energéticas, y mantiene la propuesta de herencia universal de 20.000 € a los 23 años.",
+      "como": "Leyes ordinarias de reforma fiscal en las Cortes y partida presupuestaria plurianual para la herencia universal.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Grandes patrimonios y herencias >1 M€", "Banca y energéticas", "Jóvenes de 23 años", "CCAA"],
+      "impacto": {
+        "beneficiados": "Jóvenes al cumplir 23 años (si se aprueba la herencia universal) y Hacienda estatal.",
+        "perjudicados": "Receptores de herencias >1 M€ en CCAA con bonificación (Madrid, Andalucía) y grandes empresas financieras/energéticas."
+      },
+      "plazo": { "texto": "6–18 meses", "meses_min": 6, "meses_max": 18 },
+      "coste": {
+        "texto": "Herencia universal: ≈ 10.000 M€/año; nuevos impuestos: -4.000 a -6.000 M€/año en ingresos",
+        "millones_anuales_min": 4000,
+        "millones_anuales_max": 6000,
+        "tipo": "gasto",
+        "fuente": "estimacion-independiente",
+        "nota": "En España cumplen 23 años ≈500.000 jóvenes/año (×20.000 € = 10.000 M€), compensado parcialmente por la recaudación de los nuevos gravámenes (≈4.000–6.000 M€)."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 3, "historial": 4, "respaldo_tecnico": 2,
+          "justificacion": "Proposición de ley de herencias ya registrada en mayo de 2026; la herencia universal genera amplio escepticismo técnico por su coste y regresividad."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 2, "coste_fiscal": 2, "complejidad_ejecucion": 3,
+          "justificacion": "Los impuestos estatales a la riqueza ya tuvieron aval del TC, pero carecen de mayoría con PNV y Junts en el Congreso."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Sumar (Frente Amplio) 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/sumar" }
+      ]
+    },
+    {
+      "id": "sumar-05",
+      "area": "Sanidad",
+      "titulo": "Derogar la Ley 15/1997, blindar gestión pública e incluir dentista y óptica",
+      "descripcion": "Recupera la Ley de Gestión Pública del SNS para restringir la gestión privada de hospitales, eleva el gasto sanitario 0,5 puntos de PIB al año, incorpora salud bucodental, óptica, psicoterapia y fisioterapia y fija tiempos máximos de espera.",
+      "como": "Proyecto de ley ordinaria en el Congreso (ya aprobado en Consejo de Ministros en mayo de 2026), ampliación de cartera común y transferencias a las CCAA.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Pacientes del SNS", "Grupos hospitalarios privados", "CCAA", "Profesionales sanitarios"],
+      "impacto": {
+        "beneficiados": "Pacientes con acceso público a dentista, gafas y fisioterapia.",
+        "perjudicados": "Operadores privados de gestión sanitaria y modelos concertados como el catalán (motivo del rechazo de Junts)."
+      },
+      "plazo": { "texto": "Ley en 12 meses; ampliación de cartera en 2–4 años", "meses_min": 12, "meses_max": 48 },
+      "coste": {
+        "texto": "≈ 6.000–8.000 M€/año por cada 0,5 % de PIB adicional",
+        "millones_anuales_min": 5000,
+        "millones_anuales_max": 8000,
+        "tipo": "gasto",
+        "fuente": "partido",
+        "nota": "Medio punto del PIB español equivale a ≈8.000 M€ anuales acumulados, destinado a ampliar cartera y plantillas."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 2, "historial": 4, "respaldo_tecnico": 3,
+          "justificacion": "El Ministerio de Sanidad (Mónica García) ya aprobó el texto en mayo de 2026, pero el salto de gasto de 0,5 % PIB/año es muy difícil de cuadrar."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 2, "coste_fiscal": 1, "complejidad_ejecucion": 2,
+          "justificacion": "Junts y PNV rechazan que una ley estatal limite la gestión concertada autonómica, y la ejecución depende de las 17 CCAA."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Sumar (Frente Amplio) 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/sumar" }
+      ]
+    },
+    {
+      "id": "sumar-06",
+      "area": "Educación",
+      "titulo": "Máximo de 20 alumnos por aula, 0–3 y comedores gratuitos y 5 % del PIB",
+      "descripcion": "Retoma la proposición de ley de ratios máximas de 20 alumnos en Primaria, ESO y FP (contando doble el alumnado vulnerable), universaliza 0–3 y comedores públicos gratuitos y eleva la inversión educativa al 5 % del PIB camino del 7 %.",
+      "como": "Ley Orgánica de reforma educativa en el Congreso y convenios de financiación estatal con las CCAA para contratar docentes.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Alumnado", "Profesorado", "Familias", "CCAA"],
+      "impacto": {
+        "beneficiados": "Alumnado con atención más personalizada, familias con comedores y 0–3 gratuitos, y profesorado.",
+        "perjudicados": "Fuerte incremento del gasto recurrente en plantillas y aulas para las comunidades autónomas."
+      },
+      "plazo": { "texto": "2–4 años (despliegue progresivo por cursos)", "meses_min": 18, "meses_max": 48 },
+      "coste": {
+        "texto": "≈ 5.000–9.000 M€/año (subir al 5 % PIB + ratios + comedores)",
+        "millones_anuales_min": 5000,
+        "millones_anuales_max": 9000,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "El gasto público educativo ronda el 4,5 % del PIB; alcanzar el 5 % supone ≈8.000 M€/año adicionales para nuevos docentes, aulas y comedores."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 2, "historial": 4, "respaldo_tecnico": 4,
+          "justificacion": "Proposición de ley ya admitida a trámite en diciembre de 2025 y respaldada por evidencia pedagógica, aunque sin financiación detallada."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 3, "coste_fiscal": 1, "complejidad_ejecucion": 2,
+          "justificacion": "Requiere ley orgánica, decenas de miles de nuevos docentes y ampliación de espacios en centros gestionados por CCAA."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Sumar (Frente Amplio) 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/sumar" }
+      ]
+    },
+    {
+      "id": "sumar-07",
+      "area": "Energía y medio ambiente",
+      "titulo": "Cierre nuclear en 2035 sin prórrogas, 90 % renovable en 2030 y fin de vuelos cortos",
+      "descripcion": "Exige cumplir el cierre nuclear en 2035 sin prórrogas como la de Almaraz, elevar la electricidad renovable al 90 % en 2030 y emisiones netas cero en 2040, limitar vuelos con alternativa ferroviaria y reformar el mercado marginalista eléctrico.",
+      "como": "Reforma de la Ley de Cambio Climático, órdenes ministeriales de cierre nuclear y negociación europea para la reforma del mercado eléctrico.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Sector eléctrico y aerolíneas", "Consumidores", "Comarcas nucleares"],
+      "impacto": {
+        "beneficiados": "Sector renovable, transporte ferroviario y reducción de emisiones.",
+        "perjudicados": "Aerolíneas de rutas domésticas, comarcas nucleares y riesgo de mayor coste si falta almacenamiento."
+      },
+      "plazo": { "texto": "2027–2040", "meses_min": 12, "meses_max": 168 },
+      "coste": {
+        "texto": "≈ 2.000–4.000 M€/año (rehabilitación energética y transición justa)",
+        "millones_anuales_min": 2000,
+        "millones_anuales_max": 4000,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Rehabilitar 500.000 viviendas/año y reforzar almacenamiento y ferrocarril requiere subvenciones públicas elevadas además de inversión privada."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 2, "historial": 4, "respaldo_tecnico": 3,
+          "justificacion": "Coherente con su crítica a la prórroga de Almaraz en 2026, pero cero emisiones netas en 2040 es una meta muy por encima del calendario europeo."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 2, "coste_fiscal": 2, "complejidad_ejecucion": 2,
+          "justificacion": "Sacar tecnologías del precio marginalista depende de la normativa europea, y los vuelos cortos con alternativa requieren autorización de la Comisión Europea."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Sumar (Frente Amplio) 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/sumar" }
+      ]
+    },
+    {
+      "id": "sumar-08",
+      "area": "Inmigración",
+      "titulo": "Regularización permanente, cierre de CIE y fin de devoluciones en caliente",
+      "descripcion": "Reforma la Ley de Extranjería para crear un mecanismo permanente de regularización, cierra los Centros de Internamiento de Extranjeros (CIE), suprime las devoluciones sumarias en frontera y permite pedir asilo en embajadas.",
+      "como": "Reforma orgánica de la Ley de Extranjería y de la Ley de Asilo en las Cortes y cierre progresivo de instalaciones del Ministerio del Interior.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Personas migrantes y solicitantes de asilo", "Fuerzas de seguridad", "Empresas"],
+      "impacto": {
+        "beneficiados": "Personas en situación irregular que acceden a empleo formal y derechos, y mayor afloramiento de cotizaciones.",
+        "perjudicados": "Criticado por partidos de derecha y socios europeos que alertan de efecto llamada y tensiones con el Pacto Europeo de Migración."
+      },
+      "plazo": { "texto": "12–24 meses", "meses_min": 12, "meses_max": 24 },
+      "coste": {
+        "texto": "≈ -500 a 500 M€/año (más cotizaciones vs. recursos de acogida)",
+        "millones_anuales_min": -500,
+        "millones_anuales_max": 500,
+        "tipo": "neutro",
+        "fuente": "estimacion-propia",
+        "nota": "El ahorro de cerrar los CIE y las nuevas cotizaciones laborales compensan en parte el refuerzo de oficinas de extranjería y acogida."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 3, "historial": 4, "respaldo_tecnico": 3,
+          "justificacion": "En abril de 2026 impulsó con éxito la regularización extraordinaria (1,17 millones de solicitudes), pero cerrar los CIE sigue sin consenso ni con el PSOE."
+        },
+        "facilidad": {
+          "marco_legal": 2, "apoyo_parlamentario": 2, "coste_fiscal": 4, "complejidad_ejecucion": 3,
+          "justificacion": "Exige ley orgánica y tiene encaje difícil con el Pacto Europeo de Migración y Asilo en vigor."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Sumar (Frente Amplio) 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/sumar" }
+      ]
+    },
+    {
+      "id": "sumar-09",
+      "area": "Seguridad y justicia",
+      "titulo": "Reformar la ley mordaza, prohibir pelotas de goma y desbloquear el CGPJ",
+      "descripcion": "Acota las sanciones por desobediencia en la Ley de Seguridad Ciudadana, prohíbe las pelotas de goma y los controles por perfil racial, establece el cese automático de los vocales del CGPJ al caducar su mandato y crea becas públicas para opositar a juez.",
+      "como": "Reforma de la Ley Orgánica de Seguridad Ciudadana y de la Ley Orgánica del Poder Judicial.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Manifestantes y ciudadanía", "Fuerzas de seguridad", "Opositores a justicia"],
+      "impacto": {
+        "beneficiados": "Derecho de reunión y expresión y aspirantes a la judicatura con menores recursos.",
+        "perjudicados": "Sindicatos policiales rechazan perder presunción de veracidad o material antidisturbios."
+      },
+      "plazo": { "texto": "6–18 meses", "meses_min": 6, "meses_max": 18 },
+      "coste": {
+        "texto": "≈ 50–150 M€/año (becas judiciales y material policial alternativo)",
+        "millones_anuales_min": 50,
+        "millones_anuales_max": 150,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Gasto presupuestario reducido, principalmente en becas de preparación y sustitución de material antidisturbios."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 4, "historial": 3, "respaldo_tecnico": 4,
+          "justificacion": "Muy concreta y con respaldo de organismos de derechos humanos, pero lleva dos legislaturas bloqueada por desacuerdos entre los propios socios."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 2, "coste_fiscal": 5, "complejidad_ejecucion": 4,
+          "justificacion": "Requiere mayoría absoluta y resolver las diferencias entre PSOE, PNV, ERC y Bildu sobre el principio de autoridad."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Sumar (Frente Amplio) 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/sumar" }
+      ]
+    },
+    {
+      "id": "sumar-10",
+      "area": "Exterior y defensa",
+      "titulo": "No subir el gasto militar, embargo total a Israel y revertir el giro del Sáhara",
+      "descripcion": "Rechaza el aumento del gasto en defensa hacia el 2 % o el 5 % del PIB, exige un embargo total sin excepciones a Israel, revierte el apoyo al plan marroquí sobre el Sáhara Occidental y fija el 0,7 % para cooperación en 2030.",
+      "como": "Decisión política del Consejo de Ministros en política exterior, ley de comercio de armamento y partidas presupuestarias.",
+      "instrumento": "gestion-administrativa",
+      "afecta_a": ["Política exterior y relaciones con EE. UU., OTAN y Marruecos", "Industria de defensa", "Cooperación al desarrollo"],
+      "impacto": {
+        "beneficiados": "Organizaciones de cooperación internacional y defensa del derecho internacional en Sáhara y Palestina.",
+        "perjudicados": "Industria de defensa española y relación estratégica con OTAN, EE. UU. y Marruecos."
+      },
+      "plazo": { "texto": "Inmediato a 36 meses (0,7 % en 2030)", "meses_min": 1, "meses_max": 48 },
+      "coste": {
+        "texto": "≈ 4.000–6.000 M€/año (subir cooperación al 0,7 %, compensado si frena defensa)",
+        "millones_anuales_min": 0,
+        "millones_anuales_max": 5000,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Alcanzar el 0,7 % de la RNB en cooperación exige ≈6.000 M€/año adicionales respecto al nivel actual, aunque frenar gasto militar compensaría parte."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 3, "historial": 4, "respaldo_tecnico": 2,
+          "justificacion": "Logró el decreto de embargo a Israel en 2025, pero no pudo frenar el 2 % en defensa ni cambiar la postura del PSOE sobre el Sáhara."
+        },
+        "facilidad": {
+          "marco_legal": 4, "apoyo_parlamentario": 2, "coste_fiscal": 3, "complejidad_ejecucion": 2,
+          "justificacion": "La política exterior es prerrogativa del Gobierno, pero contradice compromisos de España en la OTAN y requeriría liderazgo en coalición."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Sumar (Frente Amplio) 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/sumar" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "id": "vox",
+  "siglas": "Vox",
+  "nombre": "Vox",
+  "candidato": "Santiago Abascal",
+  "ambito": "nacional",
+  "ideologia": "Derecha nacional-conservadora",
+  "color": "#5AC035",
+  "programa": {
+    "titulo": "Es sentido común",
+    "fecha": "2026-11-12",
+    "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf"
+  },
+  "resumen": "Propone prioridad nacional para españoles en ayudas, sanidad y vivienda pública, un plan de remigración y deportación de irregulares y delincuentes extranjeros, bajada masiva de impuestos y desregulación (derogar tres normas por cada una nueva), prórroga y expansión nuclear, reversión del Pacto Verde y reforma del CGPJ y del Código Penal.",
+  "actualizado": "2026-11-27",
+  "medidas": [
+    {
+      "id": "vox-01",
+      "area": "Fiscalidad",
+      "titulo": "Bajada masiva de IRPF, IVA y Sociedades y cuota cero a autónomos bajo el SMI",
+      "descripcion": "Promete simplificar y bajar IRPF (con rebajas por hijo), IVA y Sociedades —sin concretar tipos en el texto del 29-N—, cuota de 0 € a autónomos que no lleguen al SMI (y desde 50 € encima) y recortar gasto superfluo e ideológico.",
+      "como": "Reforma de las leyes del IRPF, IVA, Sociedades y Seguridad Social (RETA), compensada según el partido mediante auditoría y recorte del gasto público.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Contribuyentes", "Autónomos", "Empresas", "Hacienda y Seguridad Social"],
+      "impacto": {
+        "beneficiados": "Autónomos con ingresos bajos, rentas medias y altas y empresas.",
+        "perjudicados": "Recaudación estatal y autonómica y cuentas de la Seguridad Social; riesgo de recorte de servicios o mayor déficit."
+      },
+      "plazo": { "texto": "1–2 años", "meses_min": 6, "meses_max": 24 },
+      "coste": {
+        "texto": "≈ 20.000–46.000 M€/año (estimación de Vox para su plan IRPF 2025; Hacienda lo elevó a 85.000 M€)",
+        "millones_anuales_min": 20000,
+        "millones_anuales_max": 46000,
+        "tipo": "menor-ingreso",
+        "fuente": "estimacion-independiente",
+        "nota": "El programa del 29-N no fija tipos. Para su plan de 2025, Vox cifró la merma del IRPF en 46.000 M€/año y Hacienda en 85.000 M€/año; se suma la merma en cuotas RETA."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 2, "financiacion": 1, "historial": 3, "respaldo_tecnico": 1,
+          "justificacion": "El programa oficial eliminó los tipos concretos del plan 2025 y el recorte de «gasto superfluo» no cubre una merma de decenas de miles de millones."
+        },
+        "facilidad": {
+          "marco_legal": 4, "apoyo_parlamentario": 2, "coste_fiscal": 0, "complejidad_ejecucion": 3,
+          "justificacion": "Técnicamente son leyes ordinarias, pero chocan con las reglas fiscales europeas y exigirían mayoría parlamentaria."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Programa electoral Vox 29-N 2026: Es sentido común", "url": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf" },
+        { "titulo": "Resumen del programa de Vox 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/vox" }
+      ]
+    },
+    {
+      "id": "vox-02",
+      "area": "Inmigración",
+      "titulo": "Plan de remigración, supresión del arraigo y prioridad nacional en ayudas",
+      "descripcion": "Prohíbe regularizaciones masivas, suprime el arraigo, repatría a irregulares y deporta a extranjeros condenados o reincidentes, crea un plan de retorno para quienes vivan de subsidios y reserva el IMV, vivienda social y ayudas con prioridad a los españoles.",
+      "como": "Reforma orgánica de la Ley de Extranjería, del Código Penal, de las leyes de prestaciones sociales y renegociación de normativa europea y tratados bilaterales.",
+      "instrumento": "normativa-ue",
+      "afecta_a": ["Población migrante", "Servicios sociales y vivienda", "Sectores con mano de obra extranjera"],
+      "impacto": {
+        "beneficiados": "Ciudadanos españoles con acceso preferente a vivienda protegida y ayudas públicas.",
+        "perjudicados": "Personas migrantes (irregulares y regulares no nacionalizadas) y sectores económicos dependientes de mano de obra extranjera."
+      },
+      "plazo": { "texto": "1–4 años (parte inviable sin cambio de tratados UE)", "meses_min": 12, "meses_max": 48 },
+      "coste": {
+        "texto": "≈ 1.000–3.000 M€/año en operativos de expulsión (ahorro incierto en ayudas)",
+        "millones_anuales_min": 1000,
+        "millones_anuales_max": 3000,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Logística policial, judicial y aérea de repatriaciones masivas; el impacto macroeconómico negativo sobre cotizaciones sociales sería adicional."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 3, "financiacion": 2, "historial": 4, "respaldo_tecnico": 1,
+          "justificacion": "Eje central coherente con su discurso y pactos autonómicos, pero el propio Abascal ha admitido que exige reformar normas europeas y tratados."
+        },
+        "facilidad": {
+          "marco_legal": 0, "apoyo_parlamentario": 2, "coste_fiscal": 3, "complejidad_ejecucion": 1,
+          "justificacion": "Choca con la Constitución (igualdad), directivas UE de residentes de larga duración y requiere acuerdos de readmisión que países terceros rechazan."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Vox 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/vox" }
+      ]
+    },
+    {
+      "id": "vox-03",
+      "area": "Vivienda",
+      "titulo": "IVA 0 % en primera vivienda nueva, 100 % bonificación ITP y desalojo en 24 h",
+      "descripcion": "Fija IVA del 0 % en la primera vivienda habitual de nueva construcción, bonifica el 100 % del ITP en segunda mano, recupera la deducción en IRPF, deroga la Ley de Vivienda, prioriza a españoles en vivienda social y desaloja okupas en menos de 24 horas.",
+      "como": "Reforma de la Ley del IVA (sujeta a Directiva UE), modificación del ITP (cedido a CCAA), reforma de la LECrim y derogación de la Ley de Vivienda.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Compradores de primera vivienda", "Propietarios", "Inquilinos", "CCAA"],
+      "impacto": {
+        "beneficiados": "Compradores de primera vivienda (ahorro de hasta el 10 % del precio) y propietarios.",
+        "perjudicados": "Haciendas autonómicas (el ITP es uno de sus principales ingresos) e inquilinos extranjeros o en zonas tensionadas."
+      },
+      "plazo": { "texto": "6–18 meses", "meses_min": 6, "meses_max": 18 },
+      "coste": {
+        "texto": "≈ 4.000–7.000 M€/año en menor recaudación (IVA + ITP + IRPF)",
+        "millones_anuales_min": 4000,
+        "millones_anuales_max": 7000,
+        "tipo": "menor-ingreso",
+        "fuente": "estimacion-propia",
+        "nota": "La recaudación anual de ITP-AJD y el IVA de vivienda nueva supera los 14.000 M€; eximir toda primera vivienda habitual y recuperar la deducción IRPF tiene un coste muy elevado."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 1, "historial": 4, "respaldo_tecnico": 2,
+          "justificacion": "Medidas fiscales muy concretas, pero sin cuantificar y los economistas advierten de que bajar impuestos a la compra sin oferta suficiente tiende a trasladarse al precio."
+        },
+        "facilidad": {
+          "marco_legal": 2, "apoyo_parlamentario": 3, "coste_fiscal": 1, "complejidad_ejecucion": 3,
+          "justificacion": "El IVA al 0 % en vivienda nueva choca con la Directiva europea del IVA y el ITP está cedido a las comunidades autónomas."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Vox 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/vox" }
+      ]
+    },
+    {
+      "id": "vox-04",
+      "area": "Energía y medio ambiente",
+      "titulo": "Derogar el cierre nuclear, revertir el Pacto Verde y fin de las ZBE",
+      "descripcion": "Deroga el calendario de cierre nuclear y estudia nuevos reactores, revierte normas del Pacto Verde Europeo (como el fin del coche de combustión en 2035 y tasas al CO2), elimina las zonas de bajas emisiones e impulsa un Plan Nacional del Agua interconectando cuencas.",
+      "como": "Reforma de leyes energéticas y de movilidad en España, y veto o renegociación en el Consejo de la UE para las normas comunitarias.",
+      "instrumento": "normativa-ue",
+      "afecta_a": ["Conductores", "Sector agrícola e industrial", "Eléctricas", "Medio ambiente"],
+      "impacto": {
+        "beneficiados": "Conductores de vehículos antiguos, sector agroganadero crítico con la PAC verde y comarcas nucleares.",
+        "perjudicados": "Calidad del aire urbano, objetivos climáticos y fondos europeos ligados al cumplimiento del Pacto Verde."
+      },
+      "plazo": { "texto": "6–24 meses (normas nacionales); incierto en UE", "meses_min": 6, "meses_max": 48 },
+      "coste": {
+        "texto": "≈ 2.000–5.000 M€/año (obras hidráulicas + riesgo de sanciones/pérdida fondos UE)",
+        "millones_anuales_min": 2000,
+        "millones_anuales_max": 5000,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Interconectar cuencas exige miles de millones en obra pública; incumplir directivas de calidad del aire y clima conlleva sanciones del TJUE y pérdida de fondos NextGen."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 2, "historial": 5, "respaldo_tecnico": 1,
+          "justificacion": "Totalmente coherente con sus pactos autonómicos y voto europeo, pero contradice compromisos vinculantes de la UE y el consenso científico climático."
+        },
+        "facilidad": {
+          "marco_legal": 1, "apoyo_parlamentario": 3, "coste_fiscal": 2, "complejidad_ejecucion": 2,
+          "justificacion": "Prorrogar nucleares es factible, pero revertir el Pacto Verde, los derechos de CO2 y la prohibición de 2035 exige cambiar reglamentos europeos."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Vox 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/vox" }
+      ]
+    },
+    {
+      "id": "vox-05",
+      "area": "Empleo",
+      "titulo": "Derogar la reforma laboral, el registro horario y tres normas por cada nueva",
+      "descripcion": "Propone derogar la legislación laboral del Gobierno de Sánchez (reforma de 2021, registro horario y planes de igualdad obligatorios), aplicar la regla de derogar tres normas por cada una nueva y el silencio administrativo positivo general.",
+      "como": "Reforma del Estatuto de los Trabajadores, de la Ley de Procedimiento Administrativo Común y paquete de desregulación en las Cortes.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Empresas y autónomos", "Trabajadores asalariados", "Administraciones públicas"],
+      "impacto": {
+        "beneficiados": "Empresas que reducen carga burocrática y ganan flexibilidad contractual.",
+        "perjudicados": "Trabajadores que pierden garantías contra la temporalidad y control de horas extra; posible choque con hitos de fondos europeos."
+      },
+      "plazo": { "texto": "6–18 meses", "meses_min": 6, "meses_max": 18 },
+      "coste": {
+        "texto": "Coste directo neutro (posible riesgo de devolución de fondos UE)",
+        "millones_anuales_min": 0,
+        "millones_anuales_max": 0,
+        "tipo": "neutro",
+        "fuente": "estimacion-propia",
+        "nota": "La reforma de 2021 fue un hito comprometido con la Comisión Europea para recibir fondos Next Generation; revertirla podría generar conflicto con Bruselas."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 4, "historial": 5, "respaldo_tecnico": 2,
+          "justificacion": "Desarrollada en su Plan de Desregulación de junio de 2026; sin embargo, la reforma de 2021 fue pactada por patronal y sindicatos."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 2, "coste_fiscal": 5, "complejidad_ejecucion": 3,
+          "justificacion": "Se aprueba por ley ordinaria, pero el registro horario es obligatorio por sentencia del TJUE de 2019."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Vox 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/vox" }
+      ]
+    },
+    {
+      "id": "vox-06",
+      "area": "Sanidad",
+      "titulo": "Tarjeta sanitaria única y restringir atención a irregulares a urgencias graves",
+      "descripcion": "Crea una tarjeta sanitaria única con historial compartido, elimina el requisito de lenguas cooficiales en plazas sanitarias, refuerza conciertos privados contra listas de espera y excluye a extranjeros irregulares salvo urgencia grave.",
+      "como": "Reforma de la Ley de Cohesión y Calidad del SNS, derogación del RD 180/2026 y coordinación con los servicios autonómicos de salud.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Pacientes del SNS", "Extranjeros en situación irregular", "Sanitarios en CCAA con lengua cooficial"],
+      "impacto": {
+        "beneficiados": "Profesionales sanitarios que quieren movilidad sin barrera lingüística y clínicas concertadas.",
+        "perjudicados": "Extranjeros irregulares y salud pública preventiva (sociedades médicas advierten de que excluir atención primaria encarece urgencias)."
+      },
+      "plazo": { "texto": "6–18 meses", "meses_min": 6, "meses_max": 18 },
+      "coste": {
+        "texto": "≈ 0–500 M€/año (conciertos e interoperabilidad vs. ahorro limitado)",
+        "millones_anuales_min": 0,
+        "millones_anuales_max": 500,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Vox no da cifras de gasto; los conciertos para listas de espera y la Red Nacional de Oncología suponen gasto neto superior al ahorro de restringir atención a irregulares."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 3, "financiacion": 2, "historial": 4, "respaldo_tecnico": 2,
+          "justificacion": "Ya registró iniciativas idénticas en 2026, pero no cifra el coste del plan de listas de espera ni de oncología."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 3, "coste_fiscal": 4, "complejidad_ejecucion": 2,
+          "justificacion": "La gestión sanitaria y los requisitos de oposiciones autonómicas son competencia de las CCAA."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Vox 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/vox" }
+      ]
+    },
+    {
+      "id": "vox-07",
+      "area": "Educación",
+      "titulo": "Currículo unificado, EVAU única, reválidas y prioridad nacional en becas",
+      "descripcion": "Deroga la LOMLOE para establecer currículo, evaluación e inspección unificados, reválidas, EVAU única, derecho al español en toda España, distrito único, tope de alumnos de otras culturas por aula y prioridad para españoles en plazas y becas.",
+      "como": "Ley Orgánica de Educación por mayoría absoluta en el Congreso y modificación de la normativa estatal de becas.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Alumnado y familias", "Alumnado extranjero", "CCAA con lengua cooficial"],
+      "impacto": {
+        "beneficiados": "Familias que buscan homogeneidad estatal, libertad de elección de centro y escolarización en español.",
+        "perjudicados": "Alumnado de origen extranjero (afectado por cupos y prioridad nacional) y competencias educativas autonómicas."
+      },
+      "plazo": { "texto": "12–36 meses", "meses_min": 12, "meses_max": 36 },
+      "coste": {
+        "texto": "≈ 1.000–2.000 M€/año (si incluye gratuidad 0–3 años)",
+        "millones_anuales_min": 1000,
+        "millones_anuales_max": 2000,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Los cambios curriculares tienen bajo coste, pero la gratuidad de la etapa 0–3 años y las aulas de nivelación requieren financiación relevante."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 3, "financiacion": 2, "historial": 4, "respaldo_tecnico": 2,
+          "justificacion": "Coherente con su trayectoria, aunque sin cifrar los topes por aula ni la financiación de 0–3; la prioridad nacional en becas choca con derechos de residentes legales."
+        },
+        "facilidad": {
+          "marco_legal": 2, "apoyo_parlamentario": 2, "coste_fiscal": 3, "complejidad_ejecucion": 2,
+          "justificacion": "Requiere ley orgánica, choca con sentencias del TC sobre competencias educativas y con el principio de no discriminación en educación obligatoria."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Vox 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/vox" }
+      ]
+    },
+    {
+      "id": "vox-08",
+      "area": "Seguridad y justicia",
+      "titulo": "Jueces eligen el CGPJ, sedición, ilegalizar separatismo y rebaja de edad penal",
+      "descripcion": "Reforma la LOPJ para que los jueces elijan a los 12 vocales judiciales del CGPJ, recupera la sedición, agrava la malversación, prohíbe indultos por corrupción, ilegaliza partidos contra la unidad de España y rebaja la edad penal del menor.",
+      "como": "Reforma de la LOPJ, Código Penal, Ley de Partidos Políticos y Ley del Menor (todas leyes orgánicas).",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Poder Judicial", "Partidos independentistas", "Menores infractores", "Cargos públicos"],
+      "impacto": {
+        "beneficiados": "Quienes reclaman mayor dureza penal y despolitización del CGPJ.",
+        "perjudicados": "Partidos independentistas y garantías penales de menores; riesgo de inconstitucionalidad en la ilegalización ideológica."
+      },
+      "plazo": { "texto": "6–18 meses", "meses_min": 6, "meses_max": 18 },
+      "coste": {
+        "texto": "Coste directo bajo (< 100 M€/año)",
+        "millones_anuales_min": 0,
+        "millones_anuales_max": 100,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Reformas principalmente penales e institucionales, con posible coste adicional en centros de internamiento."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 4, "historial": 5, "respaldo_tecnico": 2,
+          "justificacion": "Muy coherente con sus propuestas desde 2019, pero el TC ya estableció que la Constitución no es militante y no permite ilegalizar ideas pacíficas."
+        },
+        "facilidad": {
+          "marco_legal": 1, "apoyo_parlamentario": 2, "coste_fiscal": 5, "complejidad_ejecucion": 4,
+          "justificacion": "La reforma del CGPJ y sedición son viables con mayoría absoluta, pero ilegalizar partidos por sus fines requiere reforma constitucional."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Vox 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/vox" }
+      ]
+    },
+    {
+      "id": "vox-09",
+      "area": "Exterior y defensa",
+      "titulo": "Militarizar fronteras de Ceuta y Melilla, sanciones a Marruecos y rechazo a Mercosur",
+      "descripcion": "Despliega de forma permanente a las Fuerzas Armadas en Ceuta y Melilla, impone sanciones y suspende acuerdos con Marruecos hasta que reconozca la soberanía española, presiona por Gibraltar y rechaza el acuerdo UE-Mercosur.",
+      "como": "Decisión del Consejo de Ministros y Defensa Nacional para el despliegue militar; acción diplomática bilateral y oposición en el Consejo de la UE para Mercosur.",
+      "instrumento": "gestion-administrativa",
+      "afecta_a": ["Ceuta y Melilla", "Relaciones España-Marruecos", "Sector agrario y exportador", "Fuerzas Armadas"],
+      "impacto": {
+        "beneficiados": "Productores agrarios que temen competencia de Mercosur y defensores de un refuerzo militar fronterizo.",
+        "perjudicados": "Empresas exportadoras e intereses pesqueros y energéticos ligados a Marruecos; riesgo de escalada diplomática."
+      },
+      "plazo": { "texto": "Inmediato (despliegue) a 12 meses", "meses_min": 1, "meses_max": 12 },
+      "coste": {
+        "texto": "≈ 300–800 M€/año (despliegue permanente e inversiones Ceuta/Melilla)",
+        "millones_anuales_min": 300,
+        "millones_anuales_max": 800,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "No incluye el coste comercial indirecto de suspender acuerdos con Marruecos ni el incremento general de Defensa (sin cifra en el programa)."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 3, "financiacion": 2, "historial": 5, "respaldo_tecnico": 2,
+          "justificacion": "Abre el programa oficial del 29-N, pero bloquear Mercosur en solitario no basta sin minoría de bloqueo en la UE."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 4, "coste_fiscal": 4, "complejidad_ejecucion": 2,
+          "justificacion": "El Gobierno controla las Fuerzas Armadas y la política exterior, pero la política comercial es competencia exclusiva de la UE."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Vox 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/vox" }
+      ]
+    },
+    {
+      "id": "vox-10",
+      "area": "Igualdad y sociedad",
+      "titulo": "Derogar leyes de género y extender beneficios de familia numerosa desde el primer hijo",
+      "descripcion": "Propone derogar las «leyes de género» sustituyéndolas por normas de protección a víctimas, un plan de natalidad que extiende progresivamente beneficios de familia numerosa desde el primer hijo, cotización pagada por el Estado a cuidadores de hijos y deporte femenino por sexo biológico.",
+      "como": "Reforma de leyes orgánicas (violencia de género, ley trans), Ley de Familias y presupuestos de la Seguridad Social.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Familias con hijos", "Mujeres víctimas de violencia", "Colectivo LGTBI/trans"],
+      "impacto": {
+        "beneficiados": "Familias con uno o dos hijos que accedan a bonificaciones fiscales y de transporte.",
+        "perjudicados": "Colectivo trans y recursos específicos de atención a la violencia de género."
+      },
+      "plazo": { "texto": "12–24 meses", "meses_min": 12, "meses_max": 24 },
+      "coste": {
+        "texto": "≈ 2.000–4.500 M€/año (extensión beneficios familia numerosa + cotizaciones)",
+        "millones_anuales_min": 2000,
+        "millones_anuales_max": 4500,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Extender bonificaciones de familia numerosa (deducción IRPF de 1.200 €, tasas, transporte) a millones de familias con 1–2 hijos implica varios miles de millones anuales."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 3, "financiacion": 1, "historial": 4, "respaldo_tecnico": 2,
+          "justificacion": "Línea coherente con sus acuerdos en Andalucía y Extremadura, pero el texto del 29-N omite qué leyes exactas deroga y cuánto cuesta el plan de natalidad."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 2, "coste_fiscal": 2, "complejidad_ejecucion": 3,
+          "justificacion": "Requiere mayoría absoluta para leyes orgánicas y financiación relevante en Presupuestos."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Vox 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/vox" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "id": "d21",
+  "siglas": "Democracia 21",
+  "nombre": "Democracia 21 (con Ciudadanos y UCIN)",
+  "candidato": "Miriam González Durántez",
+  "ambito": "nacional",
+  "ideologia": "Centro liberal y regeneracionista",
+  "color": "#EB6B1F",
+  "programa": {
+    "titulo": "La España que merecemos",
+    "fecha": "2026-11-14",
+    "url": "https://democracia21.es/"
+  },
+  "resumen": "Debuta en Madrid y Barcelona en coalición con Ciudadanos y UCIN. Su núcleo es la regeneración institucional (recorte del 90 % de asesores, delito de enchufismo, juzgados anticorrupción y CGPJ elegido por jueces), un pacto temporal de alquiler con vivienda sin impuestos para menores de 35 años, incentivos a la productividad y pymes sin bajar ni subir impuestos en conjunto, gerentes sanitarios por concurso y una asamblea ciudadana para pensiones.",
+  "actualizado": "2026-11-27",
+  "medidas": [
+    {
+      "id": "d21-01",
+      "area": "Instituciones",
+      "titulo": "Recortar el 90 % de asesores, delito de enchufismo y juzgados anticorrupción",
+      "descripcion": "Reduce un 90 % los asesores eventuales, tipifica el delito de enchufismo, hace imprescriptible la corrupción con inhabilitación perpetua, crea juzgados especializados (juzgados por una CCAA adyacente) y suspende el sueldo del Gobierno si no presenta Presupuestos.",
+      "como": "Reforma de la Ley del Gobierno, Código Penal, LOPJ y creación de una Oficina Anticorrupción con capacidad sancionadora.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Cargos públicos y asesores", "Administración de Justicia", "Contratación pública"],
+      "impacto": {
+        "beneficiados": "Profesionalización de la Administración, transparencia y lucha contra la corrupción.",
+        "perjudicados": "Personal eventual de libre designación y partidos que dependen de nombramientos políticos."
+      },
+      "plazo": { "texto": "6–18 meses", "meses_min": 6, "meses_max": 18 },
+      "coste": {
+        "texto": "≈ -100 a 50 M€/año (ahorro en asesores compensa los nuevos juzgados y la oficina)",
+        "millones_anuales_min": -100,
+        "millones_anuales_max": 50,
+        "tipo": "ahorro",
+        "fuente": "estimacion-propia",
+        "nota": "Recortar asesores ahorra varias decenas de millones al año, lo que cubre sobradamente doblar medios de la Fiscalía Anticorrupción."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 5, "historial": 3, "respaldo_tecnico": 4,
+          "justificacion": "Bloque central muy detallado en su documento España Limpia y alineado con recomendaciones de GRECO y la OCDE."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 2, "coste_fiscal": 5, "complejidad_ejecucion": 3,
+          "justificacion": "Requiere leyes orgánicas y consenso con partidos grandes poco proclives a reducir asesores o perder aforamientos (que además exigen reforma constitucional para diputados)."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Web oficial Democracia 21", "url": "https://democracia21.es/" },
+        { "titulo": "Resumen del programa de Democracia 21 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/democracia-21" }
+      ]
+    },
+    {
+      "id": "d21-02",
+      "area": "Vivienda",
+      "titulo": "Tope temporal al alquiler con protección al casero y 0 % impuestos a menores de 35",
+      "descripcion": "Combina un tope temporal al alquiler en zonas tensionadas con mediación vinculante en 30 días y pago público de impagos vulnerables, exime de IVA, ITP y AJD a menores de 35 (hasta 400.000 €) y crea un fondo de 10.000 M€ con fondos europeos.",
+      "como": "Reforma de la LAU, creación de juzgados de arrendamientos, reforma fiscal (IVA/ITP/AJD) y reprogramación de fondos Next Generation ante la Comisión Europea.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Menores de 35 años", "Inquilinos y pequeños propietarios", "Compradores extracomunitarios"],
+      "impacto": {
+        "beneficiados": "Jóvenes compradores, inquilinos en zonas tensionadas y pequeños propietarios protegidos frente a impagos.",
+        "perjudicados": "Haciendas autonómicas (bajada de ITP al 0–2 %) y compradores no residentes extracomunitarios (recargo del 10–25 %)."
+      },
+      "plazo": { "texto": "6–18 meses (plan barrios a 10 años)", "meses_min": 6, "meses_max": 120 },
+      "coste": {
+        "texto": "≈ 2.500–4.500 M€/año (rebaja IVA/ITP/AJD + 1.000 M€/año de fondos UE)",
+        "millones_anuales_min": 2500,
+        "millones_anuales_max": 4500,
+        "tipo": "menor-ingreso",
+        "fuente": "estimacion-propia",
+        "nota": "Bajar el ITP general al 2 %, IVA al 4 % y 0 % a menores de 35 supone una merma recaudatoria importante, compensada solo en parte por el recargo a extracomunitarios y el IVA turístico al 10 %."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 3, "historial": 3, "respaldo_tecnico": 3,
+          "justificacion": "Diseño técnico muy detallado y equilibrado entre oferta y protección, aunque reprogramar 10.000 M€ de Next Generation requiere autorización de Bruselas."
+        },
+        "facilidad": {
+          "marco_legal": 2, "apoyo_parlamentario": 3, "coste_fiscal": 2, "complejidad_ejecucion": 2,
+          "justificacion": "El IVA al 0 % en vivienda nueva choca con la Directiva europea del IVA, el ITP es autonómico y los fondos UE tienen plazos estrictos."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Democracia 21 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/democracia-21" }
+      ]
+    },
+    {
+      "id": "d21-03",
+      "area": "Economía",
+      "titulo": "Pluses de productividad al 5 % de IRPF, Sociedades al 5 % reinvertido y cuota mensual de autónomos",
+      "descripcion": "Fija un tipo único del 5 % de IRPF a pluses por productividad (hasta 5.000 €/año), Sociedades al 5 % para beneficios reinvertidos de pymes, deducción a empresas que suban sueldos sobre el IPC, cuota de autónomos mensual sobre lo facturado e IVA franquiciado hasta 85.000 €.",
+      "como": "Reforma de las leyes del IRPF, Sociedades, IVA y régimen RETA, compensando la recaudación al gravar plusvalías a menos de un año como renta del trabajo y caducar beneficios fiscales.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Trabajadores y pymes", "Autónomos", "Inversores a corto plazo"],
+      "impacto": {
+        "beneficiados": "Pymes que reinvierten, trabajadores con incentivos ligados a productividad y autónomos con ingresos irregulares.",
+        "perjudicados": "Inversores de corto plazo (<1 año) y beneficiarios de deducciones fiscales que caduquen."
+      },
+      "plazo": { "texto": "6–18 meses", "meses_min": 6, "meses_max": 18 },
+      "coste": {
+        "texto": "≈ 500–2.000 M€/año netos (busca neutralidad fiscal revisando beneficios)",
+        "millones_anuales_min": 500,
+        "millones_anuales_max": 2000,
+        "tipo": "menor-ingreso",
+        "fuente": "estimacion-propia",
+        "nota": "El partido afirma que «no hace falta subir ni bajar impuestos», aunque los incentivos a pluses y reinversión implican merma inicial antes de eliminar beneficios fiscales ineficientes."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 3, "historial": 3, "respaldo_tecnico": 4,
+          "justificacion": "Medidas muy concretas y alineadas con recomendaciones de la AIReF sobre evaluación de beneficios fiscales e IVA franquiciado europeo."
+        },
+        "facilidad": {
+          "marco_legal": 4, "apoyo_parlamentario": 3, "coste_fiscal": 3, "complejidad_ejecucion": 3,
+          "justificacion": "Vía legislativa ordinaria, pero vigilar que los pluses al 5 % no se usen para eludir IRPF salarial ordinario exige control de la AEAT."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Democracia 21 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/democracia-21" }
+      ]
+    },
+    {
+      "id": "d21-04",
+      "area": "Sanidad",
+      "titulo": "Gerentes hospitalarios por concurso, quirófanos de tarde y fin de guardias de 24 h",
+      "descripcion": "Suprime nombramientos políticos de gerentes de hospitales, abre quirófanos por la tarde (incluso alquilando turnos vacíos a mutuas a tarifa pública), sustituye guardias de 24 h por turnos de 12 h, sube enfermería al grupo A1 y crea historia clínica única.",
+      "como": "Reforma del Estatuto Marco del personal sanitario, ley de profesionalización directiva y acuerdos en el Consejo Interterritorial con las CCAA.",
+      "instrumento": "acuerdo-ccaa",
+      "afecta_a": ["Pacientes en lista de espera", "Médicos y enfermeras", "Directivos sanitarios", "CCAA"],
+      "impacto": {
+        "beneficiados": "Profesionales sanitarios (fin de guardias de 24 h, grupo A1 para enfermería) y pacientes.",
+        "perjudicados": "Coste salarial adicional de pasar enfermería al A1 y reorganizar plantillas para cubrir turnos de 12 h."
+      },
+      "plazo": { "texto": "12–36 meses", "meses_min": 12, "meses_max": 36 },
+      "coste": {
+        "texto": "≈ 1.000–2.000 M€/año (reclasificación A1 y ampliación de plantillas para turnos de 12 h)",
+        "millones_anuales_min": 1000,
+        "millones_anuales_max": 2000,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Reclasificar a ≈200.000 enfermeras públicas al grupo A1 y cubrir guardias en turnos de 12 h requiere inversión salarial significativa, compensada solo en parte por mejor gestión."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 2, "historial": 3, "respaldo_tecnico": 4,
+          "justificacion": "Medidas muy concretas y respaldadas por colegios profesionales (fin de guardias de 24 h, gerentes por mérito), aunque falta cuantificar el coste del grupo A1."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 3, "coste_fiscal": 3, "complejidad_ejecucion": 2,
+          "justificacion": "La gestión de hospitales y gerentes pertenece a las 17 CCAA, lo que dificulta imponer el concurso desde el Estado."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Democracia 21 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/democracia-21" }
+      ]
+    },
+    {
+      "id": "d21-05",
+      "area": "Educación",
+      "titulo": "MIR educativo de 2 años, economía en la ESO y Hucha de Formación de 500 €",
+      "descripcion": "Fija la meta del top 10 europeo en PISA en 8 años, crea un MIR docente de dos años remunerados, introduce Cultura Económica obligatoria en la ESO, paga las becas en septiembre y funde Bono Cultural y Verano Joven en una Hucha de Formación de 500 € a los 18 años.",
+      "como": "Reforma de la normativa docente y curricular estatal, acuerdo con CCAA y reasignación presupuestaria de bonos juveniles existentes.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Futuros docentes", "Alumnado de ESO y bachillerato", "Jóvenes de 18 años"],
+      "impacto": {
+        "beneficiados": "Calidad docente, educación financiera del alumnado y jóvenes que deciden su formación a los 18 años.",
+        "perjudicados": "Industria cultural que recibía el Bono Cultural Joven específico."
+      },
+      "plazo": { "texto": "12–36 meses (meta PISA a 8 años)", "meses_min": 12, "meses_max": 96 },
+      "coste": {
+        "texto": "≈ 300–600 M€/año (MIR educativo; la hucha de 500 € sustituye bonos vigentes)",
+        "millones_anuales_min": 300,
+        "millones_anuales_max": 600,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "El Bono Cultural y Verano Joven ya cuestan >300 M€/año; el coste neto adicional corresponde a remunerar dos años de prácticas MIR a los nuevos docentes."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 4, "historial": 3, "respaldo_tecnico": 5,
+          "justificacion": "Propuestas muy concretas, con financiación razonable y gran respaldo de informes educativos internacionales (OCDE/PISA)."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 3, "coste_fiscal": 4, "complejidad_ejecucion": 3,
+          "justificacion": "Requiere consenso con CCAA y facultades de Educación, además de ley orgánica para cambios curriculares."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Democracia 21 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/democracia-21" }
+      ]
+    },
+    {
+      "id": "d21-06",
+      "area": "Seguridad y justicia",
+      "titulo": "Jueces eligen el CGPJ sin asociaciones, sorteo si hay bloqueo y nueva LECrim",
+      "descripcion": "Los jueces eligen directamente a los vocales judiciales del CGPJ sin asociaciones, los nombramientos de organismos independientes bloqueados >3 meses se deciden por sorteo, veta 10–20 años a ex cargos políticos y aprueba una nueva LECrim.",
+      "como": "Reforma de la LOPJ, LOTC, Estatuto del Ministerio Fiscal y leyes reguladoras de organismos independientes.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Poder Judicial", "Organismos reguladores", "Partidos políticos"],
+      "impacto": {
+        "beneficiados": "Independencia institucional y fin de bloqueos crónicos de renovación.",
+        "perjudicados": "Partidos mayoritarios y asociaciones judiciales, que pierden capacidad de influencia."
+      },
+      "plazo": { "texto": "6–24 meses", "meses_min": 6, "meses_max": 24 },
+      "coste": {
+        "texto": "Coste neutro (reforma institucional)",
+        "millones_anuales_min": 0,
+        "millones_anuales_max": 50,
+        "tipo": "neutro",
+        "fuente": "estimacion-propia",
+        "nota": "Sin coste presupuestario significativo salvo expediente judicial electrónico común."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 5, "historial": 3, "respaldo_tecnico": 4,
+          "justificacion": "Reglas muy claras y medibles; su único límite es ser un partido nuevo sin historial previo de gobierno."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 2, "coste_fiscal": 5, "complejidad_ejecucion": 4,
+          "justificacion": "Exige leyes orgánicas y acuerdos parlamentarios con PP o PSOE (y el sorteo para órganos constitucionales podría requerir encaje legal cuidadoso)."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Democracia 21 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/democracia-21" }
+      ]
+    },
+    {
+      "id": "d21-07",
+      "area": "Inmigración",
+      "titulo": "Visado de búsqueda de empleo de 6 meses, extranjería digital y registro de expulsiones",
+      "descripcion": "Crea un visado de 6 meses por puntos (inspirado en la Chancenkarte alemana) ligado a vacantes, digitaliza Extranjería con citas nominativas, crea un registro único de ejecución de expulsiones (priorizando delincuentes) y aplica el Pacto Europeo de Asilo.",
+      "como": "Reforma del Reglamento de Extranjería, desarrollo digital del Ministerio de Inclusión/Interior y aplicación del Pacto Europeo de Migración.",
+      "instrumento": "real-decreto",
+      "afecta_a": ["Trabajadores extranjeros", "Empresas con vacantes", "Oficinas de extranjería"],
+      "impacto": {
+        "beneficiados": "Inmigración regular vinculada al empleo y eliminación de mafias de reventa de citas.",
+        "perjudicados": "Inmigración irregular y quienes no obtengan contrato en el plazo de 6–9 meses."
+      },
+      "plazo": { "texto": "6–18 meses", "meses_min": 6, "meses_max": 18 },
+      "coste": {
+        "texto": "≈ 100–250 M€/año (digitalización, formación en origen y gestión)",
+        "millones_anuales_min": 100,
+        "millones_anuales_max": 250,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Inversión moderada en sistemas digitales y oficinas consulares, compensable con cotizaciones de nuevos trabajadores regulares."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 4, "historial": 3, "respaldo_tecnico": 4,
+          "justificacion": "Modelo inspirado en experiencias reales (Alemania) y totalmente compatible con el Pacto Europeo de Migración."
+        },
+        "facilidad": {
+          "marco_legal": 4, "apoyo_parlamentario": 4, "coste_fiscal": 5, "complejidad_ejecucion": 3,
+          "justificacion": "Gran parte puede aprobarse vía reglamento estatal; el único cuello de botella sigue siendo la cooperación de terceros países en retornos."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Democracia 21 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/democracia-21" }
+      ]
+    },
+    {
+      "id": "d21-08",
+      "area": "Pensiones",
+      "titulo": "Asamblea Ciudadana de 150 personas por sorteo y reforzar la AIReF para pensiones",
+      "descripcion": "Convoca en los primeros 100 días una Asamblea Ciudadana de 150 personas elegidas por sorteo que deliberará un año sobre la reforma de las pensiones, refuerza la independencia de la AIReF con simulador abierto y facilita compatibilizar pensión y trabajo.",
+      "como": "Orden o real decreto para convocar la Asamblea Ciudadana y ley orgánica para reforzar la AIReF y remitir recomendaciones al Pacto de Toledo.",
+      "instrumento": "real-decreto",
+      "afecta_a": ["Pensionistas y jóvenes", "AIReF y Pacto de Toledo"],
+      "impacto": {
+        "beneficiados": "Transparencia y debate intergeneracional basado en datos.",
+        "perjudicados": "No define postura concreta sobre revalorización con el IPC ni edad de jubilación, posponiendo la decisión."
+      },
+      "plazo": { "texto": "Convocatoria en 100 días; informe en 15 meses", "meses_min": 3, "meses_max": 18 },
+      "coste": {
+        "texto": "≈ 5–15 M€ (organización de la asamblea y simulador AIReF)",
+        "millones_anuales_min": 5,
+        "millones_anuales_max": 15,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Coste administrativo mínimo; el impacto real dependería de las reformas que posteriormente aprobarán las Cortes."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 5, "historial": 3, "respaldo_tecnico": 3,
+          "justificacion": "El mecanismo deliberativo está bien descrito, pero evita mojarse sobre la sostenibilidad o el IPC."
+        },
+        "facilidad": {
+          "marco_legal": 5, "apoyo_parlamentario": 4, "coste_fiscal": 5, "complejidad_ejecucion": 4,
+          "justificacion": "Muy fácil de convocar y financiar (como ya se hizo con la Asamblea Ciudadana del Clima), aunque sus conclusiones no son vinculantes."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Democracia 21 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/democracia-21" }
+      ]
+    }
+  ]
+}

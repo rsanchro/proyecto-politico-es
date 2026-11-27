@@ -1,0 +1,371 @@
+{
+  "id": "pp",
+  "siglas": "PP",
+  "nombre": "Partido Popular",
+  "candidato": "Alberto Núñez Feijóo",
+  "ambito": "nacional",
+  "ideologia": "Centroderecha liberal-conservador",
+  "color": "#1E4B8F",
+  "programa": {
+    "titulo": "La Reconstrucción Nacional",
+    "fecha": "2026-11-10",
+    "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf"
+  },
+  "resumen": "Propone rebajas fiscales a familias, jóvenes y autónomos, derogar la Ley de Vivienda para impulsar un millón de viviendas, prorrogar las nucleares, endurecer el control migratorio y la reincidencia, reformar la elección del CGPJ y la Fiscalía, y pactar una financiación autonómica multilateral.",
+  "actualizado": "2026-11-27",
+  "medidas": [
+    {
+      "id": "pp-01",
+      "area": "Fiscalidad",
+      "titulo": "IRPF al 0 % el primer año para jóvenes de 18 a 35 y exención al SMI",
+      "descripcion": "Exime del IRPF a los jóvenes de 18 a 35 años durante su primer año laboral (25 %, 50 % y 75 % en los tres siguientes), exime por ley a quien cobre el SMI y crea una deducción familiar reembolsable mensual.",
+      "como": "Reforma de la Ley del IRPF tramitada como proyecto de ley en las Cortes o incorporada a los Presupuestos Generales del Estado, acompañada de gestión mensual por la Agencia Tributaria.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Jóvenes de 18 a 35 años", "Perceptores del SMI", "Familias con hijos", "Hacienda pública"],
+      "impacto": {
+        "beneficiados": "Jóvenes que acceden a su primer empleo, trabajadores en el SMI y familias con hijos (que reciben deducción incluso sin cuota suficiente).",
+        "perjudicados": "Menor recaudación para el Estado y las CCAA (el IRPF está cedido al 50 %), obligando a compensar gasto o elevar déficit."
+      },
+      "plazo": { "texto": "Primer año de legislatura", "meses_min": 6, "meses_max": 12 },
+      "coste": {
+        "texto": "≈ 3.500–6.000 M€/año en menor recaudación",
+        "millones_anuales_min": 3500,
+        "millones_anuales_max": 6000,
+        "tipo": "menor-ingreso",
+        "fuente": "estimacion-propia",
+        "nota": "El PP no cifra el coste total y remite a una auditoría del gasto en 100 días. Estimación basada en la base imponible de jóvenes entrantes y el coste de extender deducciones reembolsables."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 1, "historial": 3, "respaldo_tecnico": 2,
+          "justificacion": "Tramos y destinatarios bien definidos, pero sin memoria económica ni fuente de financiación concretada."
+        },
+        "facilidad": {
+          "marco_legal": 4, "apoyo_parlamentario": 3, "coste_fiscal": 2, "complejidad_ejecucion": 4,
+          "justificacion": "Solo requiere ley ordinaria o Presupuestos y gestión de la AEAT, aunque impacta en la recaudación cedida a CCAA."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Programa electoral PP 2026: La Reconstrucción Nacional", "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf" },
+        { "titulo": "Resumen del programa del PP 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/pp" }
+      ]
+    },
+    {
+      "id": "pp-02",
+      "area": "Fiscalidad",
+      "titulo": "IVA al 0 % en alimentos básicos y al 10 % en luz y gas",
+      "descripcion": "Reduce al 0 % el IVA de carne, pescado, leche, huevos, aceite, frutas, verduras y conservas mientras persista la pérdida de poder adquisitivo, y rebaja al 10 % el IVA de electricidad y gas.",
+      "como": "Real decreto-ley de medidas fiscales o reforma de la Ley del IVA, respetando los márgenes que la Directiva europea del IVA permite para bienes esenciales y energía.",
+      "instrumento": "decreto-ley",
+      "afecta_a": ["Todos los hogares", "Sector agroalimentario", "Hacienda pública"],
+      "impacto": {
+        "beneficiados": "Hogares consumidores, especialmente rentas bajas que destinan mayor proporción de su renta a alimentación y energía.",
+        "perjudicados": "Recaudación estatal y autonómica (IVA cedido al 50 %); parte del ahorro puede ser absorbido por márgenes si no hay competencia."
+      },
+      "plazo": { "texto": "Primeros 100 días", "meses_min": 1, "meses_max": 4 },
+      "coste": {
+        "texto": "≈ 3.000–4.500 M€/año en menor recaudación",
+        "millones_anuales_min": 3000,
+        "millones_anuales_max": 4500,
+        "tipo": "menor-ingreso",
+        "fuente": "estimacion-independiente",
+        "nota": "Basado en el coste recaudatorio observado por Hacienda y AIReF en las rebajas temporales del IVA de alimentos (≈1.700 M€/año) y energía (≈1.500–2.500 M€/año), ampliado a carne y pescado."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 2, "historial": 4, "respaldo_tecnico": 2,
+          "justificacion": "Medida muy concreta y defendida repetidamente por el PP, aunque la AIReF y la CE recomiendan ayudas focalizadas en lugar de rebajas generales de IVA."
+        },
+        "facilidad": {
+          "marco_legal": 4, "apoyo_parlamentario": 4, "coste_fiscal": 2, "complejidad_ejecucion": 5,
+          "justificacion": "Aprobable por decreto-ley con aplicación inmediata en caja, aunque con impacto fiscal relevante y sujeta a revisión en Bruselas."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del PP 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/pp" }
+      ]
+    },
+    {
+      "id": "pp-03",
+      "area": "Vivienda",
+      "titulo": "Un millón de viviendas, nueva Ley del Suelo y derogar la Ley de Vivienda",
+      "descripcion": "Promete impulsar un millón de viviendas en cuatro años, derogar la Ley de Vivienda y sus zonas tensionadas, licencias de obra en 3 meses con silencio positivo, IVA al 4 % para menores de 40 y desalojo de okupas en 48 horas.",
+      "como": "Derogación de la Ley de Vivienda de 2023, nueva Ley del Suelo estatal, reforma de la LECrim para desalojos exprés y convenios con CCAA y ayuntamientos para liberar suelo público.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Jóvenes menores de 40 años", "Propietarios", "Inquilinos en zonas tensionadas", "Promotores y ayuntamientos"],
+      "impacto": {
+        "beneficiados": "Compradores jóvenes de primera vivienda, propietarios particulares y sector promotor.",
+        "perjudicados": "Inquilinos que pierden la cobertura de topes de renta en zonas tensionadas; ayuntamientos que pierden margen de control urbanístico con el silencio positivo."
+      },
+      "plazo": { "texto": "Leyes en 6–12 meses; parque en 4–8 años", "meses_min": 6, "meses_max": 48 },
+      "coste": {
+        "texto": "≈ 1.500–3.000 M€/año (rebaja IVA 4 %, deducciones y avales)",
+        "millones_anuales_min": 1500,
+        "millones_anuales_max": 3000,
+        "tipo": "menor-ingreso",
+        "fuente": "estimacion-propia",
+        "nota": "Incluye la bajada del IVA del 10 % al 4 % para menores de 40, la deducción Hucha Hogar Joven y el plan Tres años+, sin contar inversión privada."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 2, "historial": 4, "respaldo_tecnico": 2,
+          "justificacion": "La parte normativa y fiscal es muy concreta y coherente con su voto, pero construir 250.000 viviendas/año duplica el ritmo actual del sector."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 3, "coste_fiscal": 3, "complejidad_ejecucion": 2,
+          "justificacion": "Derogar leyes estatales es viable con mayoría, pero el urbanismo y las licencias dependen de CCAA y 8.131 ayuntamientos."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Programa electoral PP 2026: La Reconstrucción Nacional", "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf" },
+        { "titulo": "Resumen del programa del PP 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/pp" }
+      ]
+    },
+    {
+      "id": "pp-04",
+      "area": "Energía y medio ambiente",
+      "titulo": "Prórroga de las centrales nucleares y fin del impuesto de generación eléctrica",
+      "descripcion": "Tramita en los primeros 100 días la extensión de la vida útil de Almaraz, Ascó, Vandellós, Cofrentes y Trillo con aval del CSN, suprime el impuesto del 7 % a la generación eléctrica y crea una Tarifa Social Única.",
+      "como": "Modificación de las órdenes ministeriales de cierre, informe vinculante del Consejo de Seguridad Nuclear, acuerdo con las empresas propietarias y reforma fiscal en las Cortes.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Consumidores de electricidad", "Comarcas nucleares", "Empresas eléctricas", "Hacienda"],
+      "impacto": {
+        "beneficiados": "Consumidores eléctricos (menor carga fiscal), empleo en comarcas nucleares y empresas propietarias.",
+        "perjudicados": "Recaudación fiscal (el impuesto del 7 % recauda en torno a 1.100–1.500 M€/año) y gestión a más largo plazo de residuos radiactivos."
+      },
+      "plazo": { "texto": "Primeros 100 días para iniciar trámites; 6–12 meses", "meses_min": 3, "meses_max": 12 },
+      "coste": {
+        "texto": "≈ 1.200–1.600 M€/año en menor recaudación",
+        "millones_anuales_min": 1200,
+        "millones_anuales_max": 1600,
+        "tipo": "menor-ingreso",
+        "fuente": "estimacion-independiente",
+        "nota": "Estimación basada en la recaudación histórica del Impuesto sobre el Valor de la Producción de la Energía Eléctrica (IVPEE, 7 %)."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 3, "historial": 5, "respaldo_tecnico": 3,
+          "justificacion": "Plazo, centrales y medidas fiscales totalmente concretadas y coherentes con sus iniciativas parlamentarias de 2025."
+        },
+        "facilidad": {
+          "marco_legal": 4, "apoyo_parlamentario": 4, "coste_fiscal": 3, "complejidad_ejecucion": 4,
+          "justificacion": "Requiere decisión del Gobierno, aval técnico del CSN y acuerdo con las eléctricas; cuenta con afinidad en Vox y abstención de Junts."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del PP 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/pp" }
+      ]
+    },
+    {
+      "id": "pp-05",
+      "area": "Sanidad",
+      "titulo": "4.500 médicos más en Atención Primaria e historial clínico único",
+      "descripcion": "Compromete al menos 4.500 médicos adicionales en Atención Primaria, ampliar plazas MIR, reducir guardias, crear un historial clínico único en toda España y reforzar el papel de las mutuas en bajas laborales.",
+      "como": "Pacto de Estado por la Sanidad con las CCAA en el Consejo Interterritorial, pieza separada de financiación sanitaria, ampliación de unidades docentes MIR y reforma de la Ley General de Seguridad Social.",
+      "instrumento": "acuerdo-ccaa",
+      "afecta_a": ["Pacientes del SNS", "Médicos y sanitarios", "CCAA", "Mutuas y empresas"],
+      "impacto": {
+        "beneficiados": "Pacientes de Atención Primaria y movilidad entre autonomías; médicos con guardias más cortas.",
+        "perjudicados": "Sindicatos cuestionan que las mutuas puedan dar altas por posible conflicto de intereses con las empresas."
+      },
+      "plazo": { "texto": "Plan en 100 días; despliegue en 2–5 años", "meses_min": 6, "meses_max": 60 },
+      "coste": {
+        "texto": "≈ 600–1.000 M€/año (salarios, guardias y plan salud mental)",
+        "millones_anuales_min": 600,
+        "millones_anuales_max": 1000,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "4.500 facultativos suponen ≈350–450 M€/año en masa salarial más inversión en interoperabilidad y el Plan Nacional de Salud Mental 2027-2037."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 2, "historial": 3, "respaldo_tecnico": 3,
+          "justificacion": "Cifra de médicos y medidas bien definidas, pero formar un especialista MIR lleva 4–5 años y faltan partidas detalladas."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 3, "coste_fiscal": 3, "complejidad_ejecucion": 2,
+          "justificacion": "La sanidad está transferida a las 17 CCAA y el cuello de botella real es el tiempo de formación de nuevos médicos."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del PP 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/pp" }
+      ]
+    },
+    {
+      "id": "pp-06",
+      "area": "Educación",
+      "titulo": "Sustituir la LOMLOE, PAU común y gratuidad 0–3 años al 50 %",
+      "descripcion": "Propone derogar la LOMLOE por una nueva ley con promoción en la ESO con asignaturas aprobadas, una PAU única pactada, conciertos de al menos seis años, prohibir redes sociales a menores de 14 y cofinanciar al 50 % la etapa 0–3.",
+      "como": "Ley Orgánica de Educación aprobada por mayoría absoluta en el Congreso y convenios de financiación con las comunidades autónomas.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Alumnado y familias", "Profesorado", "Centros concertados", "CCAA"],
+      "impacto": {
+        "beneficiados": "Familias con hijos de 0 a 3 años, centros concertados y alumnos que buscan criterios homogéneos de acceso a la universidad.",
+        "perjudicados": "Comunidades con competencias educativas propias que rechazan la uniformización de la PAU o los currículos."
+      },
+      "plazo": { "texto": "1–2 años (implantación por cursos)", "meses_min": 12, "meses_max": 36 },
+      "coste": {
+        "texto": "≈ 1.200–2.000 M€/año (cofinanciación 0–3 años)",
+        "millones_anuales_min": 1200,
+        "millones_anuales_max": 2000,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Universalizar la etapa 0–3 años en España se estima en 2.500–4.000 M€/año en total; la parte estatal (50 %) oscilaría entre 1.200 y 2.000 M€/año."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 2, "historial": 4, "respaldo_tecnico": 3,
+          "justificacion": "Medidas detalladas y coherentes con su acción autonómica; la gratuidad 0–3 ya se aplica en varias CCAA del PP."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 3, "coste_fiscal": 3, "complejidad_ejecucion": 3,
+          "justificacion": "Requiere ley orgánica (mayoría absoluta) y acuerdo con CCAA y universidades para la PAU común."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del PP 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/pp" }
+      ]
+    },
+    {
+      "id": "pp-07",
+      "area": "Inmigración",
+      "titulo": "Cupos por sectores, prohibir regularizaciones masivas e identificación en 7 días",
+      "descripcion": "Establece visado por puntos y cupos anuales ligados a acuerdos de retorno, prohíbe las regularizaciones colectivas, identifica y devuelve en 7 días las entradas irregulares, exige compromiso de integración y prohíbe el burka en espacios públicos.",
+      "como": "Reforma orgánica de la Ley de Extranjería, nueva Ley de Nacionalidad, desarrollo del Pacto Europeo de Migración y acuerdos bilaterales con países de origen.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Personas migrantes", "Empresas con vacantes", "Fuerzas de seguridad", "Países de origen"],
+      "impacto": {
+        "beneficiados": "Empresas que obtienen canales de contratación en origen y sectores que reclaman mayor control fronterizo.",
+        "perjudicados": "Personas en situación irregular, que pierden vías de arraigo y regularización, y personas que usen velo integral."
+      },
+      "plazo": { "texto": "1–2 años", "meses_min": 9, "meses_max": 24 },
+      "coste": {
+        "texto": "≈ 300–700 M€/año (medios de frontera, CIE y retornos)",
+        "millones_anuales_min": 300,
+        "millones_anuales_max": 700,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Ampliar CIE, identificación rápida en 7 días y acuerdos de retorno exige más personal policial, consular y vuelos de repatriación."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 2, "historial": 3, "respaldo_tecnico": 2,
+          "justificacion": "Plan muy articulado, pero devolver en 7 días depende de que los países de origen acepten las readmisiones (hoy se ejecutan <10 %)."
+        },
+        "facilidad": {
+          "marco_legal": 2, "apoyo_parlamentario": 3, "coste_fiscal": 4, "complejidad_ejecucion": 2,
+          "justificacion": "Requiere ley orgánica, encaje con el Derecho UE y cooperación diplomática de terceros países."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del PP 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/pp" }
+      ]
+    },
+    {
+      "id": "pp-08",
+      "area": "Instituciones",
+      "titulo": "Jueces eligen el CGPJ, fiscal general independiente y elecciones tras dos prórrogas",
+      "descripcion": "Reforma la LOPJ para que los jueces elijan a los 12 vocales judiciales del CGPJ, fija un mandato único de 5 años para el fiscal general (cese automático si es procesado), exige 5 años fuera de la política para ir al TC y obliga a disolver Cortes tras una segunda prórroga presupuestaria.",
+      "como": "Reforma de la Ley Orgánica del Poder Judicial, del Estatuto del Ministerio Fiscal, de la LOTC y reforma de la Ley General Presupuestaria (o constitucional para disolución automática).",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Poder Judicial", "Fiscalía", "Gobierno y Cortes"],
+      "impacto": {
+        "beneficiados": "Independencia formal de órganos constitucionales y previsibilidad presupuestaria.",
+        "perjudicados": "Limita el margen de nombramiento del Ejecutivo y reduce la discrecionalidad para gobernar sin Presupuestos."
+      },
+      "plazo": { "texto": "6–18 meses", "meses_min": 6, "meses_max": 18 },
+      "coste": {
+        "texto": "Coste neutro (reforma normativa)",
+        "millones_anuales_min": 0,
+        "millones_anuales_max": 0,
+        "tipo": "neutro",
+        "fuente": "estimacion-propia",
+        "nota": "Son cambios legales e institucionales sin coste presupuestario directo relevante."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 5, "historial": 2, "respaldo_tecnico": 4,
+          "justificacion": "Muy concreta y alineada con recomendaciones del Consejo de Europa, aunque el PP no aplicó esta reforma cuando tuvo mayoría absoluta."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 3, "coste_fiscal": 5, "complejidad_ejecucion": 4,
+          "justificacion": "El CGPJ y la Fiscalía se cambian por ley orgánica; la disolución automática tras prórroga podría rozar la prerrogativa constitucional del presidente (art. 115 CE)."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del PP 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/pp" }
+      ]
+    },
+    {
+      "id": "pp-09",
+      "area": "Modelo territorial",
+      "titulo": "Financiación autonómica multilateral con fondo de nivelación y sin cupo catalán",
+      "descripcion": "Rechaza la financiación singular para Cataluña y la condonación bilateral de deuda; convoca la Conferencia de Presidentes y el CPFF con la AIReF para acordar un modelo multilateral y un fondo transitorio de nivelación.",
+      "como": "Acuerdo en el Consejo de Política Fiscal y Financiera y reforma de la Ley Orgánica de Financiación de las Comunidades Autónomas (LOFCA).",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Todas las CCAA de régimen común", "Hacienda estatal"],
+      "impacto": {
+        "beneficiados": "Comunidades infrafinanciadas del régimen común (Comunidad Valenciana, Murcia, Andalucía, Castilla-La Mancha).",
+        "perjudicados": "Cataluña, si esperaba un sistema singular al margen del régimen común."
+      },
+      "plazo": { "texto": "1–2 años", "meses_min": 12, "meses_max": 24 },
+      "coste": {
+        "texto": "≈ 2.000–4.000 M€/año (fondo de nivelación transitorio)",
+        "millones_anuales_min": 2000,
+        "millones_anuales_max": 4000,
+        "tipo": "gasto",
+        "fuente": "estimacion-independiente",
+        "nota": "Fedea ha cifrado un fondo de nivelación para las CCAA infrafinanciadas en torno a 3.000–3.300 M€/año."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 3, "financiacion": 2, "historial": 3, "respaldo_tecnico": 4,
+          "justificacion": "El fondo de nivelación cuenta con amplio respaldo técnico (Fedea), pero el sistema lleva caducado desde 2014 sin acuerdo."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 3, "coste_fiscal": 2, "complejidad_ejecucion": 2,
+          "justificacion": "Exige reforma de la LOFCA y consenso entre CCAA con intereses contrapuestos (población vs. dispersión y envejecimiento)."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del PP 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/pp" }
+      ]
+    },
+    {
+      "id": "pp-10",
+      "area": "Economía",
+      "titulo": "Plan de infraestructuras de 300.000 M€ en 15 años y Pacto del Agua",
+      "descripcion": "Moviliza más de 300.000 millones en 15 años junto al sector privado para autovías, alta velocidad, Cercanías, redes eléctricas y obras hidráulicas, incluyendo hasta 40.000 millones hasta 2030 en un Pacto Nacional del Agua.",
+      "como": "Planificación plurianual estatal, concesiones y colaboración público-privada, fondos europeos y acuerdos con CCAA y confederaciones hidrográficas.",
+      "instrumento": "presupuestos",
+      "afecta_a": ["Usuarios de transporte", "Agricultura y regadío", "Constructoras e ingeniería", "CCAA"],
+      "impacto": {
+        "beneficiados": "Sector de infraestructuras, movilidad ferroviaria y cuencas con estrés hídrico.",
+        "perjudicados": "Compromete inversión pública o peajes/cánones futuros si recurre a concesiones."
+      },
+      "plazo": { "texto": "Hasta 2030 (agua) y 15 años (plan global)", "meses_min": 24, "meses_max": 180 },
+      "coste": {
+        "texto": "≈ 20.000 M€/año (público + privado; ≈ 8.000–10.000 M€/año públicos)",
+        "millones_anuales_min": 8000,
+        "millones_anuales_max": 12000,
+        "tipo": "gasto",
+        "fuente": "partido",
+        "nota": "Prorrateo anual de 300.000 M€ en 15 años (20.000 M€/año totales), asumiendo que en torno a la mitad es inversión pública o avalada y el resto capital privado."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 3, "financiacion": 2, "historial": 3, "respaldo_tecnico": 3,
+          "justificacion": "Cifras globales muy ambiciosas que exceden varias legislaturas y sin desglose de qué porcentaje aporta el Estado vs. el sector privado."
+        },
+        "facilidad": {
+          "marco_legal": 4, "apoyo_parlamentario": 3, "coste_fiscal": 1, "complejidad_ejecucion": 1,
+          "justificacion": "Requiere licitaciones, declaraciones de impacto ambiental, consenso autonómico en agua y ejecución durante 15 años."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Programa electoral PP 2026: La Reconstrucción Nacional", "url": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf" },
+        { "titulo": "Resumen del programa del PP 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/pp" }
+      ]
+    }
+  ]
+}

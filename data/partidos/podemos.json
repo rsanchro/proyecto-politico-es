@@ -1,0 +1,299 @@
+{
+  "id": "podemos",
+  "siglas": "Podemos",
+  "nombre": "Podemos",
+  "candidato": "Irene Montero",
+  "ambito": "nacional",
+  "ideologia": "Izquierda transformadora",
+  "color": "#6B2D90",
+  "programa": {
+    "titulo": "Paz, casa y trabajo (Programa 29-N)",
+    "fecha": "2026-11-12",
+    "url": "https://podemos.info/wp-content/uploads/2026/11/29N-programa-Podemos.-Paz-casa-y-trabajo.pdf"
+  },
+  "resumen": "Propone bajar por ley un 40 % todos los alquileres, expropiar el uso de la mitad de las viviendas de grandes tenedores, subir el SMI a 1.800 € y reducir la jornada a 30 horas, igualar las pensiones mínimas al SMI, crear una empresa pública de energía y un supermercado público, regularizar a todos los migrantes con nacionalidad exprés y salir de la OTAN.",
+  "actualizado": "2026-11-27",
+  "medidas": [
+    {
+      "id": "podemos-01",
+      "area": "Vivienda",
+      "titulo": "Bajar por ley un 40 % todos los alquileres y expropiar el uso del 50 % a grandes tenedores",
+      "descripcion": "Impone una rebaja legal del 40 % en todos los alquileres, prohíbe pisos turísticos y compras no residenciales, fija contratos de 10 años y expropia el uso del 50 % de las viviendas de grandes tenedores para alquiler social.",
+      "como": "Ley estatal de intervención urgente del mercado del alquiler, reforma de la LAU y de la Ley de Expropiación Forzosa.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Inquilinos", "Propietarios particulares y fondos", "Sector turístico"],
+      "impacto": {
+        "beneficiados": "Inquilinos actuales con rebaja inmediata de renta.",
+        "perjudicados": "Propietarios, fondos y turismo urbano; riesgo muy alto de retirada de oferta del mercado y litigios constitucionales por expropiación sin justiprecio de mercado."
+      },
+      "plazo": { "texto": "3–12 meses (sujeto a recursos ante el TC)", "meses_min": 3, "meses_max": 24 },
+      "coste": {
+        "texto": "≈ 2.000–6.000 M€/año en indemnizaciones/justiprecios si se expropia uso",
+        "millones_anuales_min": 2000,
+        "millones_anuales_max": 6000,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "El art. 33.3 CE exige indemnización en toda expropiación de uso o propiedad; además, las compras masivas en el mercado privado requieren miles de millones."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 1, "historial": 4, "respaldo_tecnico": 1,
+          "justificacion": "Cifras muy claras (40 %, 50 %), pero sin memoria económica y contrarias al consenso económico sobre control extremo de precios."
+        },
+        "facilidad": {
+          "marco_legal": 1, "apoyo_parlamentario": 1, "coste_fiscal": 2, "complejidad_ejecucion": 1,
+          "justificacion": "Choca con el derecho de propiedad (art. 33 CE), la libre circulación de capitales de la UE y carece de mayoría en el Congreso."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Programa electoral Podemos 29-N: Paz, casa y trabajo", "url": "https://podemos.info/wp-content/uploads/2026/11/29N-programa-Podemos.-Paz-casa-y-trabajo.pdf" },
+        { "titulo": "Resumen del programa de Podemos 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/podemos" }
+      ]
+    },
+    {
+      "id": "podemos-02",
+      "area": "Empleo",
+      "titulo": "Salario mínimo de 1.800 € al mes y jornada semanal de 30 horas",
+      "descripcion": "Propone elevar el salario mínimo interprofesional hasta 1.800 euros mensuales (desde los 1.221 € de 2026), reducir la jornada laboral a 30 horas semanales sin bajada de sueldo y topar la brecha salarial interna de las empresas a 20 veces.",
+      "como": "Real decreto para la subida del SMI y ley ordinaria de reforma del Estatuto de los Trabajadores.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Asalariados", "Pymes y empresas", "Empleo de baja cualificación"],
+      "impacto": {
+        "beneficiados": "Trabajadores que conserven su empleo con salarios más altos y menos horas.",
+        "perjudicados": "Pymes y autónomos con empleados (un alza del 47 % en el SMI y recorte del 25 % de horas duplica casi el coste laboral por hora)."
+      },
+      "plazo": { "texto": "1–4 años (aplicación progresiva)", "meses_min": 6, "meses_max": 48 },
+      "coste": {
+        "texto": "Coste directo en sector privado y nóminas públicas (≈ 1.000–2.500 M€/año en contrataciones públicas)",
+        "millones_anuales_min": 1000,
+        "millones_anuales_max": 2500,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Afecta a contratas públicas y personal laboral bajo convenio, aparte de un fuerte impacto en costes laborales privados y posible destrucción de empleo en pymes."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 1, "historial": 3, "respaldo_tecnico": 1,
+          "justificacion": "Cifras concretas, pero 1.800 € supera el 80 % del salario medio español y ningún estudio independiente avala esa combinación con 30 horas sin destrucción de empleo."
+        },
+        "facilidad": {
+          "marco_legal": 4, "apoyo_parlamentario": 1, "coste_fiscal": 3, "complejidad_ejecucion": 2,
+          "justificacion": "El SMI se fija por real decreto del Gobierno, pero la jornada de 30 horas no cuenta con mayoría parlamentaria ni apoyo patronal."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Podemos 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/podemos" }
+      ]
+    },
+    {
+      "id": "podemos-03",
+      "area": "Fiscalidad",
+      "titulo": "Impuesto del 50 % a beneficios extraordinarios del IBEX y equiparar capital y trabajo",
+      "descripcion": "Crea un gravamen del 50 % sobre beneficios extraordinarios de empresas del IBEX, mantiene impuestos extra a banca y eléctricas, iguala en el IRPF el ahorro con las rentas del trabajo y grava jets, yates y coches de lujo.",
+      "como": "Reforma de las leyes del Impuesto sobre Sociedades, IRPF y nuevos impuestos especiales en las Cortes.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Empresas del IBEX 35", "Banca y energéticas", "Inversores y ahorradores"],
+      "impacto": {
+        "beneficiados": "Hacienda pública para financiar políticas sociales si no se produce fuga de bases imponibles.",
+        "perjudicados": "Grandes empresas cotizadas, ahorradores y posible deslocalización de sedes o inversión."
+      },
+      "plazo": { "texto": "6–18 meses", "meses_min": 6, "meses_max": 18 },
+      "coste": {
+        "texto": "≈ -5.000 a -10.000 M€/año (mayor recaudación estimada, con alta incertidumbre)",
+        "millones_anuales_min": -10000,
+        "millones_anuales_max": -5000,
+        "tipo": "mas-ingreso",
+        "fuente": "estimacion-propia",
+        "nota": "Podría recaudar varios miles de millones inicialmente, pero con riesgo elevado de litigiosidad (confiscatoriedad) y traslado de sedes fiscales dentro de la UE."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 4, "historial": 4, "respaldo_tecnico": 2,
+          "justificacion": "Coherente con su historial y especifica tipos, pero economistas alertan de litigios y erosión de inversión empresarial."
+        },
+        "facilidad": {
+          "marco_legal": 2, "apoyo_parlamentario": 1, "coste_fiscal": 5, "complejidad_ejecucion": 3,
+          "justificacion": "Un 50 % sobre beneficios puede ser recurrido por confiscatoriedad y carece de mayoría en el Congreso."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Podemos 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/podemos" }
+      ]
+    },
+    {
+      "id": "podemos-04",
+      "area": "Pensiones",
+      "titulo": "Ninguna pensión por debajo del salario mínimo y jubilación a los 63 años",
+      "descripcion": "Iguala todas las pensiones mínimas contributivas y no contributivas al salario mínimo (que propone subir a 1.800 €), blinda el sistema público frente a planes privados y plantea rebajar la jubilación a los 63 años.",
+      "como": "Reforma de la Ley General de la Seguridad Social y dotaciones masivas desde los Presupuestos Generales del Estado.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Pensionistas con prestaciones bajas", "Trabajadores mayores de 63 años", "Seguridad Social"],
+      "impacto": {
+        "beneficiados": "Más de 2,5 millones de pensionistas con pensiones mínimas o no contributivas y trabajadores próximos al retiro.",
+        "perjudicados": "Sostenibilidad financiera de la Seguridad Social y contribuyentes que tendrían que cubrir el déficit adicional."
+      },
+      "plazo": { "texto": "12–36 meses", "meses_min": 12, "meses_max": 36 },
+      "coste": {
+        "texto": "≈ 15.000–35.000 M€/año (según se aplique al SMI actual de 1.221 € o al de 1.800 €)",
+        "millones_anuales_min": 15000,
+        "millones_anuales_max": 35000,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Podemos no ha cuantificado el coste. Hay ≈2,6 millones de pensiones mínimas y no contributivas; subirlas +300 a +900 €/mes en 14 pagas cuesta entre 11.000 y 33.000 M€/año, más el coste de jubilar a los 63."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 3, "financiacion": 0, "historial": 3, "respaldo_tecnico": 0,
+          "justificacion": "No cuantifica el coste y contradice todos los informes de sostenibilidad de la AIReF, el Banco de España y la Comisión Europea."
+        },
+        "facilidad": {
+          "marco_legal": 4, "apoyo_parlamentario": 1, "coste_fiscal": 0, "complejidad_ejecucion": 4,
+          "justificacion": "Legalmente basta ley ordinaria, pero es fiscalmente inviable bajo las reglas de déficit europeas y no tiene mayoría."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Podemos 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/podemos" }
+      ]
+    },
+    {
+      "id": "podemos-05",
+      "area": "Economía",
+      "titulo": "Empresa pública de energía, nacionalizar Repsol y supermercado público",
+      "descripcion": "Crea una empresa pública de energía para sustituir el sistema marginalista eléctrico, propone nacionalizar Repsol y abrir una cadena de supermercados públicos e intervenir márgenes de la distribución alimentaria.",
+      "como": "Leyes de creación de empresas públicas, expropiación o OPA estatal sobre Repsol mediante la SEPI y modificación regulatoria europea del mercado eléctrico.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Consumidores de luz y alimentos", "Sector energético y distribución", "Presupuestos del Estado"],
+      "impacto": {
+        "beneficiados": "Consumidores si logra ofrecer precios más bajos sin generar pérdidas crónicas.",
+        "perjudicados": "Accionistas de Repsol, supermercados privados y elevado desembolso de capital público."
+      },
+      "plazo": { "texto": "2–5 años", "meses_min": 24, "meses_max": 60 },
+      "coste": {
+        "texto": "≈ 4.000–6.000 M€/año prorrateados (capitalización de Repsol ≈ 15.000–20.000 M€ + red logística)",
+        "millones_anuales_min": 4000,
+        "millones_anuales_max": 6000,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Adquirir el control de Repsol a precio de mercado supera los 15.000 M€ de desembolso inicial (prorrateado a 4 años), más la creación desde cero de una red minorista."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 2, "financiacion": 1, "historial": 2, "respaldo_tecnico": 1,
+          "justificacion": "Consignas de campaña sin plan de negocio ni memoria económica; durante su paso por el Gobierno no se creó la eléctrica pública."
+        },
+        "facilidad": {
+          "marco_legal": 2, "apoyo_parlamentario": 1, "coste_fiscal": 1, "complejidad_ejecucion": 1,
+          "justificacion": "Exige normas de ayudas de Estado de la UE, desembolso masivo y construir capacidades logísticas e industriales complejas."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Podemos 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/podemos" }
+      ]
+    },
+    {
+      "id": "podemos-06",
+      "area": "Sanidad",
+      "titulo": "Prohibir la gestión privada sanitaria, farmacéutica pública y dentista y gafas al 100 %",
+      "descripcion": "Deroga la Ley 15/1997 para prohibir la gestión privada en el SNS, cubre el 100 % de salud bucodental, óptica, auditiva y fisioterapia, crea una farmacéutica pública y traslada gasto militar a atención primaria.",
+      "como": "Derogación de la Ley 15/1997 en las Cortes, real decreto de cartera común, financiación a las CCAA y creación de ente público farmacéutico.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Pacientes del SNS", "Hospitales concertados y aseguradoras", "CCAA"],
+      "impacto": {
+        "beneficiados": "Ciudadanía con cobertura pública integral de dentista, gafas y audífonos.",
+        "perjudicados": "Operadores privados sanitarios y riesgo de saturación si se revierten conciertos sin capacidad pública alternativa."
+      },
+      "plazo": { "texto": "2–5 años", "meses_min": 24, "meses_max": 60 },
+      "coste": {
+        "texto": "≈ 5.000–9.000 M€/año (cobertura total dental/óptica/fisio + reversión de conciertos)",
+        "millones_anuales_min": 5000,
+        "millones_anuales_max": 9000,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "El gasto privado en dentista, óptica y fisioterapia en España supera los 8.000 M€/año; asumirlo al 100 % en el SNS supone un salto presupuestario muy alto."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 3, "financiacion": 2, "historial": 4, "respaldo_tecnico": 2,
+          "justificacion": "Coherente con su campaña de 2026, pero el coste de absorber toda la cartera privada y revertir conciertos excede con creces el gasto militar ahorrable."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 1, "coste_fiscal": 1, "complejidad_ejecucion": 2,
+          "justificacion": "Las competencias de gestión hospitalaria son autonómicas y requiere indemnizaciones por rescate de concesiones."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Podemos 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/podemos" }
+      ]
+    },
+    {
+      "id": "podemos-07",
+      "area": "Inmigración",
+      "titulo": "Regularización total con nacionalidad exprés, derogar Ley de Extranjería y cerrar CIE",
+      "descripcion": "Regulariza de inmediato a todas las personas migrantes en España, concede nacionalidad por carta de naturaleza con derecho al voto, deroga la Ley de Extranjería, cierra los CIE y pide derogar el Pacto Europeo de Migración.",
+      "como": "Reales decretos del Consejo de Ministros (cartas de naturaleza), derogación orgánica de la Ley de Extranjería y denuncia o renegociación del Pacto Europeo en Bruselas.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Personas migrantes en España", "Censo electoral", "Relación con la UE"],
+      "impacto": {
+        "beneficiados": "Personas migrantes que obtienen papeles, nacionalidad y derechos políticos de forma inmediata.",
+        "perjudicados": "Choque directo con el espacio Schengen y el Pacto Europeo de Migración y Asilo."
+      },
+      "plazo": { "texto": "6–24 meses", "meses_min": 6, "meses_max": 24 },
+      "coste": {
+        "texto": "≈ -500 a 500 M€/año (cotizaciones vs. tramitación y acogida)",
+        "millones_anuales_min": -500,
+        "millones_anuales_max": 500,
+        "tipo": "neutro",
+        "fuente": "estimacion-propia",
+        "nota": "El afloramiento de empleo formal aporta cotizaciones, compensando los costes administrativos y de servicios."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 3, "historial": 5, "respaldo_tecnico": 2,
+          "justificacion": "En enero de 2026 ya pactó con el Gobierno la regularización extraordinaria de 1,17 millones de solicitudes; ir más allá con nacionalidad masiva exprés es jurídicamente muy discutido."
+        },
+        "facilidad": {
+          "marco_legal": 1, "apoyo_parlamentario": 1, "coste_fiscal": 4, "complejidad_ejecucion": 2,
+          "justificacion": "Derogar el Pacto Europeo y la Ley de Extranjería choca con el Derecho comunitario y no tiene mayoría en el Congreso."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Podemos 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/podemos" }
+      ]
+    },
+    {
+      "id": "podemos-08",
+      "area": "Exterior y defensa",
+      "titulo": "Salir de la OTAN, cerrar Rota y Morón y romper relaciones con Israel",
+      "descripcion": "Propone abandonar la OTAN (o someterlo a referéndum), poner fin al convenio militar con EE. UU. cerrando las bases de Rota y Morón, no subir el gasto militar y romper relaciones diplomáticas y comerciales con Israel.",
+      "como": "Denuncia del Tratado del Atlántico Norte (preaviso de 1 año) y del convenio bilateral con EE. UU., previa autorización de las Cortes Generales (art. 94 y 96 CE).",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Política exterior y defensa", "Comarcas de Rota y Morón", "Relación con EE. UU. y la UE"],
+      "impacto": {
+        "beneficiados": "Posición antimilitarista y ahorro potencial en compromisos OTAN.",
+        "perjudicados": "Empleo local en Rota y Morón, arquitectura de seguridad occidental e industria de defensa."
+      },
+      "plazo": { "texto": "12–24 meses (preaviso de tratados)", "meses_min": 12, "meses_max": 24 },
+      "coste": {
+        "texto": "Ahorro en defensa incierto (≈ -2.000 a 0 M€/año) + coste de reconversión local",
+        "millones_anuales_min": -2000,
+        "millones_anuales_max": 0,
+        "tipo": "ahorro",
+        "fuente": "estimacion-propia",
+        "nota": "Reducir gasto militar ahorraría partidas presupuestarias, aunque obligaría a financiar defensa nacional autónoma y reconversión económica en Cádiz y Sevilla."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 3, "historial": 4, "respaldo_tecnico": 2,
+          "justificacion": "Ya llevó la moción de referéndum OTAN al Congreso en abril de 2026, donde fue ampliamente rechazada."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 0, "coste_fiscal": 4, "complejidad_ejecucion": 2,
+          "justificacion": "Denunciar tratados internacionales requiere autorización de las Cortes, donde PSOE, PP, Vox, PNV y Junts apoyan la permanencia en la OTAN."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Podemos 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/podemos" }
+      ]
+    }
+  ]
+}

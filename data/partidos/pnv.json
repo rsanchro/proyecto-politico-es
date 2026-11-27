@@ -1,0 +1,228 @@
+{
+  "id": "pnv",
+  "siglas": "PNV",
+  "nombre": "Partido Nacionalista Vasco (EAJ-PNV)",
+  "candidato": "Maribel Vaquero",
+  "ambito": "autonomico",
+  "ideologia": "Nacionalismo vasco democristiano de centroderecha",
+  "color": "#00833E",
+  "programa": {
+    "titulo": "Programa electoral EAJ-PNV 29-N",
+    "fecha": "2026-11-09",
+    "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/pnv"
+  },
+  "resumen": "Centra su agenda en el cumplimiento íntegro del Estatuto de Gernika y avanzar hacia un «Concierto Político» bilateral, ampliar la capacidad fiscal del Concierto Económico, fijar un salario mínimo vasco y prevalencia de convenios, culminar el traspaso de la Seguridad Social y migración, proteger a la industria vasca con impuesto eléctrico al 0,5 % y terminar la Y vasca.",
+  "actualizado": "2026-11-27",
+  "medidas": [
+    {
+      "id": "pnv-01",
+      "area": "Modelo territorial",
+      "titulo": "Cumplimiento íntegro del Estatuto de Gernika y nuevo «Concierto Político» bilateral",
+      "descripcion": "Exige completar todas las transferencias pendientes del Estatuto de 1979 (puertos, aeropuertos, sanidad exterior, formación MIR), reforzar el Concierto Económico con mayor capacidad en IVA e Impuestos Especiales y avanzar hacia un Concierto Político con reconocimiento nacional.",
+      "como": "Acuerdos en la Comisión Mixta de Transferencias, reforma de la Ley del Concierto Económico y reforma del Estatuto de Autonomía (ley orgánica en las Cortes).",
+      "instrumento": "ley-organica",
+      "afecta_a": ["País Vasco y Navarra", "Estado central"],
+      "impacto": {
+        "beneficiados": "Instituciones vascas y autogobierno económico y político de Euskadi.",
+        "perjudicados": "Partidos centralistas cuestionan ampliar la asimetría fiscal y política."
+      },
+      "plazo": { "texto": "Transferencias en 1–2 años; Concierto Político en 2–4 años", "meses_min": 12, "meses_max": 48 },
+      "coste": {
+        "texto": "Ajustado vía Cupo vasco (neutro teóricamente, disputa política sobre cálculo)",
+        "millones_anuales_min": 0,
+        "millones_anuales_max": 0,
+        "tipo": "neutro",
+        "fuente": "estimacion-propia",
+        "nota": "Cada competencia transferida se descuenta del Cupo que Euskadi paga al Estado por cargas no asumidas."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 4, "historial": 5, "respaldo_tecnico": 3,
+          "justificacion": "El PNV tiene un historial muy alto de arrancar transferencias en negociaciones presupuestarias y de investidura."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 3, "coste_fiscal": 5, "complejidad_ejecucion": 3,
+          "justificacion": "Las transferencias estatutarias son viables por decreto/comisión mixta; el Concierto Político y reconocimiento nacional requieren reforma estatutaria en las Cortes."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del PNV 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/pnv" }
+      ]
+    },
+    {
+      "id": "pnv-02",
+      "area": "Empleo",
+      "titulo": "Salario mínimo vasco por encima del estatal y prestación de desempleo de 36 meses",
+      "descripcion": "Reclama competencia para fijar un salario mínimo propio en Euskadi superior al estatal, blinda la prevalencia de convenios colectivos vascos, amplía el paro máximo de 24 a 36 meses y mejora el cese de actividad de autónomos.",
+      "como": "Reforma del Estatuto de los Trabajadores y de la Ley General de la Seguridad Social en las Cortes.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Trabajadores y autónomos en Euskadi y España", "SEPE"],
+      "impacto": {
+        "beneficiados": "Desempleados de larga duración (hasta 36 meses de prestación) y asalariados vascos.",
+        "perjudicados": "Mayor gasto del SEPE y recelos de patronales y sindicatos estatales sobre fragmentar el SMI."
+      },
+      "plazo": { "texto": "12–24 meses", "meses_min": 12, "meses_max": 24 },
+      "coste": {
+        "texto": "≈ 1.000–2.500 M€/año en toda España (ampliar prestación por desempleo a 36 meses)",
+        "millones_anuales_min": 1000,
+        "millones_anuales_max": 2500,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Alargar un año el tope de prestación contributiva por desempleo incrementa el gasto del SEPE en más de mil millones anuales."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 2, "historial": 4, "respaldo_tecnico": 3,
+          "justificacion": "Ya logró en 2023 la prevalencia de los convenios autonómicos; el paro de 36 meses no lleva memoria económica."
+        },
+        "facilidad": {
+          "marco_legal": 4, "apoyo_parlamentario": 3, "coste_fiscal": 3, "complejidad_ejecucion": 4,
+          "justificacion": "Solo exige reforma de ley ordinaria en el Congreso, negociable en pactos de legislatura."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del PNV 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/pnv" }
+      ]
+    },
+    {
+      "id": "pnv-03",
+      "area": "Energía y medio ambiente",
+      "titulo": "Impuesto eléctrico permanente al 0,5 %, redes para industria y terminar la Y vasca",
+      "descripcion": "Baja de forma permanente el Impuesto Especial sobre la Electricidad al 0,5 %, compensa al máximo europeo los costes de CO2 de la industria, prioriza accesos a red industrial y exige culminar la Y vasca de alta velocidad con accesos soterrados y conexión con Navarra.",
+      "como": "Reforma de la Ley de Impuestos Especiales, revisión del PNIEC y partidas presupuestarias plurianuales para Adif.",
+      "instrumento": "presupuestos",
+      "afecta_a": ["Industria vasca y española", "Consumidores de electricidad", "Usuarios ferroviarios"],
+      "impacto": {
+        "beneficiados": "Industria electrointensiva (el sector industrial supone el 25 % del PIB vasco) y conectividad ferroviaria atlántica.",
+        "perjudicados": "Menor recaudación por el impuesto eléctrico (cedido en parte a CCAA) y alto coste de soterramientos."
+      },
+      "plazo": { "texto": "Impuesto en 6–12 meses; Y vasca y soterramientos en 4–7 años", "meses_min": 6, "meses_max": 84 },
+      "coste": {
+        "texto": "≈ 1.500–2.500 M€/año (impuesto eléctrico ≈ 1.000 M€ + obras Y vasca y CO2)",
+        "millones_anuales_min": 1500,
+        "millones_anuales_max": 2500,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Reducir el IEE del 5,11 % al 0,5 % cuesta ≈1.000 M€/año en recaudación en toda España, más la inversión pendiente de la Y vasca y compensaciones de CO2."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 3, "historial": 5, "respaldo_tecnico": 4,
+          "justificacion": "Medidas muy concretas y prioritarias en toda negociación presupuestaria del PNV; la competitividad eléctrica industrial tiene amplio respaldo técnico."
+        },
+        "facilidad": {
+          "marco_legal": 4, "apoyo_parlamentario": 4, "coste_fiscal": 3, "complejidad_ejecucion": 3,
+          "justificacion": "El impuesto eléctrico al 0,5 % ya se aplicó en 2021-2023 por decreto; las obras ferroviarias arrastran retrasos técnicos de más de una década."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del PNV 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/pnv" }
+      ]
+    },
+    {
+      "id": "pnv-04",
+      "area": "Pensiones",
+      "titulo": "Traspaso de la gestión de la Seguridad Social y jubilación sin recorte con 40 años",
+      "descripcion": "Reclama culminar el traspaso del régimen económico de la Seguridad Social respetando la caja única, mantiene la revalorización anual con el IPC y elimina las penalizaciones de la jubilación anticipada con más de 40 años cotizados.",
+      "como": "Acuerdo bilateral en la Comisión Mixta de Transferencias (art. 18.2 Estatuto de Gernika) y reforma de la Ley General de Seguridad Social.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["País Vasco", "Pensionistas con largas carreras de cotización", "Seguridad Social"],
+      "impacto": {
+        "beneficiados": "Jubilados anticipados con 40+ años cotizados y autogobierno vasco.",
+        "perjudicados": "Déficit de la Seguridad Social (el PSE-EE cifra en 4.300 M€/año el déficit contributivo en Euskadi)."
+      },
+      "plazo": { "texto": "12–36 meses", "meses_min": 12, "meses_max": 36 },
+      "coste": {
+        "texto": "≈ 2.000–3.000 M€/año (eliminar penalizaciones por 40 años cotizados en toda España)",
+        "millones_anuales_min": 2000,
+        "millones_anuales_max": 3000,
+        "tipo": "gasto",
+        "fuente": "estimacion-independiente",
+        "nota": "El traspaso administrativo sin romper la caja única tiene coste limitado, pero suprimir los coeficientes reductores para carreras de 40 años supera los 2.000 M€/año según la Seguridad Social."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 2, "historial": 4, "respaldo_tecnico": 2,
+          "justificacion": "El propio Gobierno vasco aparcó en julio de 2026 la gestión del pago de pensiones (13.000 M€) por su complejidad técnica."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 3, "coste_fiscal": 2, "complejidad_ejecucion": 2,
+          "justificacion": "Exige vencer la resistencia técnica del Ministerio de Seguridad Social y financiar la supresión de coeficientes reductores."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del PNV 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/pnv" }
+      ]
+    },
+    {
+      "id": "pnv-05",
+      "area": "Inmigración",
+      "titulo": "Gestión integral de la inmigración desde Euskadi y modelo de acogida descentralizado",
+      "descripcion": "Pide mayores competencias en migración y extranjería hasta una gestión integral desde Euskadi (con Ertzaintza en extranjería), reconocimiento como frontera norte, rechazo a macrocentros como Arana y vías legales de contratación en origen.",
+      "como": "Ley orgánica de delegación de competencias (art. 150.2 CE) y convenio bilateral con el Ministerio de Inclusión sobre red de acogida.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["País Vasco", "Personas migrantes", "Ertzaintza", "Ministerio de Inclusión"],
+      "impacto": {
+        "beneficiados": "Integración descentralizada vinculada al empleo y aprendizaje de euskera.",
+        "perjudicados": "Resistencia estatal a ceder extranjería (competencia exclusiva del art. 149.1.2 CE)."
+      },
+      "plazo": { "texto": "12–36 meses", "meses_min": 12, "meses_max": 36 },
+      "coste": {
+        "texto": "≈ 50–150 M€/año (transferencia de gestión y red de acogida descentralizada)",
+        "millones_anuales_min": 50,
+        "millones_anuales_max": 150,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Coste administrativo asumible y compensable vía Cupo."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 3, "historial": 4, "respaldo_tecnico": 3,
+          "justificacion": "Exigencia planteada formalmente en agosto de 2026 por el PNV y el lehendakari Pradales, coherente con su modelo de acogida."
+        },
+        "facilidad": {
+          "marco_legal": 2, "apoyo_parlamentario": 2, "coste_fiscal": 5, "complejidad_ejecucion": 3,
+          "justificacion": "Como demostró el rechazo a la delegación para Cataluña en 2025, transferir extranjería tropieza con mayoría parlamentaria y límites constitucionales."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del PNV 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/pnv" }
+      ]
+    },
+    {
+      "id": "pnv-06",
+      "area": "Seguridad y justicia",
+      "titulo": "Ertzaintza en Europol, Consejo Vasco de Justicia y nueva Ley de Secretos Oficiales",
+      "descripcion": "Exige participación directa de la Ertzaintza en bases de datos policiales europeas, que los procesos culminen en el TSJPV con un Consejo Vasco de Justicia, derogar la prisión permanente revisable y desclasificar documentos históricos con una nueva Ley de Secretos Oficiales.",
+      "como": "Acuerdos en la Junta de Seguridad, reforma de la LOPJ y nueva Ley Orgánica de Información Clasificada en las Cortes.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Ertzaintza", "Justicia vasca", "Víctimas de casos históricos (3 de marzo, Zabalza)"],
+      "impacto": {
+        "beneficiados": "Operatividad policial vasca, transparencia histórica y autogobierno judicial.",
+        "perjudicados": "Sectores partidarios de mantener el recurso de casación estatal y la prisión permanente."
+      },
+      "plazo": { "texto": "12–24 meses", "meses_min": 12, "meses_max": 24 },
+      "coste": {
+        "texto": "Coste neutro (< 20 M€/año)",
+        "millones_anuales_min": 0,
+        "millones_anuales_max": 20,
+        "tipo": "neutro",
+        "fuente": "estimacion-propia",
+        "nota": "Son reformas legales, policiales y de transparencia sin impacto fiscal reseñable."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 5, "historial": 5, "respaldo_tecnico": 4,
+          "justificacion": "Agenda clásica y muy detallada del PNV (ya obtuvo en 2025 la seguridad de los puertos vascos para la Ertzaintza)."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 3, "coste_fiscal": 5, "complejidad_ejecucion": 4,
+          "justificacion": "La Ley de Secretos Oficiales y el acceso policial europeo son muy negociables; el Consejo Vasco de Justicia requiere encaje en la LOPJ."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del PNV 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/pnv" }
+      ]
+    }
+  ]
+}

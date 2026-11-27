@@ -1,0 +1,228 @@
+{
+  "id": "bng",
+  "siglas": "BNG",
+  "nombre": "Bloque Nacionalista Galego",
+  "candidato": "Néstor Rego",
+  "ambito": "autonomico",
+  "ideologia": "Nacionalismo gallego de izquierdas",
+  "color": "#76B3DD",
+  "programa": {
+    "titulo": "Programa electoral. 29N. Xerais 2026",
+    "fecha": "2026-11-05",
+    "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/bng"
+  },
+  "resumen": "Reclama un concierto económico con hacienda gallega, completar el traspaso de la AP-9 y AP-53 sin peajes, una tarifa eléctrica gallega más barata con IVA al 5 %, jornada de 35 horas hacia 32, pensiones mínimas del 60 % del salario medio y jubilación a los 65 años, topar alquileres, una Policía Galega, oficialidad del gallego en la UE y salida de la OTAN.",
+  "actualizado": "2026-11-27",
+  "medidas": [
+    {
+      "id": "bng-01",
+      "area": "Modelo territorial",
+      "titulo": "Concierto económico para Galicia y traspaso de AP-9 y AP-53 libres de peaje",
+      "descripcion": "Exige un concierto económico con hacienda propia gallega, culminar la transferencia de la AP-9 (ley aprobada en julio de 2026) anulando la prórroga de 2000 para suprimir sus peajes y los de la AP-53, además de condonar 4.010 M€ de deuda gallega.",
+      "como": "Reforma orgánica de la LOFCA para el concierto, acuerdo en la Comisión Mixta para la AP-9 con rescate de la concesión de Audasa y ley estatal de condonación de deuda.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Galicia (conductores, empresas y Xunta)", "Concesionaria Audasa", "Hacienda estatal"],
+      "impacto": {
+        "beneficiados": "Usuarios gallegos de la AP-9 y AP-53 (ahorro en peajes) y presupuesto de la Xunta.",
+        "perjudicados": "Presupuesto estatal (rescate de la concesión estimado en 2.000–4.000 M€) y equilibrio del régimen común."
+      },
+      "plazo": { "texto": "AP-9 en 1–2 años; concierto económico incierto", "meses_min": 12, "meses_max": 48 },
+      "coste": {
+        "texto": "≈ 1.000–2.000 M€/año prorrateados (rescate AP-9/AP-53 ≈ 4.000 M€ + menor ingreso)",
+        "millones_anuales_min": 1000,
+        "millones_anuales_max": 2000,
+        "tipo": "gasto",
+        "fuente": "estimacion-independiente",
+        "nota": "La Xunta cifra en ≈4.000 M€ el coste total del traspaso y gratuidad de la AP-9 (prorrateado en 4 años)."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 3, "historial": 5, "respaldo_tecnico": 3,
+          "justificacion": "Logró bonificaciones del 75 % y la ley de traspaso de la AP-9 en julio de 2026; el concierto económico gallego tiene mucha menos viabilidad."
+        },
+        "facilidad": {
+          "marco_legal": 2, "apoyo_parlamentario": 2, "coste_fiscal": 2, "complejidad_ejecucion": 2,
+          "justificacion": "Culminar la AP-9 ya tiene ley aprobada y solo requiere financiación; sacar a Galicia de la LOFCA choca con el marco constitucional."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del BNG 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/bng" }
+      ]
+    },
+    {
+      "id": "bng-02",
+      "area": "Economía",
+      "titulo": "Tarifa eléctrica gallega, IVA del 5 % en luz y gas y Corporación Industrial Pública",
+      "descripcion": "Reclama una tarifa eléctrica más barata para Galicia como territorio productor neto, rebaja permanente al 5 % del IVA de luz, gas, biomasa y leña, precio máximo legal para carburantes y una Corporación Industrial Pública Galega (naval y Alcoa).",
+      "como": "Reforma de la Ley del Sector Eléctrico, Ley del IVA, normativa de precios de carburantes y creación de ente público industrial.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Hogares e industria en Galicia", "Navantia y Alcoa", "Sector energético"],
+      "impacto": {
+        "beneficiados": "Consumidores eléctricos e industria electrointensiva gallega.",
+        "perjudicados": "Hacienda pública (IVA del 5 % en luz y gas en toda España cuesta ≈2.000–3.000 M€/año) y unidad de tarifa eléctrica estatal."
+      },
+      "plazo": { "texto": "6–24 meses", "meses_min": 6, "meses_max": 24 },
+      "coste": {
+        "texto": "≈ 2.500–3.500 M€/año (IVA 5 % permanente en luz/gas + ayudas industriales)",
+        "millones_anuales_min": 2500,
+        "millones_anuales_max": 3500,
+        "tipo": "menor-ingreso",
+        "fuente": "estimacion-independiente",
+        "nota": "Mantener el IVA de electricidad y gas al 5 % de forma permanente tiene un coste recaudatorio estatal superior a 2.000 M€/año."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 2, "historial": 4, "respaldo_tecnico": 2,
+          "justificacion": "Banderas históricas del BNG, pero topar por ley el precio de gasolina y crear tarifas eléctricas territoriales chocan con las directivas europeas del mercado interior."
+        },
+        "facilidad": {
+          "marco_legal": 2, "apoyo_parlamentario": 2, "coste_fiscal": 2, "complejidad_ejecucion": 3,
+          "justificacion": "El IVA al 5 % es viable vía ley ordinaria (dentro de márgenes UE), pero la tarifa eléctrica territorial rompe el sistema eléctrico único."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del BNG 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/bng" }
+      ]
+    },
+    {
+      "id": "bng-03",
+      "area": "Pensiones",
+      "titulo": "Derogar reformas de 2011–2023, jubilación a los 65 años y mínimas al 60 % del salario medio",
+      "descripcion": "Propone derogar las reformas de pensiones de 2011, 2013, 2021 y 2023, recuperar la jubilación ordinaria a los 65 años (y sin recorte con 35 cotizados), calcular la pensión con los 10 mejores años y subir las mínimas al 60 % del salario medio.",
+      "como": "Reforma integral de la Ley General de Seguridad Social, supresión del tope máximo de cotización y transferencias presupuestarias.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Pensionistas (especialmente en Galicia, con las segundas pensiones más bajas)", "Trabajadores", "Seguridad Social"],
+      "impacto": {
+        "beneficiados": "Pensionistas actuales y futuros, con pensiones más altas y retiro más temprano.",
+        "perjudicados": "Dispara el gasto en pensiones en un país con rápido envejecimiento; contradice hitos comprometidos con Bruselas."
+      },
+      "plazo": { "texto": "12–36 meses", "meses_min": 12, "meses_max": 36 },
+      "coste": {
+        "texto": "≈ 20.000–35.000 M€/año (jubilación 65 años + cálculo 10 años + mínimas al 60 %)",
+        "millones_anuales_min": 20000,
+        "millones_anuales_max": 35000,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Revertir la edad legal a 65 años, reducir el periodo de cálculo a 10 años elegidos y suprimir el MEI dispara el déficit contributivo muy por encima de lo que recauda destopar bases máximas."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 1, "historial": 4, "respaldo_tecnico": 0,
+          "justificacion": "Logró alzas de mínimas en su acuerdo de 2023, pero revertir todas las reformas de pensiones contradice todos los informes de AIReF y CE."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 1, "coste_fiscal": 0, "complejidad_ejecucion": 3,
+          "justificacion": "Choca con los hitos del Plan de Recuperación pactados con la UE y carece de mayoría en el Congreso."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del BNG 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/bng" }
+      ]
+    },
+    {
+      "id": "bng-04",
+      "area": "Vivienda",
+      "titulo": "Topar alquileres, contratos indefinidos, 3 % de los PGE y cesión gratis de Sareb",
+      "descripcion": "Topa por ley los precios del alquiler, hace indefinidos los contratos con renovación automática, destina el 3 % de los Presupuestos del Estado a parque público, transfiere gratis la Sareb a Galicia y crea un canon a pisos vacíos de grandes propietarios.",
+      "como": "Reforma de la LAU, Ley de Vivienda, presupuestos generales y cesión de activos inmobiliarios de la Sareb a la Xunta.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Inquilinos", "Propietarios y fondos", "Sareb", "Presupuestos del Estado"],
+      "impacto": {
+        "beneficiados": "Inquilinos con estabilidad contractual y ampliación de vivienda social en Galicia.",
+        "perjudicados": "Propietarios y fondos; compromete ≈12.000 M€/año del presupuesto estatal."
+      },
+      "plazo": { "texto": "6–24 meses", "meses_min": 6, "meses_max": 24 },
+      "coste": {
+        "texto": "≈ 12.000–15.000 M€/año (3 % de los Presupuestos Generales del Estado)",
+        "millones_anuales_min": 12000,
+        "millones_anuales_max": 15000,
+        "tipo": "gasto",
+        "fuente": "partido",
+        "nota": "El 3 % del presupuesto consolidado del Estado ronda los 12.000–15.000 M€/año para crear un parque público permanente."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 2, "historial": 4, "respaldo_tecnico": 2,
+          "justificacion": "Cifras y mecanismos muy concretos, pero sin encaje fiscal para el 3 % de los PGE y con fuerte controversia sobre contratos indefinidos."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 1, "coste_fiscal": 0, "complejidad_ejecucion": 2,
+          "justificacion": "El Congreso tumbó en 2026 una versión mucho más suave (prórroga temporal) y la cesión gratuita de Sareb impacta en deuda pública."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del BNG 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/bng" }
+      ]
+    },
+    {
+      "id": "bng-05",
+      "area": "Energía y medio ambiente",
+      "titulo": "Litoral gallego sin eólica marina, reforma minera con 20 % público y derogar Ence",
+      "descripcion": "Declara la costa gallega no apta para eólica marina para proteger la pesca, reforma la ley de minas con participación pública del 20 % y veto territorial, declara el eucalipto especie invasora, deroga la prórroga de Ence en Pontevedra y recupera embalses para una empresa energética gallega.",
+      "como": "Modificación de los POEM, reforma de la Ley de Minas y Ley de Costas, catálogo de especies invasoras y reversión de concesiones hidroeléctricas al vencer.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Sector pesquero y marisquero", "Industria eólica, minera y forestal", "Ence y empleo en Pontevedra"],
+      "impacto": {
+        "beneficiados": "Pesca artesanal, colectivos ecologistas y control público de recursos naturales.",
+        "perjudicados": "Proyectos eólicos marinos, propietarios forestales de eucalipto, minería privada y plantilla/proveedores de Ence."
+      },
+      "plazo": { "texto": "12–36 meses", "meses_min": 12, "meses_max": 36 },
+      "coste": {
+        "texto": "≈ 200–600 M€/año (indemnizaciones de concesiones y fondo de restauración)",
+        "millones_anuales_min": 200,
+        "millones_anuales_max": 600,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Derogar una prórroga avalada por el Tribunal Supremo (Ence) implicaría indemnizaciones; la participación pública minera requiere capital."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 3, "historial": 5, "respaldo_tecnico": 3,
+          "justificacion": "Agenda ambiental muy coherente (encabezó la oposición a Altri, archivada en julio de 2026)."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 2, "coste_fiscal": 4, "complejidad_ejecucion": 3,
+          "justificacion": "Modificar POEM y ley de minas es viable por real decreto/ley, pero anular la prórroga de Ence topa con sentencias firmes del Supremo."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del BNG 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/bng" }
+      ]
+    },
+    {
+      "id": "bng-06",
+      "area": "Seguridad y justicia",
+      "titulo": "Policía Galega propia, gallego preferente en juzgados y oficialidad en la UE",
+      "descripcion": "Pide traspasar seguridad pública, tráfico y prisiones para desplegar una Policía Galega propia, hacer del gallego lengua preferente en la justicia, derogar la ley mordaza y la prisión permanente y lograr la oficialidad del gallego en la UE.",
+      "como": "Acuerdos en la Comisión Mixta Estado-Xunta, reforma de la LOPJ y de la Ley de Seguridad Ciudadana, y solicitud unánime en el Consejo de la UE.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Galicia", "Policía Nacional, Guardia Civil y jueces", "Instituciones europeas"],
+      "impacto": {
+        "beneficiados": "Autogobierno gallego y derechos lingüísticos de los gallegohablantes en la justicia.",
+        "perjudicados": "Asociaciones policiales y requiere mayoría autonómica (hoy la Xunta del PP no solicita policía propia)."
+      },
+      "plazo": { "texto": "2–5 años", "meses_min": 24, "meses_max": 60 },
+      "coste": {
+        "texto": "≈ 150–400 M€/año (despliegue progresivo de Policía Galega)",
+        "millones_anuales_min": 150,
+        "millones_anuales_max": 400,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Crear y financiar un cuerpo policial autonómico integral requiere transferencias estatales equivalentes a las de Mossos o Ertzaintza."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 3, "historial": 4, "respaldo_tecnico": 3,
+          "justificacion": "Propuesta detallada (en noviembre de 2025 impulsó la ley de plurilingüismo en el Congreso), aunque la Xunta actual no apoya crear la Policía Galega."
+        },
+        "facilidad": {
+          "marco_legal": 2, "apoyo_parlamentario": 2, "coste_fiscal": 4, "complejidad_ejecucion": 2,
+          "justificacion": "El Estatuto gallego permite una policía autonómica pero exige acuerdo Estado-Xunta; la oficialidad del gallego en la UE requiere unanimidad de los 27."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa del BNG 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/bng" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "id": "junts",
+  "siglas": "Junts",
+  "nombre": "Junts per Catalunya",
+  "candidato": "Míriam Nogueras",
+  "ambito": "autonomico",
+  "ideologia": "Independentismo catalán de centroderecha",
+  "color": "#00C3B2",
+  "programa": {
+    "titulo": "Catalunya al centre",
+    "fecha": "2026-11-18",
+    "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/junts"
+  },
+  "resumen": "Exige un concierto económico fuera de la LOFCA con recaudación íntegra en Cataluña y condonación total del FLA, la autodeterminación, el traspaso de Rodalies, El Prat, Seguridad Social e inmigración (con catalán para el arraigo y prohibición del burka), desalojos de okupas en 48 h, bajadas de IRPF y Sucesiones, y pensiones según el IPC catalán.",
+  "actualizado": "2026-11-27",
+  "medidas": [
+    {
+      "id": "junts-01",
+      "area": "Modelo territorial",
+      "titulo": "Concierto económico catalán fuera de la LOFCA y condonación del 100 % del FLA",
+      "descripcion": "Reclama sacar a Cataluña del régimen común de financiación mediante un concierto económico propio con la Agència Tributària de Catalunya recaudando todos los impuestos, publicación de balanzas fiscales y condonación íntegra de la deuda del FLA (>70.000 M€).",
+      "como": "Disposición adicional en la LOFCA (ley orgánica) y ley específica de concierto económico y condonación de deuda en las Cortes.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Cataluña", "Hacienda estatal", "Resto de CCAA de régimen común"],
+      "impacto": {
+        "beneficiados": "Hacienda de la Generalitat (Junts cifra el déficit fiscal en ≈22.000 M€/año).",
+        "perjudicados": "Hacienda central y comunidades receptoras netas del sistema de nivelación."
+      },
+      "plazo": { "texto": "2–4 años", "meses_min": 24, "meses_max": 48 },
+      "coste": {
+        "texto": "≈ 10.000–22.000 M€/año de menor ingreso para el Estado + ≈ 75.000 M€ de deuda FLA",
+        "millones_anuales_min": 10000,
+        "millones_anuales_max": 22000,
+        "tipo": "menor-ingreso",
+        "fuente": "estimacion-independiente",
+        "nota": "Un concierto sin aportación solidaria equivalente a la actual supondría un trasvase masivo de recursos desde la caja común estatal."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 3, "historial": 4, "respaldo_tecnico": 1,
+          "justificacion": "Posición coherente (rechazó en 2026 el pacto de ERC de 4.700 M€ por insuficiente), pero sin respaldo constitucional ni técnico en el régimen común."
+        },
+        "facilidad": {
+          "marco_legal": 1, "apoyo_parlamentario": 1, "coste_fiscal": 0, "complejidad_ejecucion": 1,
+          "justificacion": "Solo País Vasco y Navarra tienen amparo foral en la Disposición Adicional 1.ª CE; extender el concierto a Cataluña choca con el TC y carece de mayoría."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Junts 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/junts" }
+      ]
+    },
+    {
+      "id": "junts-02",
+      "area": "Inmigración",
+      "titulo": "Traspaso integral de inmigración, catalán para el arraigo y prohibir el burka",
+      "descripcion": "Vuelve a exigir la ley orgánica de delegación de competencias de inmigración (permisos, expulsiones, CIE y fronteras en puertos/aeropuertos con 26.800 Mossos), exige catalán para el arraigo y prohíbe burka y niqab en espacios públicos.",
+      "como": "Ley orgánica de delegación del art. 150.2 CE (ya registrada y rechazada en 2025), reforma de la Ley de Extranjería y del padrón municipal.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Personas migrantes en Cataluña", "Generalitat y Mossos", "Ayuntamientos catalanes"],
+      "impacto": {
+        "beneficiados": "Autogobierno de la Generalitat y votantes que piden mayor control migratorio y fomento del catalán.",
+        "perjudicados": "Inmigrantes que no acrediten catalán o en situación irregular; cuestionado por partidos de izquierda y derecha por motivos opuestos."
+      },
+      "plazo": { "texto": "12–36 meses", "meses_min": 12, "meses_max": 36 },
+      "coste": {
+        "texto": "≈ 300–600 M€/año (ampliación de Mossos hasta 26.800 agentes y oficinas)",
+        "millones_anuales_min": 300,
+        "millones_anuales_max": 600,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Transferencia de medios y dotación para asumir controles portuarios/aeroportuarios y expedición de documentación."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 3, "historial": 5, "respaldo_tecnico": 2,
+          "justificacion": "Ya pactó el texto con el PSOE en 2025 y rompió el acuerdo cuando cayó en el Congreso; las competencias de fronteras Schengen son competencia estatal."
+        },
+        "facilidad": {
+          "marco_legal": 1, "apoyo_parlamentario": 1, "coste_fiscal": 4, "complejidad_ejecucion": 2,
+          "justificacion": "Fue tumbada en septiembre de 2025 (173–177) con el voto en contra de PP, Vox y Podemos, y el art. 149.1.2 CE reserva extranjería y fronteras al Estado."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Junts 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/junts" }
+      ]
+    },
+    {
+      "id": "junts-03",
+      "area": "Vivienda",
+      "titulo": "Desalojos en 48 h, pago estatal de impagos vulnerables, IVA al 5 % y veto a fondos hasta 2028",
+      "descripcion": "Propone desalojar ocupaciones en 48 horas, que el Estado pague en 2 meses el alquiler de inquilinos vulnerables, recuperar deducción del 15 % por alquiler/hipoteca, IVA al 5 % en vivienda nueva y prohibir hasta 2028 compras de bancos y fondos.",
+      "como": "Ley orgánica procesal para desalojos exprés, reforma del IRPF e IVA, cesión gratuita de Sareb y avales estatales de 2.280 M€.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Propietarios e inquilinos (Cataluña y España)", "Bancos y fondos", "Compradores de vivienda"],
+      "impacto": {
+        "beneficiados": "Pequeños propietarios (protegidos contra impagos y ocupaciones) y compradores/inquilinos con deducción del 15 %.",
+        "perjudicados": "Bancos/fondos (vetados hasta 2028) y Hacienda pública por la caída recaudatoria del IVA y el IRPF."
+      },
+      "plazo": { "texto": "6–18 meses", "meses_min": 6, "meses_max": 18 },
+      "coste": {
+        "texto": "≈ 3.000–5.000 M€/año (IVA 5 %, deducciones 15 % y cobertura de impagos)",
+        "millones_anuales_min": 3000,
+        "millones_anuales_max": 5000,
+        "tipo": "menor-ingreso",
+        "fuente": "estimacion-propia",
+        "nota": "Recuperar la deducción por vivienda habitual y alquiler en el IRPF más bajar el IVA de obra nueva del 10 % al 5 % tiene un alto coste fiscal."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 2, "historial": 5, "respaldo_tecnico": 3,
+          "justificacion": "Entregó un decreto alternativo de 59 páginas en octubre de 2026 y tumbó los decretos del Gobierno en coherencia con su propuesta."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 3, "coste_fiscal": 2, "complejidad_ejecucion": 3,
+          "justificacion": "Desalojos en 48 h y deducciones pueden encontrar mayoría con PP/Vox/PNV; vetar compras a bancos y fondos hasta 2028 choca con el Derecho UE."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Junts 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/junts" }
+      ]
+    },
+    {
+      "id": "junts-04",
+      "area": "Fiscalidad",
+      "titulo": "Deflactar el IRPF, suprimir Sucesiones e IVA de caja y franquiciado para pymes",
+      "descripcion": "Deflacta el IRPF cada año, elimina el impuesto de sucesiones y donaciones, permite a pymes y autónomos (<2 M€) ingresar el IVA al cobrar las facturas, implanta IVA franquiciado voluntario hasta 85.000 € y baja al 10 % el IVA de luz y gas.",
+      "como": "Reforma de las leyes estatales del IRPF, Sucesiones, IVA e Impuesto sobre Sociedades.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Clases medias", "Autónomos y pymes", "Herederos", "Hacienda pública"],
+      "impacto": {
+        "beneficiados": "Autónomos, pymes y familias con patrimonio hereditario.",
+        "perjudicados": "Recaudación estatal y autonómica (sucesiones recauda ≈3.500 M€/año en toda España, con especial peso en Cataluña)."
+      },
+      "plazo": { "texto": "6–12 meses", "meses_min": 6, "meses_max": 12 },
+      "coste": {
+        "texto": "≈ 4.000–7.000 M€/año en toda España (si se aplica a escala estatal)",
+        "millones_anuales_min": 4000,
+        "millones_anuales_max": 7000,
+        "tipo": "menor-ingreso",
+        "fuente": "estimacion-propia",
+        "nota": "Suma la deflactación del IRPF, la eliminación de Sucesiones y la rebaja del IVA energético al 10 %."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 2, "historial": 4, "respaldo_tecnico": 3,
+          "justificacion": "Medidas muy precisas (IVA franquiciado es una directiva UE pendiente de transponer), pero sin memoria de compensación presupuestaria."
+        },
+        "facilidad": {
+          "marco_legal": 4, "apoyo_parlamentario": 3, "coste_fiscal": 2, "complejidad_ejecucion": 4,
+          "justificacion": "Son leyes ordinarias con afinidad parcial en el bloque de derechas y PNV, aunque con fuerte impacto recaudatorio."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Junts 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/junts" }
+      ]
+    },
+    {
+      "id": "junts-05",
+      "area": "Pensiones",
+      "titulo": "Pensiones según el IPC catalán, sin penalización con 40 años cotizados y traspaso de Seguridad Social",
+      "descripcion": "Actualiza pensiones según el IPC catalán, eleva mínimas y viudedad a 1.400 €, elimina retroactivamente penalizaciones de jubilación anticipada con 40 años cotizados y exige traspasar la Seguridad Social a Cataluña.",
+      "como": "Reforma de la Ley General de la Seguridad Social y traspaso competencial de gestión económica.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Pensionistas en Cataluña y España", "Jubilados anticipados con largas carreras", "Seguridad Social"],
+      "impacto": {
+        "beneficiados": "Pensionistas catalanes y trabajadores con 40+ años cotizados.",
+        "perjudicados": "Sostenibilidad de la caja única de la Seguridad Social (el coste de eliminar penalizaciones con retroactividad es muy alto)."
+      },
+      "plazo": { "texto": "12–36 meses", "meses_min": 12, "meses_max": 36 },
+      "coste": {
+        "texto": "≈ 3.000–6.000 M€/año (jubilación anticipada sin recorte + mínimas a 1.400 €)",
+        "millones_anuales_min": 3000,
+        "millones_anuales_max": 6000,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Eliminar coeficientes reductores con efecto retroactivo para carreras de 40 años ha sido cifrado por la Seguridad Social en más de 2.000 M€/año, más la subida de mínimas."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 1, "historial": 4, "respaldo_tecnico": 1,
+          "justificacion": "Propuestas concretas, pero la AIReF y la Seguridad Social rechazan romper la caja única y el coste de las mejoras no está financiado."
+        },
+        "facilidad": {
+          "marco_legal": 2, "apoyo_parlamentario": 2, "coste_fiscal": 2, "complejidad_ejecucion": 2,
+          "justificacion": "El art. 149.1.17 CE reserva el régimen económico de la Seguridad Social al Estado y diferenciar pensiones por IPC regional choca con el principio de caja única."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Junts 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/junts" }
+      ]
+    },
+    {
+      "id": "junts-06",
+      "area": "Modelo territorial",
+      "titulo": "Traspaso íntegro de Rodalies, El Prat, puertos y oficialidad del catalán en la UE",
+      "descripcion": "Exige el traspaso completo de Rodalies y Media Distancia (vías, trenes y recursos), sacar El Prat y aeropuertos catalanes de AENA, gestionar los puertos y lograr la oficialidad del catalán en la Unión Europea.",
+      "como": "Acuerdos en la Comisión Mixta de Transferencias, reforma del modelo de gestión aeroportuaria (AENA cotizada) y unanimidad en el Consejo de la UE para el catalán.",
+      "instrumento": "normativa-ue",
+      "afecta_a": ["Usuarios de tren y aeropuertos en Cataluña", "AENA, Renfe y Adif", "Instituciones europeas"],
+      "impacto": {
+        "beneficiados": "Autogobierno en infraestructuras catalanas y proyección internacional del catalán.",
+        "perjudicados": "AENA (empresa cotizada con 49 % capital privado) y complejidad de dividir red ferroviaria de interés general."
+      },
+      "plazo": { "texto": "12–48 meses", "meses_min": 12, "meses_max": 48 },
+      "coste": {
+        "texto": "≈ 1.000–2.000 M€/año en transferencias e inversiones pendientes de Rodalies",
+        "millones_anuales_min": 1000,
+        "millones_anuales_max": 2000,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Incluye compensación presupuestaria por déficit histórico de inversión ferroviaria y financiación de la operación de Rodalies."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 3, "historial": 5, "respaldo_tecnico": 2,
+          "justificacion": "Líneas rojas probadas (la falta de oficialidad del catalán en la UE fue motivo de ruptura en 2025), pero los servicios jurídicos del Consejo UE advirtieron en septiembre de 2026 que exige reformar tratados."
+        },
+        "facilidad": {
+          "marco_legal": 1, "apoyo_parlamentario": 2, "coste_fiscal": 3, "complejidad_ejecucion": 1,
+          "justificacion": "El catalán oficial en la UE exige unanimidad de los 27 Estados miembros, y segregar El Prat de AENA tiene gran complejidad societaria y legal."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de Junts 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/junts" }
+      ]
+    }
+  ]
+}

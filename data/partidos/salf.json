@@ -1,0 +1,299 @@
+{
+  "id": "salf",
+  "siglas": "SALF",
+  "nombre": "Se Acabó La Fiesta",
+  "candidato": "Alvise Pérez",
+  "ambito": "nacional",
+  "ideologia": "Derecha populista y anticorrupción",
+  "color": "#4A3728",
+  "programa": {
+    "titulo": "Contrato Electoral 29-N y posiciones públicas (Vistalegre y autonómicas 2026)",
+    "fecha": "2026-11-10",
+    "url": "https://www.seacabolafiesta.com/SALF_Contrato_Electoral_29N.pdf"
+  },
+  "resumen": "Concurre por primera vez a unas generales con un programa centrado en la «revolución fiscal» (IRPF al 0 % bajo 35.000 €), el recorte drástico del gasto político, un plan de deportación masiva financiado con cooperación internacional, una macrocárcel para multirreincidentes estilo El Salvador, corrupción imprescriptible, desalojo de okupas en 24 h y un referéndum sobre la permanencia en la UE.",
+  "actualizado": "2026-11-27",
+  "medidas": [
+    {
+      "id": "salf-01",
+      "area": "Fiscalidad",
+      "titulo": "IRPF al 0 % para rentas menores de 35.000 € y 5 puntos menos por hijo",
+      "descripcion": "Exime totalmente del IRPF a quienes ganen menos de 35.000 euros anuales, rebaja 5 puntos adicionales por hijo, suprime Sucesiones y Patrimonio y fija cuota cero durante 3 años a nuevos autónomos.",
+      "como": "Reforma de la Ley del IRPF, Patrimonio, Sucesiones y RETA en las Cortes, financiada según SALF suprimiendo subvenciones políticas y asesores.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Asalariados y pensionistas <35.000 €", "Nuevos autónomos", "Hacienda pública"],
+      "impacto": {
+        "beneficiados": "Alrededor del 75–80 % de los contribuyentes del IRPF, que dejarían de pagar el impuesto.",
+        "perjudicados": "Caída masiva de la recaudación estatal y autonómica (el IRPF recauda >125.000 M€/año) que pondría en jaque servicios públicos."
+      },
+      "plazo": { "texto": "6–18 meses", "meses_min": 6, "meses_max": 18 },
+      "coste": {
+        "texto": "≈ 45.000–65.000 M€/año en menor recaudación (más de un tercio del IRPF total)",
+        "millones_anuales_min": 45000,
+        "millones_anuales_max": 65000,
+        "tipo": "menor-ingreso",
+        "fuente": "estimacion-propia",
+        "nota": "Según datos de la AEAT, las rentas inferiores a 35.000 € representan casi el 80 % de los declarantes y aportan cerca de la mitad de la cuota del IRPF, más la supresión de Patrimonio y Sucesiones."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 0, "historial": 2, "respaldo_tecnico": 0,
+          "justificacion": "Cifra muy llamativa, pero suprimir subvenciones a partidos y sindicatos ahorra unos cientos de millones, menos del 1 % del agujero fiscal generado."
+        },
+        "facilidad": {
+          "marco_legal": 4, "apoyo_parlamentario": 0, "coste_fiscal": 0, "complejidad_ejecucion": 3,
+          "justificacion": "Inviable bajo las reglas fiscales de la UE y sin respaldo de ningún otro grupo parlamentario."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Contrato Electoral SALF 29-N", "url": "https://www.seacabolafiesta.com/SALF_Contrato_Electoral_29N.pdf" },
+        { "titulo": "Resumen del programa de SALF 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/se-acabo-la-fiesta" }
+      ]
+    },
+    {
+      "id": "salf-02",
+      "area": "Instituciones",
+      "titulo": "Fin de subvenciones a partidos y sindicatos y recorte del 70 % de asesores",
+      "descripcion": "Suprime todas las subvenciones públicas a partidos políticos, sindicatos y patronales, elimina la publicidad institucional y reduce al menos un 70 % el número de asesores y altos cargos.",
+      "como": "Reforma de la Ley Orgánica de Financiación de Partidos Políticos, Ley de Presupuestos y normas de transparencia de la Administración.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Partidos políticos", "Sindicatos y patronales", "Cargos de confianza", "Medios de comunicación"],
+      "impacto": {
+        "beneficiados": "Ahorro directo en gasto político y reducción de dependencia mediática de la publicidad institucional.",
+        "perjudicados": "Partidos, sindicatos y medios; expertos advierten de que eliminar financiación pública a partidos aumenta el riesgo de captura por grandes donantes privados."
+      },
+      "plazo": { "texto": "6–12 meses", "meses_min": 6, "meses_max": 12 },
+      "coste": {
+        "texto": "≈ -300 a -600 M€/año (ahorro estimado en todo el Estado)",
+        "millones_anuales_min": -600,
+        "millones_anuales_max": -300,
+        "tipo": "ahorro",
+        "fuente": "estimacion-propia",
+        "nota": "Las subvenciones estatales a partidos, sindicatos y patronales más la publicidad institucional del Estado suman entre 300 y 600 M€/año (una fracción muy pequeña del Presupuesto)."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 5, "historial": 3, "respaldo_tecnico": 2,
+          "justificacion": "Medida concreta y con ahorro real, aunque su cuantía es muy inferior a lo que promete compensar."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 1, "coste_fiscal": 5, "complejidad_ejecucion": 4,
+          "justificacion": "Exige reformar ley orgánica en un Congreso compuesto por los propios partidos afectados."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de SALF 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/se-acabo-la-fiesta" }
+      ]
+    },
+    {
+      "id": "salf-03",
+      "area": "Seguridad y justicia",
+      "titulo": "Macrocárcel de máxima seguridad estilo El Salvador para multirreincidentes",
+      "descripcion": "Propone construir una megaprisión para multirreincidentes inspirada en el CECOT salvadoreño, sin comodidades, con trabajo obligatorio para reducir condena y supresión de permisos penitenciarios.",
+      "como": "Reforma de la Ley Orgánica General Penitenciaria y del Código Penal, además de inversión plurianual del Ministerio del Interior.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Población reclusa y multirreincidentes", "Instituciones Penitenciarias"],
+      "impacto": {
+        "beneficiados": "Electorado que demanda mano dura extrema frente a la reincidencia.",
+        "perjudicados": "Choca frontalmente con el art. 25.2 de la Constitución (orientación de las penas a la reeducación y reinserción social y prohibición de trabajos forzados)."
+      },
+      "plazo": { "texto": "3–5 años (si superase el filtro constitucional)", "meses_min": 36, "meses_max": 60 },
+      "coste": {
+        "texto": "≈ 300–600 M€/año (construcción y operación de macroprisión)",
+        "millones_anuales_min": 300,
+        "millones_anuales_max": 600,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Construir y operar una macrocárcel de máxima seguridad para miles de internos cuesta entre 1.000 y 2.000 M€ en inversión más gastos operativos anuales."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 3, "financiacion": 1, "historial": 3, "respaldo_tecnico": 0,
+          "justificacion": "Propuesta insignia desde 2024, pero sin ubicación ni presupuesto y contraria a los estándares europeos de derechos humanos."
+        },
+        "facilidad": {
+          "marco_legal": 0, "apoyo_parlamentario": 1, "coste_fiscal": 4, "complejidad_ejecucion": 2,
+          "justificacion": "El trabajo forzado y la negación de reinserción vulneran expresamente el art. 25.2 CE y el Convenio Europeo de Derechos Humanos."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de SALF 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/se-acabo-la-fiesta" }
+      ]
+    },
+    {
+      "id": "salf-04",
+      "area": "Inmigración",
+      "titulo": "Plan de deportación masiva financiado con la ayuda al desarrollo",
+      "descripcion": "Promete el mayor plan de deportación masiva de inmigrantes en situación irregular mediante buques y medios policiales, financiado recortando la cooperación internacional (empezando por Marruecos) y aplicando prioridad nacional en ayudas.",
+      "como": "Reforma de la Ley de Extranjería, reasignación de partidas de cooperación internacional y operativos policiales/navales.",
+      "instrumento": "normativa-ue",
+      "afecta_a": ["Personas migrantes en situación irregular", "Países receptores de cooperación", "Fuerzas de seguridad"],
+      "impacto": {
+        "beneficiados": "Votantes que priorizan el control migratorio extremo.",
+        "perjudicados": "Personas migrantes, relaciones diplomáticas con el Magreb y África subsahariana y sectores económicos con falta de mano de obra."
+      },
+      "plazo": { "texto": "1–4 años (bloqueado por convenios internacionales)", "meses_min": 12, "meses_max": 48 },
+      "coste": {
+        "texto": "≈ 1.500–4.000 M€/año en logística de deportación (cooperación recortable ≈ 400–800 M€)",
+        "millones_anuales_min": 1000,
+        "millones_anuales_max": 3500,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Identificar, detener y deportar a cientos de miles de personas exige una infraestructura logística y diplomática muy superior al presupuesto de cooperación con Marruecos."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 2, "financiacion": 1, "historial": 3, "respaldo_tecnico": 0,
+          "justificacion": "Sin plan operativo viable; ningún país acepta buques con deportados sin acuerdos bilaterales de readmisión."
+        },
+        "facilidad": {
+          "marco_legal": 0, "apoyo_parlamentario": 1, "coste_fiscal": 2, "complejidad_ejecucion": 0,
+          "justificacion": "Las expulsiones colectivas están prohibidas por el Protocolo 4 del CEDH y el Derecho de la UE."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de SALF 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/se-acabo-la-fiesta" }
+      ]
+    },
+    {
+      "id": "salf-05",
+      "area": "Seguridad y justicia",
+      "titulo": "Corrupción imprescriptible, sin tercer grado sin devolver lo robado y premio del 10 %",
+      "descripcion": "Reforma el Código Penal para que los delitos de corrupción no prescriban, impide el tercer grado sin devolución íntegra del dinero, extiende responsabilidad a beneficiarios y crea un canal anónimo con premio del 10 % libre de impuestos.",
+      "como": "Reforma orgánica del Código Penal, Ley Penitenciaria y normativa de protección al denunciante (whistleblowers).",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Cargos públicos", "Denunciantes de corrupción", "Administración de Justicia"],
+      "impacto": {
+        "beneficiados": "Prevención y recuperación de activos procedentes de corrupción pública.",
+        "perjudicados": "Condenados por corrupción; juristas advierten sobre riesgos de denuncias interesadas si hay premio económico sin filtros estrictos."
+      },
+      "plazo": { "texto": "6–18 meses", "meses_min": 6, "meses_max": 18 },
+      "coste": {
+        "texto": "Coste neutro o ahorro neto por recuperación de activos",
+        "millones_anuales_min": -100,
+        "millones_anuales_max": 50,
+        "tipo": "neutro",
+        "fuente": "estimacion-propia",
+        "nota": "El premio del 10 % se autofinancia con los fondos efectivamente recuperados."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 5, "historial": 2, "respaldo_tecnico": 3,
+          "justificacion": "Propuestas concretas (el premio al denunciante existe en EE. UU.), aunque la credibilidad se ve afectada por las seis causas abiertas en el Supremo contra su líder."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 2, "coste_fiscal": 5, "complejidad_ejecucion": 4,
+          "justificacion": "Requiere ley orgánica; la imprescriptibilidad y el premio al denunciante son técnicamente viables salvo extender penas a terceros sin culpabilidad propia."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de SALF 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/se-acabo-la-fiesta" }
+      ]
+    },
+    {
+      "id": "salf-06",
+      "area": "Vivienda",
+      "titulo": "Suelo edificable por defecto, cero impuestos en primera vivienda y desalojo en 24 h",
+      "descripcion": "Declara todo el suelo edificable salvo razón objetiva en contra, fija cero impuestos (ITP/AJD) en la compra de primera vivienda, rechaza topes al alquiler e impone desalojo policial de okupas en 24 horas con prisión inmediata.",
+      "como": "Nueva Ley del Suelo estatal, reforma del ITP/AJD (cedido a CCAA) y reforma orgánica del Código Penal y la LECrim.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Compradores de primera vivienda", "Propietarios", "Ayuntamientos y CCAA"],
+      "impacto": {
+        "beneficiados": "Compradores de primera vivienda, propietarios y promotores inmobiliarios.",
+        "perjudicados": "Haciendas autonómicas (pierden ITP/AJD) y protección urbanística y ambiental del territorio."
+      },
+      "plazo": { "texto": "6–24 meses", "meses_min": 6, "meses_max": 24 },
+      "coste": {
+        "texto": "≈ 3.000–5.000 M€/año en menor recaudación autonómica (ITP/AJD)",
+        "millones_anuales_min": 3000,
+        "millones_anuales_max": 5000,
+        "tipo": "menor-ingreso",
+        "fuente": "estimacion-propia",
+        "nota": "Eximir de ITP y AJD toda compra de primera vivienda reduce sustancialmente los ingresos cedidos a las comunidades autónomas."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 3, "financiacion": 1, "historial": 2, "respaldo_tecnico": 1,
+          "justificacion": "El precedente de liberalización masiva del suelo (Ley del Suelo de 1998) no evitó la burbuja de precios y no tiene memoria económica."
+        },
+        "facilidad": {
+          "marco_legal": 2, "apoyo_parlamentario": 2, "coste_fiscal": 2, "complejidad_ejecucion": 2,
+          "justificacion": "El urbanismo es competencia exclusiva autonómica y municipal según reiterada jurisprudencia del Tribunal Constitucional."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de SALF 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/se-acabo-la-fiesta" }
+      ]
+    },
+    {
+      "id": "salf-07",
+      "area": "Sanidad",
+      "titulo": "Tope de 30 días para especialista y 90 para cirugía y central única de compras",
+      "descripcion": "Fija un máximo de 30 días para ver al especialista y 90 para cirugía programada apoyándose en conciertos privados, crea una central única estatal de compras sanitarias y reserva la atención no urgente a residentes legales.",
+      "como": "Ley estatal de tiempos máximos, convenios con clínicas privadas y centralización de compras con las CCAA.",
+      "instrumento": "acuerdo-ccaa",
+      "afecta_a": ["Pacientes en lista de espera", "Clínicas privadas", "CCAA", "Extranjeros irregulares"],
+      "impacto": {
+        "beneficiados": "Pacientes que superan los plazos actuales de espera y sector sanitario privado concertado.",
+        "perjudicados": "Extranjeros en situación irregular y autonomía de gestión de los servicios regionales de salud."
+      },
+      "plazo": { "texto": "12–24 meses", "meses_min": 12, "meses_max": 24 },
+      "coste": {
+        "texto": "≈ 1.500–3.000 M€/año (quirófanos de tarde y conciertos privados)",
+        "millones_anuales_min": 1500,
+        "millones_anuales_max": 3000,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Reducir las listas de espera actuales (>800.000 personas en cirugía) a 90 días exige fuerte inversión en actividad extraordinaria y conciertos."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 1, "historial": 2, "respaldo_tecnico": 3,
+          "justificacion": "Plazos concretos y la central de compras tiene respaldo técnico, pero procede de sus contratos autonómicos y carece de plan nacional financiado."
+        },
+        "facilidad": {
+          "marco_legal": 2, "apoyo_parlamentario": 2, "coste_fiscal": 3, "complejidad_ejecucion": 2,
+          "justificacion": "La sanidad está transferida a las CCAA; imponer una central única y topes de espera exige acuerdo autonómico."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de SALF 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/se-acabo-la-fiesta" }
+      ]
+    },
+    {
+      "id": "salf-08",
+      "area": "Exterior y defensa",
+      "titulo": "Referéndum sobre la permanencia en la UE si no se renegocia la relación",
+      "descripcion": "Plantea convocar un referéndum para que los ciudadanos decidan la permanencia de España en la Unión Europea si no se renegocian los tratados, rechaza el rearme europeo y la implicación en Ucrania y prioriza lazos con Hispanoamérica.",
+      "como": "Referéndum consultivo autorizado por el Congreso (art. 92 CE) y eventual activación del artículo 50 del Tratado de la Unión Europea.",
+      "instrumento": "reforma-constitucional",
+      "afecta_a": ["Toda la economía española", "Empresas exportadoras", "Sector agrario (PAC)", "Ciudadanía"],
+      "impacto": {
+        "beneficiados": "Soberanía regulatoria nacional frente a directivas europeas.",
+        "perjudicados": "Exportaciones, mercado único, fondos europeos (PAC, cohesión, NextGen) y estabilidad financiera del euro."
+      },
+      "plazo": { "texto": "2–5 años (si llegara a activarse)", "meses_min": 24, "meses_max": 60 },
+      "coste": {
+        "texto": "Pérdida estimada de > 15.000 M€/año en fondos UE y fuerte contracción del PIB",
+        "millones_anuales_min": 15000,
+        "millones_anuales_max": 40000,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Una salida de la UE y del euro implicaría pérdida de fondos europeos, aranceles y un impacto macroeconómico severo (muy superior al Brexit por pertenecer a la eurozona)."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 2, "financiacion": 0, "historial": 4, "respaldo_tecnico": 0,
+          "justificacion": "Coherente con sus votos en la Eurocámara en 2025, pero sin análisis de impacto económico ni plan de salida del euro."
+        },
+        "facilidad": {
+          "marco_legal": 1, "apoyo_parlamentario": 0, "coste_fiscal": 0, "complejidad_ejecucion": 0,
+          "justificacion": "España tiene uno de los mayores consensos europeístas de la UE; ningún otro partido parlamentario apoya un referéndum de salida."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de SALF 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/se-acabo-la-fiesta" }
+      ]
+    }
+  ]
+}

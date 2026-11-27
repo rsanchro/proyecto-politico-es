@@ -1,0 +1,228 @@
+{
+  "id": "bildu",
+  "siglas": "EH Bildu",
+  "nombre": "Euskal Herria Bildu",
+  "candidato": "Oskar Matute",
+  "ambito": "autonomico",
+  "ideologia": "Izquierda soberanista vasca",
+  "color": "#B5CF18",
+  "programa": {
+    "titulo": "Posible Egin",
+    "fecha": "2026-11-16",
+    "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/eh-bildu"
+  },
+  "resumen": "Propone una jornada de 32 horas sin rebaja salarial, salario mínimo propio por comunidad, pensiones mínimas de al menos 1.220 €, prohibir compras especulativas de vivienda y topar alquileres al 2 %, hacer permanentes los impuestos a energéticas y banca, reconocer a Euskal Herria como nación con derecho a decidir, replegar a Guardia Civil y Policía Nacional y salir de la OTAN.",
+  "actualizado": "2026-11-27",
+  "medidas": [
+    {
+      "id": "bildu-01",
+      "area": "Empleo",
+      "titulo": "Jornada de 32 horas (4 días) sin rebaja salarial, SMI propio y despido de 45 días",
+      "descripcion": "Reforma el Estatuto de los Trabajadores para implantar la semana de 32 horas sin bajada de sueldo (pymes desde 35 h en 3 años), permite SMI propio en cada comunidad, recupera el despido de 45 días y exige autorización previa en los ERE.",
+      "como": "Reforma por ley ordinaria del Estatuto de los Trabajadores y traspaso de la Inspección de Trabajo a Euskadi y Navarra.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Asalariados (Euskadi, Navarra y España)", "Pymes y empresas"],
+      "impacto": {
+        "beneficiados": "Trabajadores con semana laboral de 4 días y mayor protección frente al despido.",
+        "perjudicados": "Pymes e industria (incremento del 25 % en coste laboral por hora al pasar de 40 a 32 h)."
+      },
+      "plazo": { "texto": "12–36 meses (transición de 3 años para pymes)", "meses_min": 12, "meses_max": 36 },
+      "coste": {
+        "texto": "Coste asumido por empresas privadas (+ posible impacto en contratas públicas)",
+        "millones_anuales_min": 0,
+        "millones_anuales_max": 500,
+        "tipo": "neutro",
+        "fuente": "estimacion-propia",
+        "nota": "Aunque no implica gasto presupuestario directo masivo, supone un fuerte ajuste de productividad para el sector privado."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 3, "historial": 4, "respaldo_tecnico": 2,
+          "justificacion": "Fija transición gradual para pymes, pero ni siquiera la jornada de 37,5 horas logró aprobarse en el Congreso en 2025."
+        },
+        "facilidad": {
+          "marco_legal": 4, "apoyo_parlamentario": 1, "coste_fiscal": 4, "complejidad_ejecucion": 2,
+          "justificacion": "Requiere ley ordinaria, pero carece de mayoría parlamentaria y cuenta con rechazo frontal de patronales y del PNV."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de EH Bildu 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/eh-bildu" }
+      ]
+    },
+    {
+      "id": "bildu-02",
+      "area": "Vivienda",
+      "titulo": "Contratos con prórroga automática, tope del 2 % y prohibir compras de fondos y socimis",
+      "descripcion": "Impone prórroga automática en alquileres ordinarios, limita actualizaciones al 2 %, prohíbe permanentemente desahucios sin alternativa, veta la compra especulativa de fondos y suprime las socimis como promotoras, con IVA del 21 % a pisos turísticos.",
+      "como": "Reforma de la LAU, Ley de Vivienda, Ley de SOCIMIs y Ley del IVA en las Cortes.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Inquilinos", "Propietarios, fondos y socimis", "Alquiler turístico"],
+      "impacto": {
+        "beneficiados": "Inquilinos protegidos frente a subidas de renta y no renovaciones.",
+        "perjudicados": "Propietarios, fondos y sector turístico; economistas advierten de contracción de oferta de alquiler."
+      },
+      "plazo": { "texto": "6–18 meses", "meses_min": 6, "meses_max": 18 },
+      "coste": {
+        "texto": "≈ 500–1.500 M€/año (compensaciones estatales a propietarios y financiación a ayuntamientos)",
+        "millones_anuales_min": 500,
+        "millones_anuales_max": 1500,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Incluye las compensaciones a propietarios por impagos vulnerables y ayudas a municipios con zonas tensionadas, parcialmente cubiertas por el IVA turístico al 21 %."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 3, "historial": 5, "respaldo_tecnico": 2,
+          "justificacion": "Muy coherente con su negociación de la Ley de Vivienda de 2023 y su apoyo al decreto de noviembre de 2026."
+        },
+        "facilidad": {
+          "marco_legal": 2, "apoyo_parlamentario": 1, "coste_fiscal": 3, "complejidad_ejecucion": 3,
+          "justificacion": "La prórroga automática cayó en el Congreso en 2026 (con rechazo de PNV, Junts, PP y Vox) y restringir compras a extranjeros/empresas choca con el Derecho UE."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de EH Bildu 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/eh-bildu" }
+      ]
+    },
+    {
+      "id": "bildu-03",
+      "area": "Pensiones",
+      "titulo": "Pensiones mínimas de al menos 1.220 € ligadas al SMI y subir un 15 % viudedad",
+      "descripcion": "Eleva todas las pensiones mínimas a al menos 1.220 euros mensuales (ligadas al SMI), sube un 15 % o más las de viudedad y no contributivas, elimina penalizaciones tras 40 años cotizados y pide traspasar la Seguridad Social a Euskadi y Navarra.",
+      "como": "Reforma de la Ley General de Seguridad Social, presupuestos estatales y traspaso bilateral de la gestión económica.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Pensionistas con pensiones bajas y viudedad", "Euskadi y Navarra", "Seguridad Social"],
+      "impacto": {
+        "beneficiados": "Más de 2,5 millones de pensionistas con prestaciones mínimas, de viudedad o no contributivas.",
+        "perjudicados": "Fuerte incremento del déficit estructural de la Seguridad Social."
+      },
+      "plazo": { "texto": "12–24 meses", "meses_min": 12, "meses_max": 24 },
+      "coste": {
+        "texto": "≈ 10.000–16.000 M€/año en toda España",
+        "millones_anuales_min": 10000,
+        "millones_anuales_max": 16000,
+        "tipo": "gasto",
+        "fuente": "estimacion-propia",
+        "nota": "Subir las mínimas desde ≈936 € a 1.220 € (14 pagas), subir un 15 % viudedad/no contributivas y quitar coeficientes de 40 años supera los 10.000 M€/año."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 5, "financiacion": 2, "historial": 4, "respaldo_tecnico": 1,
+          "justificacion": "Cifras muy claras y alineadas con el movimiento de pensionistas vasco, aunque sin memoria económica que cubra el coste."
+        },
+        "facilidad": {
+          "marco_legal": 4, "apoyo_parlamentario": 2, "coste_fiscal": 0, "complejidad_ejecucion": 4,
+          "justificacion": "Basta ley ordinaria, pero el enorme impacto fiscal choca con las reglas fiscales europeas y ya fue rechazado en el Parlamento Vasco en 2025."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de EH Bildu 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/eh-bildu" }
+      ]
+    },
+    {
+      "id": "bildu-04",
+      "area": "Modelo territorial",
+      "titulo": "Reconocimiento de Euskal Herria como nación con derecho a decidir y nuevas competencias",
+      "descripcion": "Pide un Estado plurinacional que reconozca a Euskal Herria como nación y su derecho a decidir, todos los traspasos pendientes del Estatuto y Amejoramiento más migración, Seguridad Social, puertos, aeropuertos y selecciones vascas.",
+      "como": "Reforma constitucional o nuevo estatus vasco aprobado por ley orgánica en las Cortes y comisiones mixtas de transferencias.",
+      "instrumento": "reforma-constitucional",
+      "afecta_a": ["País Vasco y Navarra", "Estado central"],
+      "impacto": {
+        "beneficiados": "Proyecto soberanista vasco y ampliación del autogobierno foral.",
+        "perjudicados": "Choca con el marco constitucional actual (art. 2 CE) y la mayoría estatal."
+      },
+      "plazo": { "texto": "Traspasos en 2–4 años; derecho a decidir incierto", "meses_min": 24, "meses_max": 120 },
+      "coste": {
+        "texto": "Ajustado vía Cupo y Aportación navarra",
+        "millones_anuales_min": 0,
+        "millones_anuales_max": 0,
+        "tipo": "neutro",
+        "fuente": "estimacion-propia",
+        "nota": "Los traspasos administrativos se ajustan en el cálculo del Cupo vasco y el Convenio navarro."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 3, "financiacion": 4, "historial": 4, "respaldo_tecnico": 1,
+          "justificacion": "Coherente con su estrategia gradual de pactos en Madrid (como el traspaso de Tráfico a Navarra), pero el derecho a decidir carece de vía legal vigente."
+        },
+        "facilidad": {
+          "marco_legal": 0, "apoyo_parlamentario": 0, "coste_fiscal": 5, "complejidad_ejecucion": 1,
+          "justificacion": "El reconocimiento nacional con derecho a decidir requiere reforma constitucional agravada (2/3 y referéndum nacional)."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de EH Bildu 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/eh-bildu" }
+      ]
+    },
+    {
+      "id": "bildu-05",
+      "area": "Seguridad y justicia",
+      "titulo": "Repliegue de Guardia Civil y Policía Nacional y despenalizar enaltecimiento del terrorismo",
+      "descripcion": "Propone el repliegue de Guardia Civil y Policía Nacional de Euskadi y Navarra (dejando Ertzaintza y Policía Foral), reformar la ley mordaza sin pelotas de goma, derogar la Ley de Secretos Oficiales y despenalizar el enaltecimiento del terrorismo e injurias a la Corona.",
+      "como": "Reforma orgánica del Código Penal y de la Ley de Seguridad Ciudadana, más acuerdos bilaterales de seguridad con el Ministerio del Interior.",
+      "instrumento": "ley-organica",
+      "afecta_a": ["Euskadi y Navarra", "Fuerzas y Cuerpos de Seguridad del Estado", "Víctimas del terrorismo"],
+      "impacto": {
+        "beneficiados": "Competencias policiales autonómicas y ampliación del margen penal de libertad de expresión.",
+        "perjudicados": "Asociaciones de guardias civiles/policías y asociaciones de víctimas del terrorismo."
+      },
+      "plazo": { "texto": "12–36 meses", "meses_min": 12, "meses_max": 36 },
+      "coste": {
+        "texto": "Coste neutro (reasignación de efectivos estatales vs. autonómicos)",
+        "millones_anuales_min": 0,
+        "millones_anuales_max": 100,
+        "tipo": "neutro",
+        "fuente": "estimacion-propia",
+        "nota": "Implica traslado de efectivos y ajuste en el Cupo/Convenio por asunción de competencias."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 4, "historial": 4, "respaldo_tecnico": 2,
+          "justificacion": "Logró el traspaso de Tráfico en Navarra (efectivo en 2026), pero el repliegue total y la despenalización del enaltecimiento generan fuerte rechazo estatal."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 1, "coste_fiscal": 5, "complejidad_ejecucion": 2,
+          "justificacion": "Requiere leyes orgánicas y decisión del Ministerio del Interior; ni el PSOE ni el PP apoyan el repliegue total ni suprimir el enaltecimiento."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de EH Bildu 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/eh-bildu" }
+      ]
+    },
+    {
+      "id": "bildu-06",
+      "area": "Exterior y defensa",
+      "titulo": "No a la OTAN, cerrar el polígono de las Bardenas y fin de bases de EE. UU.",
+      "descripcion": "Rechaza el aumento del gasto militar y la pertenencia a la OTAN, exige desmantelar el polígono de tiro de las Bardenas Reales (Navarra), cerrar las bases de Rota y Morón a EE. UU. y romper el acuerdo UE-Israel.",
+      "como": "No renovación del contrato de arrendamiento del polígono de las Bardenas, denuncia parlamentaria de convenios militares y tratados internacionales.",
+      "instrumento": "ley-ordinaria",
+      "afecta_a": ["Navarra (Bardenas Reales)", "Política de defensa y OTAN", "Relación con EE. UU."],
+      "impacto": {
+        "beneficiados": "Movimientos pacifistas y municipios navarros que piden reconversión civil de las Bardenas.",
+        "perjudicados": "Operatividad del Ejército del Aire, acuerdos de seguridad OTAN y municipios que reciben canon por las Bardenas."
+      },
+      "plazo": { "texto": "12–36 meses", "meses_min": 12, "meses_max": 36 },
+      "coste": {
+        "texto": "≈ -1.000 a 100 M€/año (ahorro militar vs. plan de reconversión en Bardenas)",
+        "millones_anuales_min": -1000,
+        "millones_anuales_max": 100,
+        "tipo": "ahorro",
+        "fuente": "estimacion-propia",
+        "nota": "Frenar gasto militar ahorra presupuesto, aunque el desmantelamiento y reconversión de las Bardenas requeriría inversión compensatoria."
+      },
+      "calorimetro": {
+        "credibilidad": {
+          "concrecion": 4, "financiacion": 3, "historial": 5, "respaldo_tecnico": 2,
+          "justificacion": "Posición histórica inalterada de la izquierda abertzale desde el referéndum de 1986."
+        },
+        "facilidad": {
+          "marco_legal": 3, "apoyo_parlamentario": 0, "coste_fiscal": 4, "complejidad_ejecucion": 2,
+          "justificacion": "Carece por completo de mayoría en las Cortes (PSOE, PP, Vox, PNV y Junts respaldan la OTAN)."
+        }
+      },
+      "fuentes": [
+        { "titulo": "Resumen del programa de EH Bildu 29-N (Política Electoral)", "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional/eh-bildu" }
+      ]
+    }
+  ]
+}
